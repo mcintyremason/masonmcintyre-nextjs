@@ -45,7 +45,7 @@ jobs:
       - uses: actions/setup-node@v4
         if: steps.check.outputs.run == 'true'
         with:
-          node-version: 24
+          node-version-file: .nvmrc
           cache: yarn
 
       - run: yarn install --frozen-lockfile

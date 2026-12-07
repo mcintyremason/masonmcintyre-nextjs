@@ -23,4 +23,4 @@ Repository secrets: `ANTHROPIC_API_KEY` (required), `GUARDIAN_API_KEY` (optional
 
 Emailing is built (`yarn briefing:email`) but switched off; see the commented-out step in the workflow.
 
-Locally (Node 18+): `yarn briefing:generate --dry-run` checks the feeds without calling Claude; `yarn briefing:email --preview` writes the email HTML for the latest briefing without sending it.
+Locally (Node 26, see `.nvmrc`): `yarn briefing:generate --dry-run` checks the feeds without calling Claude; `yarn briefing:email --preview` writes the email HTML for the latest briefing without sending it.

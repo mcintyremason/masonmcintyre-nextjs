@@ -35,5 +35,8 @@
     "tsx": "^4.23.15",
     "typescript": "5.6.3"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "engines": {
+    "node": "26.x"
+  }
 }

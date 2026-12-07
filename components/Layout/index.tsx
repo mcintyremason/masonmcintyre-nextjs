@@ -11,9 +11,16 @@ type Props = {
   title?: string
   dark?: boolean
   theme?: Theme
+  noIndex?: boolean
 }
 
-const Layout = ({ children, title = 'Mason McIntyre', dark, theme = customTheme }: Props) => (
+const Layout = ({
+  children,
+  title = 'Mason McIntyre',
+  dark,
+  theme = customTheme,
+  noIndex,
+}: Props) => (
   <Grid2 className={classnames(styles['layout'], dark ? styles['dark'] : '')}>
     <Head>
       <title>{title}</title>
@@ -21,6 +28,7 @@ const Layout = ({ children, title = 'Mason McIntyre', dark, theme = customTheme 
       <meta charSet="utf-8" />
       <meta name="google-site-verification" content="yvJk6V5mexkpQDw1vr4H0bE0uIMXrgpJSC9kPx0MDtw" />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      {noIndex && <meta name="robots" content="noindex, nofollow" />}
       <meta
         name="description"
         content={`Mason McIntyre is an experienced Software Engineer with a demonstrated history of 

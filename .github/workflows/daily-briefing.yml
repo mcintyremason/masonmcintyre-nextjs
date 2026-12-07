@@ -1,0 +1,79 @@
+name: Daily briefing
+
+on:
+  schedule:
+    # GitHub schedules run in UTC, and 7:00 AM Eastern is 11:00 UTC in summer (EDT) but
+    # 12:00 UTC in winter (EST). Run at both; the "Check time" step lets through only the
+    # first run at or after 7:00 AM Eastern each day. GitHub may start a run a few minutes late.
+    - cron: '0 11 * * *'
+    - cron: '0 12 * * *'
+  workflow_dispatch: # lets you run it by hand from the Actions tab (always runs)
+
+permissions:
+  contents: write # to commit the day's briefing file
+
+concurrency:
+  group: daily-briefing
+  cancel-in-progress: false
+
+jobs:
+  briefing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check time
+        id: check
+        run: |
+          today=$(TZ=America/New_York date +%F)
+          hour=$(TZ=America/New_York date +%-H)
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "Manual run: generating the briefing for $today."
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          elif [ "$hour" -lt 7 ]; then
+            echo "It is $hour:00 in New York, before 7 AM; the later run will generate it."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          elif [ -f "data/briefings/$today.json" ]; then
+            echo "Today's briefing ($today) already exists."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "Generating the briefing for $today."
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-node@v4
+        if: steps.check.outputs.run == 'true'
+        with:
+          node-version-file: .nvmrc
+          cache: yarn
+
+      - run: yarn install --frozen-lockfile
+        if: steps.check.outputs.run == 'true'
+
+      - name: Generate briefing
+        if: steps.check.outputs.run == 'true'
+        run: yarn briefing:generate
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GUARDIAN_API_KEY: ${{ secrets.GUARDIAN_API_KEY }}
+
+      - name: Commit briefing
+        if: steps.check.outputs.run == 'true'
+        run: |
+          git config user.name "briefing-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/briefings
+          git commit -m "Briefing for $(TZ=America/New_York date +%F)"
+          git pull --rebase
+          git push
+
+      # Emailing is paused for now. To turn it on, add the RESEND_API_KEY and
+      # BRIEFING_EMAIL_TO secrets and uncomment this step.
+      # - name: Email briefing
+      #   if: steps.check.outputs.run == 'true'
+      #   run: yarn briefing:email
+      #   env:
+      #     RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+      #     BRIEFING_EMAIL_TO: ${{ secrets.BRIEFING_EMAIL_TO }}
+      #     BRIEFING_EMAIL_FROM: ${{ secrets.BRIEFING_EMAIL_FROM }}

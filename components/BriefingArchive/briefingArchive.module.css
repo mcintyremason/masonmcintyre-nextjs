@@ -1,0 +1,74 @@
+.archive-page {
+  min-height: 100vh;
+  background-color: #f4f5f7;
+}
+
+.archive-container {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: calc(var(--mobile-header-height) + 28px) 16px 56px;
+}
+
+@media (min-width: 768px) {
+  .archive-container {
+    padding: calc(var(--desktop-header-height) + 40px) 24px 64px;
+  }
+}
+
+.masthead {
+  padding: 0 4px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--primary-color);
+}
+
+.month {
+  border-radius: 12px;
+  border-color: #e3e5ea;
+  box-shadow: 0 1px 3px rgba(15, 15, 15, 0.06);
+  overflow: hidden;
+}
+
+/* MUI draws a divider line above each accordion; cards don't need it. */
+.month::before {
+  display: none;
+}
+
+.month .month-header {
+  padding: 4px 20px;
+  background-color: var(--background-secondary);
+}
+
+.month .month-header .month-title {
+  color: var(--primary-color);
+}
+
+.month .month-header .month-count {
+  margin-right: 12px;
+  color: var(--secondary-color);
+}
+
+.month .month-header .expand-icon {
+  color: var(--secondary-color);
+}
+
+.month .month-days {
+  padding: 0;
+}
+
+/* The site's global link style adds a bottom border; rows use MUI dividers. */
+.month .day {
+  padding: 14px 20px;
+  border-bottom-color: #eceef2;
+}
+
+.month .day-icon {
+  color: #9a9ca3;
+}
+
+.month .day-text {
+  color: #1d1d1f;
+}

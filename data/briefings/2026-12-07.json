@@ -1,0 +1,590 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T19:48:57.178Z",
+  "categories": [
+    {
+      "id": "world",
+      "name": "World",
+      "paragraphs": [
+        {
+          "text": "Israeli opposition leader Gadi Eisenkot said on Sunday he has formed a new government and submitted it for parliamentary approval, a step toward replacing Prime Minister Benjamin Netanyahu. The Knesset must vote on the government within seven days of Eisenkot's notification, followed by a swearing-in and handover of power. Fox News reported the coalition brings together right-wing, left-wing, ultra-Orthodox and Arab parties. The New York Times and BBC reported the vote is expected to be close, with the coalition facing possible defections.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bsky.app/profile/apnews.com/post/3n43dxungy32v"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/world/israeli-opposition-leader-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/"
+            },
+            {
+              "name": "Fox News World",
+              "url": "https://www.foxnews.com/world/netanyahus-grip-power-set-end-former-israeli-military-chief-forms-coalition"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "On the Iran war, ABC News reported that Iranian Foreign Minister Abbas Araghchi said the ball is in America's court amid stalled peace talks. U.S. Central Command said U.S. forces disabled the Iran-linked tanker M/T Fogas in the Gulf of Oman after its crew ignored repeated warnings about a blockade. CIA Director John Ratcliffe said Iran's Revolutionary Guard put Mojtaba Khamenei in power and could remove him, according to Fox News.",
+          "sources": [
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
+            },
+            {
+              "name": "Fox News World",
+              "url": "https://www.foxnews.com/world/us-strikes-iran-linked-tanker-gulf-oman-crew-repeatedly-ignores-blockade-warnings"
+            }
+          ]
+        },
+        {
+          "text": "U.S. Central Command said an F-16 that went down near the Strait of Hormuz on Friday was targeted incorrectly by another U.S. aircraft, following Iranian Revolutionary Guard drone and missile threats to shipping and U.S. forces. The pilot ejected and was rescued by a drone boat. The Pentagon said it will no longer label such incidents \"friendly fire.\" Iran claimed it captured the U.S. drone boat and posted photos and video of a beached vessel.",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/world/f-16-crashed-near-strait-of-hormuz-after-incorrect-targeting-by-another-u-s-aircraft-military-says"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/06/us/politics/f16-iran.html"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/"
+            }
+          ]
+        },
+        {
+          "text": "Ukrainian President Volodymyr Zelenskyy visited London for talks with UK Prime Minister Andy Burnham. Burnham said Britain will supply a significant package of long-range cruise missiles to Ukraine starting next month. Zelenskyy called for tougher sanctions on Russia and help with air defense.",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/world/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-says-during-zelenskyy-visit"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/europe/article/3377190/uk-supply-ukraine-more-long-range-missiles-burnham-says-during-zelensky-visit"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/world/2026/12/07/zelensky-london-wins-pledge-missiles-be-rushed-britain/"
+            }
+          ]
+        },
+        {
+          "text": "The Trump administration barred South African President Cyril Ramaphosa and other South African officials from next week's G20 summit in Florida. Zelenskyy has criticized not being invited to the summit and said he would meet Vladimir Putin if the Russian leader attends.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/3Vb5v4M"
+            },
+            {
+              "name": "Fox News World",
+              "url": "https://www.foxnews.com/world/who-boss-trump-putin-zelenskyy-dares-russian-leader-meet-him-after-g20-snub"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "US",
+      "paragraphs": [
+        {
+          "text": "Federal government funding expires Friday, and Congress is working on a large funding bill that would include a continuing resolution, the farm bill and defense funding. President Trump warned that if Democrats force a shutdown, the U.S. would have to move troops from Asia, Europe and Africa and halt foreign aid, including to Ukraine. The Washington Examiner reported House Republican leaders are considering a narrower package with a funding extension through March 2027.",
+          "sources": [
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/6263993-trump-warns-troop-foreign-aid-withdrawals-shutdown/"
+            },
+            {
+              "name": "Fox News Politics",
+              "url": "https://www.foxnews.com/politics/trump-warns-democrats-forcing-government-shutdown-would-trigger-overseas-troop-withdrawals-halt-foreign-aid"
+            },
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/house/4825207/house-gop-leadership-slim-government-funding-bill-senate-deal-elusive/"
+            }
+          ]
+        },
+        {
+          "text": "Senator Chuck Schumer, 76, announced he will not seek reelection in 2028 and will retire at the end of his term. Representative Alexandria Ocasio-Cortez has not said whether she will run for his seat.",
+          "sources": [
+            {
+              "name": "NPR Politics",
+              "url": "https://www.npr.org/2026/12/06/nx-s1-6067262/senator-schumer-announces-plans-to-retire"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/Politics/sen-chuck-schumer-stand-reelection-2028-office/story?id=138700307"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Fox News Politics",
+              "url": "https://www.foxnews.com/politics/schumers-retirement-opens-door-high-profile-new-york-senate-race"
+            }
+          ]
+        },
+        {
+          "text": "A 17-year-old has been indicted on murder charges in the beating death of Chinese chef Jie Cai Liang, 42, on a New York City subway platform. Three teenagers have been charged, according to the BBC. Marches were held in several cities over the weekend, and China's government called for U.S. authorities to punish those responsible. New York Mayor Zohran Mamdani said Trump agreed to secure temporary visas for Liang's family.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4jHoM5Z"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/video/138718611/"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/nation/deadly-new-york-subway-beating-sparks-a-protest-from-china"
+            },
+            {
+              "name": "Fox News Politics",
+              "url": "https://www.foxnews.com/politics/mamdani-says-trump-secure-visas-family-nyc-subway-homicide-victim"
+            }
+          ]
+        },
+        {
+          "text": "The Supreme Court heard arguments on whether parents can sue over a 2023 Washington state law on notification and referral for runaway minors seeking gender-affirming care. The New York Times reported the justices seemed receptive to the parents' position.",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-parental-rights-to-challenge-gender-affirming-care-for-minors"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/supreme-court-parents-washington-laws-runaway-youth/"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/07/us/politics/supreme-court-parental-rights-trans-minors.html"
+            }
+          ]
+        },
+        {
+          "text": "The White House said the Justice Department vetted using settlement money, including $300 million from TikTok, to fund President Trump's projects in Washington, D.C. Vice President Vance defended the plan.",
+          "sources": [
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/Politics/white-house-doj-vetted-tiktok-settlement-funds-trumps/story?id=138722315"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6264019-vance-defends-trump-arch-funding/"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business-markets",
+      "name": "Business & Markets",
+      "paragraphs": [
+        {
+          "text": "Tesla and SpaceX called off merger talks, according to a Tesla securities filing on Monday, after the companies could not agree on terms including valuation. Tesla is dissolving its special committee formed for the merger. Tesla shares fell 12% after the announcement and SpaceX dropped nearly 4%, according to Al Jazeera.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4A3Kqav"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "text": "Verizon said it will acquire fiber broadband operator Fidium for $6.5 billion and buy mid-band spectrum from Array Digital Infrastructure for $1.5 billion. The New York Times said it will buy Letterboxd for $330 million in cash. Mexico announced a 10.5% minimum wage increase for 2027, to 10,588 pesos per month.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4A4o3BN"
+            }
+          ]
+        },
+        {
+          "text": "U.S. stock exchanges began 23-hour-a-day trading, starting Sunday at 9 p.m. Eastern, with a one-hour maintenance closure from 8 p.m. Monday. Separately, President Trump renewed his call for the Federal Reserve to cut rates ahead of its policy meeting, and the Fed is widely expected not to do so, PBS reported.",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/economy/wall-street-was-up-all-night-as-first-day-of-23-hour-trading-kicks-off"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/23-hour-stock-trading-how-it-works/"
+            }
+          ]
+        },
+        {
+          "text": "CoreWeave priced a $3 billion offering of stock and warrants that Jane Street agreed to purchase. Audi proposed continuing production at its Neckarsulm plant in return for support for a planned U.S. factory, and German workers were wary of the offer.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4tH72Mu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "paragraphs": [
+        {
+          "text": "Nvidia CEO Jensen Huang faced questioning from Congress, and two House committees released a 253-page transcript of a nearly 12-hour closed-door interview held December 1. CBS News reported, citing Chinese filings, that Nvidia made a 2020 agreement with the Chinese government that helped state-controlled companies buy its chips despite U.S. export controls. Attorney General Todd Blanche said the Justice Department has no evidence Huang or Nvidia committed a crime. Nvidia delayed a financial filing after Huang's affair, and its shares fell further, the BBC reported.",
+          "sources": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/big-tech/article/3377128/trumps-fee-china-strategy-security-lapses-inside-nvidia-ceos-closed-door-grilling"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/nvidia-had-secret-agreement-with-beijing-hidden-from-the-us-until-last-week/"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "LG Energy Solution suspended production at all its factories after a cyberattack, and has since restarted seven of its 15 manufacturing facilities, TechCrunch reported.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/495mnNz"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/"
+            }
+          ]
+        },
+        {
+          "text": "Meta launched its Muse personal AI agent in the European Union. OpenAI, Nvidia, Microsoft and Notion announced an initiative to adopt interoperability standards for AI agents. Wing and DoorDash said they will expand drone delivery to 50 communities in 10 U.S. metro areas in 2027.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4jqT91A"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "Environment",
+      "paragraphs": [
+        {
+          "text": "Governments are meeting in Abu Dhabi this week for the third UN water conference in nearly 50 years, weeks after UN climate talks in Turkey ended without a deal.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4tH8kHk"
+            }
+          ]
+        },
+        {
+          "text": "Brazilian scientists mapped what they say is the world's largest tropical marine forest, covering at least 14,500 square kilometers of seaweed and algae off Brazil's coast. Laurene Powell Jobs named Lisa P. Jackson to run a foundation with $3.4 billion to spend over a decade on climate change, the New York Times reported.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4CSmiKW"
+            },
+            {
+              "name": "New York Times (Climate)",
+              "url": "https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html"
+            }
+          ]
+        },
+        {
+          "text": "Mongabay reported that nations shelved a shipping emissions framework approved in April 2025 and restarted talks. Thailand banned exports of four chemicals used in rare earth mining in 15 border districts on Dec. 1 to curb pollution from Myanmar mining. A BBC report said otters are returning to Welsh rivers after 50 years, which an environmental body attributed to legal protections and reduced pollution.",
+          "sources": [
+            {
+              "name": "Mongabay",
+              "url": "https://news.mongabay.com/2026/12/nations-shelve-landmark-shipping-climate-deal-and-restart-talks-at-square-one/"
+            },
+            {
+              "name": "BBC Science & Environment",
+              "url": "https://www.bbc.co.uk/news/videos/cwx2e37m525lo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "itemsCollected": 449,
+    "storiesFound": 36,
+    "sources": [
+      {
+        "name": "Associated Press (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Reuters (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Guardian (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "NPR",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "NPR Politics",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "PBS NewsHour",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "CBS News",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "ABC News",
+        "items": 14,
+        "ok": true
+      },
+      {
+        "name": "New York Times (US)",
+        "items": 18,
+        "ok": true
+      },
+      {
+        "name": "Politico",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "The Hill",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "BBC US & Canada",
+        "items": 13,
+        "ok": true
+      },
+      {
+        "name": "Fox News Politics",
+        "items": 21,
+        "ok": true
+      },
+      {
+        "name": "National Review",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "White House",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "White House Presidential Actions",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Department of Defense",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "BBC World",
+        "items": 19,
+        "ok": true
+      },
+      {
+        "name": "New York Times (World)",
+        "items": 22,
+        "ok": true
+      },
+      {
+        "name": "Washington Post (World)",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "Fox News World",
+        "items": 8,
+        "ok": true
+      },
+      {
+        "name": "Al Jazeera",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "DW (Germany)",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "South China Morning Post",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Economist",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "UN News",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "Ars Technica",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "The Verge",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "BBC Technology",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Technology)",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "Fox News Tech",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "BBC Science & Environment",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Climate)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Inside Climate News",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Mongabay",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Energy & Environment)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "NOAA",
+        "items": 0,
+        "ok": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "pass": "triage",
+      "model": "claude-haiku-5-5",
+      "inputTokens": 51383,
+      "outputTokens": 3038,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0067
+    },
+    {
+      "pass": "writer",
+      "model": "claude-sonnet-5-5",
+      "inputTokens": 34644,
+      "outputTokens": 2953,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0988
+    }
+  ],
+  "totalCostUsd": 0.1055
+}

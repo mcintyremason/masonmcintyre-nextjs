@@ -52,6 +52,12 @@ const Header: React.FC<HeaderProps> = (_: HeaderProps) => {
                   Projects
                 </Link>
               </Grid2>
+              <Grid2 className={styles['menu-link-divider']}>|</Grid2>
+              <Grid2 className={styles['menu-link-container']}>
+                <Link className={styles['menu-link']} href="/briefing">
+                  Briefing
+                </Link>
+              </Grid2>
             </Grid2>
           </Grid2>
         </Grid2>

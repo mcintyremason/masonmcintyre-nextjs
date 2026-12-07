@@ -74,9 +74,6 @@ const main = async () => {
       .join('\n') + '\n',
   )
 
-  for (const u of result.usage) {
-    console.log(`  ${u.pass}: ${u.model} in=${u.inputTokens} out=${u.outputTokens} $${u.costUsd}`)
-  }
   console.log(
     `Wrote ${file} (${result.categories.map((c) => c.name).join(', ')}; total $${totalCostUsd})`,
   )

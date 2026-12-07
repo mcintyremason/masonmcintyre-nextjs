@@ -128,6 +128,42 @@ const ensureComplete = (pass: string, msg: { stop_reason: string | null; stop_de
   }
 }
 
+// Streams a request with a JSON-schema output format, then parses the result only after
+// checking the model finished. (Streaming allows a large max_tokens without HTTP timeouts.)
+const runStructured = async <T>(
+  pass: string,
+  usage: UsageEntry[],
+  schema: z.ZodType<T>,
+  params: Omit<Anthropic.Beta.MessageCreateParamsStreaming, 'stream'>,
+): Promise<T> => {
+  const format = betaZodOutputFormat(schema)
+  const msg = await client.beta.messages
+    .stream({
+      ...params,
+      output_config: {
+        ...params.output_config,
+        format: { type: format.type, schema: format.schema },
+      },
+    })
+    .finalMessage()
+  const entry = usageEntry(pass, msg)
+  usage.push(entry)
+  console.log(
+    `  ${pass}: ${msg.model} in=${entry.inputTokens} out=${entry.outputTokens} ` +
+      `$${entry.costUsd} (stop: ${msg.stop_reason})`,
+  )
+  ensureComplete(pass, msg)
+  const text = msg.content
+    .map((b) => (b.type === 'text' ? b.text : ''))
+    .join('')
+    .trim()
+  try {
+    return format.parse(text)
+  } catch (err) {
+    throw new Error(`${pass}: response did not match the schema (${(err as Error).message})`)
+  }
+}
+
 // ---------- main ----------
 
 export const analyze = async (items: Item[]) => {
@@ -135,19 +171,17 @@ export const analyze = async (items: Item[]) => {
   const usage: UsageEntry[] = []
   const byId = new Map(items.map((i) => [i.id, i]))
 
-  // Pass 1
-  const triage = await client.beta.messages.parse({
+  // Pass 1: sorting and ranking is simple, so thinking is off to save tokens.
+  const triage = await runStructured('triage', usage, TriageSchema, {
     model: TRIAGE_MODEL,
-    max_tokens: 16000,
-    output_config: { effort: 'low', format: betaZodOutputFormat(TriageSchema) },
+    max_tokens: 64000,
+    thinking: { type: 'disabled' },
+    output_config: { effort: 'low' },
     system: TRIAGE_SYSTEM,
     messages: [{ role: 'user', content: items.map(triageLine).join('\n') }],
   })
-  ensureComplete('Pass 1', triage)
-  usage.push(usageEntry('triage', triage))
-  if (!triage.parsed_output) throw new Error('Pass 1: response did not match the schema')
 
-  const stories = triage.parsed_output.stories
+  const stories = triage.stories
     .map((s) => ({ ...s, itemIds: s.itemIds.filter((id) => byId.has(id)) }))
     .filter((s) => s.itemIds.length > 0 && s.topic !== 'Other')
     .sort((a, b) => b.importance - a.importance || b.itemIds.length - a.itemIds.length)
@@ -174,18 +208,15 @@ export const analyze = async (items: Item[]) => {
     .join('\n\n')
 
   // Pass 2
-  const writer = await client.beta.messages.parse({
+  const writer = await runStructured('writer', usage, WriterSchema, {
     model: WRITER_MODEL,
-    max_tokens: 16000,
+    max_tokens: 64000,
     betas: ['server-side-fallback-2026-07-01'],
     fallbacks: 'default',
-    output_config: { effort: 'medium', format: betaZodOutputFormat(WriterSchema) },
+    output_config: { effort: 'medium' },
     system: WRITER_SYSTEM,
     messages: [{ role: 'user', content: writerInput }],
   })
-  ensureComplete('Pass 2', writer)
-  usage.push(usageEntry('writer', writer))
-  if (!writer.parsed_output) throw new Error('Pass 2: response did not match the schema')
 
   // Turn the model's item ids into real links (so links can never be made up),
   // keeping only ids that belong to that category's stories.
@@ -193,15 +224,16 @@ export const analyze = async (items: Item[]) => {
     const allowed = new Set(
       shortlist.find((c) => c.name === name)!.stories.flatMap((s) => s.itemIds),
     )
-    const written = writer.parsed_output!.categories.find((c) => c.name === name)
+    const written = writer.categories.find((c) => c.name === name)
     const paragraphs = (written?.paragraphs || [])
       .filter((p) => p.text.trim())
       .map((p) => {
-        const seenUrls = new Set<string>()
+        // One link per outlet: its first article on this development.
+        const seenOutlets = new Set<string>()
         const sources = p.sourceItemIds
           .filter((id) => allowed.has(id))
           .map((id) => byId.get(id)!)
-          .filter((it) => !seenUrls.has(it.url) && seenUrls.add(it.url))
+          .filter((it) => !seenOutlets.has(it.source) && seenOutlets.add(it.source))
           .map((it) => ({ name: it.source, url: it.url }))
         return { text: p.text.trim(), sources }
       })

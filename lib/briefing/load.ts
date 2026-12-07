@@ -17,6 +17,15 @@ export const listBriefingDates = (): string[] => {
     .reverse()
 }
 
+// The briefing days just before and after `date` (dates is newest first).
+export const neighbouringDates = (date: string, dates: string[]) => {
+  const i = dates.indexOf(date)
+  return {
+    previousDate: i >= 0 && i + 1 < dates.length ? dates[i + 1] : null,
+    nextDate: i > 0 ? dates[i - 1] : null,
+  }
+}
+
 export const loadBriefing = (date: string): Briefing | null => {
   const file = path.join(BRIEFINGS_DIR, `${date}.json`)
   if (!fs.existsSync(file)) return null

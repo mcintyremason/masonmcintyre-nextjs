@@ -1,26 +1,21 @@
-import { Card, CardContent, Divider, Grid2, Link, Typography } from '@mui/material'
+import { Button, Card, CardContent, Divider, Grid2, Link, Typography } from '@mui/material'
 import React from 'react'
 import type {
   Briefing as BriefingData,
   CategorySummary,
   SummaryParagraph,
 } from '../../lib/briefing/types'
+import { longDate, shortDate } from '../../lib/briefing/format'
 import styles from './briefing.module.css'
 
 type BriefingProps = {
   briefing: BriefingData | null
   archive: string[]
   isLatest: boolean
+  // Neighbouring days, for the previous/next buttons. null when there is none.
+  previousDate: string | null
+  nextDate: string | null
 }
-
-const longDate = (date: string) =>
-  new Date(`${date}T12:00:00Z`).toLocaleDateString('en-US', {
-    weekday: 'long',
-    month: 'long',
-    day: 'numeric',
-    year: 'numeric',
-    timeZone: 'UTC',
-  })
 
 type ParagraphProps = {
   paragraph: SummaryParagraph
@@ -66,7 +61,36 @@ const CategoryCard: React.FC<CategoryCardProps> = ({ category }: CategoryCardPro
   </Card>
 )
 
-const Briefing: React.FC<BriefingProps> = ({ briefing, archive, isLatest }: BriefingProps) => (
+type DayNavProps = {
+  previousDate: string | null
+  nextDate: string | null
+}
+
+const DayNav: React.FC<DayNavProps> = ({ previousDate, nextDate }: DayNavProps) =>
+  !previousDate && !nextDate ? null : (
+    <Grid2 container justifyContent="space-between" component="nav" aria-label="Other days">
+      {previousDate ? (
+        <Button variant="outlined" size="small" href={`/briefing/${previousDate}`}>
+          ← {shortDate(previousDate)}
+        </Button>
+      ) : (
+        <Grid2 />
+      )}
+      {nextDate && (
+        <Button variant="outlined" size="small" href={`/briefing/${nextDate}`}>
+          {shortDate(nextDate)} →
+        </Button>
+      )}
+    </Grid2>
+  )
+
+const Briefing: React.FC<BriefingProps> = ({
+  briefing,
+  archive,
+  isLatest,
+  previousDate,
+  nextDate,
+}: BriefingProps) => (
   <Grid2 className={styles['briefing-page']}>
     <Grid2 container direction="column" spacing={3} className={styles['briefing-container']}>
       {!briefing ? (
@@ -89,6 +113,8 @@ const Briefing: React.FC<BriefingProps> = ({ briefing, archive, isLatest }: Brie
             </Grid2>
           </Grid2>
 
+          <DayNav previousDate={previousDate} nextDate={nextDate} />
+
           {briefing.categories.map((category) => (
             <CategoryCard key={category.id} category={category} />
           ))}
@@ -98,6 +124,8 @@ const Briefing: React.FC<BriefingProps> = ({ briefing, archive, isLatest }: Brie
             {briefing.stats.sources.filter((s) => s.ok).length} sources. Summaries can contain
             mistakes; follow the source links to check.
           </Typography>
+
+          <DayNav previousDate={previousDate} nextDate={nextDate} />
         </>
       )}
 
@@ -120,6 +148,11 @@ const Briefing: React.FC<BriefingProps> = ({ briefing, archive, isLatest }: Brie
                   <Link href={`/briefing/${d}`}>{longDate(d)}</Link>
                 </Grid2>
               ))}
+            </Grid2>
+            <Grid2 container justifyContent="flex-end" className={styles['archive-footer']}>
+              <Button size="small" href="/briefing/archive">
+                All briefings →
+              </Button>
             </Grid2>
           </CardContent>
         </Card>

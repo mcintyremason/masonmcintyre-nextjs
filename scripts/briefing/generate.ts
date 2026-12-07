@@ -22,15 +22,19 @@ const main = async () => {
   for (const s of stats) {
     console.log(`  ${s.ok ? '✓' : '✗'} ${s.name.padEnd(34)} ${s.ok ? s.items : s.error}`)
   }
-  console.log(`${items.length} items from ${stats.filter((s) => s.ok).length}/${stats.length} sources`)
+  console.log(
+    `${items.length} items from ${stats.filter((s) => s.ok).length}/${stats.length} sources`,
+  )
 
   if (dryRun) return
-  if (items.length < 20) throw new Error(`Only ${items.length} items collected; not writing a briefing`)
+  if (items.length < 20)
+    throw new Error(`Only ${items.length} items collected; not writing a briefing`)
 
   console.log('Running Claude passes…')
   const result = await analyze(items)
 
-  const totalCostUsd = Math.round(result.usage.reduce((sum, u) => sum + u.costUsd, 0) * 10000) / 10000
+  const totalCostUsd =
+    Math.round(result.usage.reduce((sum, u) => sum + u.costUsd, 0) * 10000) / 10000
   const briefing: Briefing = {
     date,
     generatedAt: now.toISOString(),
@@ -47,13 +51,25 @@ const main = async () => {
   // Running cost log: one row per Claude call.
   const csv = path.join(BRIEFINGS_DIR, 'usage.csv')
   if (!fs.existsSync(csv)) {
-    fs.writeFileSync(csv, 'date,pass,model,input_tokens,output_tokens,cache_read_tokens,cache_write_tokens,cost_usd\n')
+    fs.writeFileSync(
+      csv,
+      'date,pass,model,input_tokens,output_tokens,cache_read_tokens,cache_write_tokens,cost_usd\n',
+    )
   }
   fs.appendFileSync(
     csv,
     result.usage
       .map((u) =>
-        [date, u.pass, u.model, u.inputTokens, u.outputTokens, u.cacheReadTokens, u.cacheWriteTokens, u.costUsd].join(','),
+        [
+          date,
+          u.pass,
+          u.model,
+          u.inputTokens,
+          u.outputTokens,
+          u.cacheReadTokens,
+          u.cacheWriteTokens,
+          u.costUsd,
+        ].join(','),
       )
       .join('\n') + '\n',
   )
@@ -61,7 +77,9 @@ const main = async () => {
   for (const u of result.usage) {
     console.log(`  ${u.pass}: ${u.model} in=${u.inputTokens} out=${u.outputTokens} $${u.costUsd}`)
   }
-  console.log(`Wrote ${file} (${result.categories.map((c) => c.name).join(', ')}; total $${totalCostUsd})`)
+  console.log(
+    `Wrote ${file} (${result.categories.map((c) => c.name).join(', ')}; total $${totalCostUsd})`,
+  )
 }
 
 // Exit explicitly: the feed parser can leave idle sockets open that would keep Node running.

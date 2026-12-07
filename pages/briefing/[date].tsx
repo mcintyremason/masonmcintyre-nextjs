@@ -1,6 +1,18 @@
+import { Grid2 } from '@mui/material'
 import { GetStaticPaths, GetStaticProps } from 'next'
-import BriefingPage, { BriefingPageProps } from '../../components/Briefing'
+import Briefing from '../../components/Briefing'
+import Footer from '../../components/Footer'
+import Header from '../../components/Header'
+import Layout from '../../components/Layout'
 import { listBriefingDates, loadBriefing } from '../../lib/briefing/load'
+import type { Briefing as BriefingData } from '../../lib/briefing/types'
+import styles from './index.module.css'
+
+type BriefingDatePageProps = {
+  briefing: BriefingData | null
+  archive: string[]
+  isLatest: boolean
+}
 
 // /briefing/YYYY-MM-DD: one page per day, built from data/briefings/*.json
 export const getStaticPaths: GetStaticPaths = async () => ({
@@ -8,7 +20,7 @@ export const getStaticPaths: GetStaticPaths = async () => ({
   fallback: false,
 })
 
-export const getStaticProps: GetStaticProps<BriefingPageProps> = async ({ params }) => {
+export const getStaticProps: GetStaticProps<BriefingDatePageProps> = async ({ params }) => {
   const date = String(params?.date)
   const dates = listBriefingDates()
   return {
@@ -20,4 +32,14 @@ export const getStaticProps: GetStaticProps<BriefingPageProps> = async ({ params
   }
 }
 
-export default BriefingPage
+const BriefingDatePage = ({ briefing, archive, isLatest }: BriefingDatePageProps) => (
+  <Layout title="Briefing · Mason McIntyre" noIndex>
+    <Grid2 className={styles['briefing']}>
+      <Header />
+      <Briefing briefing={briefing} archive={archive} isLatest={isLatest} />
+      <Footer />
+    </Grid2>
+  </Layout>
+)
+
+export default BriefingDatePage

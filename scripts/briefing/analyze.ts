@@ -53,7 +53,13 @@ Do this:
 Every item id should appear in exactly one story. Use only the ids given.`
 
 const triageLine = (i: Item) =>
-  [i.id, i.source, i.region, i.publishedAt?.slice(0, 16) || '?', `${i.title} — ${i.summary.slice(0, 200)}`].join(' | ')
+  [
+    i.id,
+    i.source,
+    i.region,
+    i.publishedAt?.slice(0, 16) || '?',
+    `${i.title} — ${i.summary.slice(0, 200)}`,
+  ].join(' | ')
 
 // ---------- Pass 2: write one summary per category ----------
 
@@ -92,7 +98,10 @@ Facts, not opinion:
 
 // ---------- helpers ----------
 
-const usageEntry = (pass: string, msg: { model: string; usage: Anthropic.Beta.BetaUsage }): UsageEntry => {
+const usageEntry = (
+  pass: string,
+  msg: { model: string; usage: Anthropic.Beta.BetaUsage },
+): UsageEntry => {
   const u = {
     input: msg.usage.input_tokens || 0,
     output: msg.usage.output_tokens || 0,
@@ -181,7 +190,9 @@ export const analyze = async (items: Item[]) => {
   // Turn the model's item ids into real links (so links can never be made up),
   // keeping only ids that belong to that category's stories.
   const categories: CategorySummary[] = CATEGORIES.map((name) => {
-    const allowed = new Set(shortlist.find((c) => c.name === name)!.stories.flatMap((s) => s.itemIds))
+    const allowed = new Set(
+      shortlist.find((c) => c.name === name)!.stories.flatMap((s) => s.itemIds),
+    )
     const written = writer.parsed_output!.categories.find((c) => c.name === name)
     const paragraphs = (written?.paragraphs || [])
       .filter((p) => p.text.trim())

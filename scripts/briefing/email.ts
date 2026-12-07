@@ -56,7 +56,12 @@ const buildEmail = (b: Briefing, pageUrl: string) => {
 
   const text = [
     `Morning briefing — ${longDate(b.date)}`,
-    ...b.categories.flatMap((c) => ['', c.name.toUpperCase(), ...c.paragraphs.map((p) => p.text), `Sources: ${pageUrl}#${c.id}`]),
+    ...b.categories.flatMap((c) => [
+      '',
+      c.name.toUpperCase(),
+      ...c.paragraphs.map((p) => p.text),
+      `Sources: ${pageUrl}#${c.id}`,
+    ]),
   ].join('\n')
 
   return { subject: `Morning briefing — ${longDate(b.date)}`, html, text }
@@ -94,7 +99,8 @@ const main = async () => {
   }
 
   const { RESEND_API_KEY, BRIEFING_EMAIL_TO } = process.env
-  if (!RESEND_API_KEY || !BRIEFING_EMAIL_TO) throw new Error('RESEND_API_KEY and BRIEFING_EMAIL_TO must be set')
+  if (!RESEND_API_KEY || !BRIEFING_EMAIL_TO)
+    throw new Error('RESEND_API_KEY and BRIEFING_EMAIL_TO must be set')
 
   console.log(`Waiting for ${pageUrl} to go live…`)
   if (!(await waitForPage(pageUrl))) {

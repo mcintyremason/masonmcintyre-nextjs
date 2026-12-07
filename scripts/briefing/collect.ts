@@ -105,7 +105,11 @@ const fromGuardian = async (s: Source, since: Date): Promise<RawItem[]> => {
 }
 
 const label = (s: Source) =>
-  s.type === 'guardian' ? `${s.name} (${s.section})` : s.type === 'bluesky' ? `${s.name} (Bluesky)` : s.name
+  s.type === 'guardian'
+    ? `${s.name} (${s.section})`
+    : s.type === 'bluesky'
+      ? `${s.name} (Bluesky)`
+      : s.name
 
 export const collect = async (now = new Date()) => {
   const since = new Date(now.getTime() - WINDOW_HOURS * 3600 * 1000)
@@ -120,7 +124,11 @@ export const collect = async (now = new Date()) => {
   // Fetch every source in parallel. A failing source is logged and skipped, never fatal.
   const results = await Promise.allSettled(
     active.map((s) =>
-      s.type === 'rss' ? fromRss(s) : s.type === 'bluesky' ? fromBluesky(s) : fromGuardian(s, since),
+      s.type === 'rss'
+        ? fromRss(s)
+        : s.type === 'bluesky'
+          ? fromBluesky(s)
+          : fromGuardian(s, since),
     ),
   )
 
@@ -131,7 +139,12 @@ export const collect = async (now = new Date()) => {
   results.forEach((r, i) => {
     const s = active[i]
     if (r.status === 'rejected') {
-      stats.push({ name: label(s), items: 0, ok: false, error: String(r.reason?.message || r.reason) })
+      stats.push({
+        name: label(s),
+        items: 0,
+        ok: false,
+        error: String(r.reason?.message || r.reason),
+      })
       return
     }
     const kept = r.value

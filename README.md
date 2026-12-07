@@ -20,4 +20,4 @@ A GitHub Action (`.github/workflows/daily-briefing.yml`) runs every morning at 1
 
 Repository secrets: `ANTHROPIC_API_KEY`, `RESEND_API_KEY`, `BRIEFING_EMAIL_TO` (required); `GUARDIAN_API_KEY`, `BRIEFING_EMAIL_FROM` (optional).
 
-Locally (Node 20): `yarn briefing:generate --dry-run` checks the feeds without calling Claude; `yarn briefing:email --preview` writes the email HTML for the latest briefing without sending it.
+Locally (Node 18+): `yarn briefing:generate --dry-run` checks the feeds without calling Claude; `yarn briefing:email --preview` writes the email HTML for the latest briefing without sending it.

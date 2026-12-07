@@ -244,6 +244,100 @@ export const SOURCES: Source[] = [
     region: 'world',
     lean: 'official',
   },
+  // --- Technology ---
+  {
+    name: 'The Guardian',
+    type: 'guardian',
+    section: 'technology',
+    region: 'mixed',
+    lean: 'center-left',
+  },
+  {
+    name: 'Ars Technica',
+    type: 'rss',
+    url: 'https://feeds.arstechnica.com/arstechnica/index',
+    region: 'mixed',
+    lean: 'center',
+  },
+  {
+    name: 'TechCrunch',
+    type: 'rss',
+    url: 'https://techcrunch.com/feed/',
+    region: 'mixed',
+    lean: 'center',
+  },
+  {
+    name: 'The Verge',
+    type: 'rss',
+    url: 'https://www.theverge.com/rss/index.xml',
+    region: 'mixed',
+    lean: 'center-left',
+  },
+  {
+    name: 'BBC Technology',
+    type: 'rss',
+    url: 'https://feeds.bbci.co.uk/news/technology/rss.xml',
+    region: 'mixed',
+    lean: 'center',
+  },
+  {
+    name: 'New York Times (Technology)',
+    type: 'rss',
+    url: 'https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml',
+    region: 'mixed',
+    lean: 'center-left',
+  },
+  {
+    name: 'Fox News Tech',
+    type: 'rss',
+    url: 'https://moxie.foxnews.com/google-publisher/tech.xml',
+    region: 'mixed',
+    lean: 'right',
+  },
+
+  // --- Environment (The Guardian's environment section is above) ---
+  {
+    name: 'BBC Science & Environment',
+    type: 'rss',
+    url: 'https://feeds.bbci.co.uk/news/science_and_environment/rss.xml',
+    region: 'mixed',
+    lean: 'center',
+  },
+  {
+    name: 'New York Times (Climate)',
+    type: 'rss',
+    url: 'https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml',
+    region: 'mixed',
+    lean: 'center-left',
+  },
+  {
+    name: 'Inside Climate News',
+    type: 'rss',
+    url: 'https://insideclimatenews.org/feed/',
+    region: 'mixed',
+    lean: 'left',
+  },
+  {
+    name: 'Mongabay',
+    type: 'rss',
+    url: 'https://news.mongabay.com/feed/',
+    region: 'world',
+    lean: 'center-left',
+  },
+  {
+    name: 'Washington Examiner (Energy & Environment)',
+    type: 'rss',
+    url: 'https://www.washingtonexaminer.com/policy/energy-and-environment/feed/',
+    region: 'us',
+    lean: 'right',
+  },
+  {
+    name: 'NOAA',
+    type: 'rss',
+    url: 'https://www.noaa.gov/rss.xml',
+    region: 'us',
+    lean: 'official',
+  },
 ]
 
 // How far back to look. A little over 24h so nothing falls between two morning runs.

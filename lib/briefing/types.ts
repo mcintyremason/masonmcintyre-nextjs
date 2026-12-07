@@ -5,7 +5,13 @@ export type Region = 'us' | 'world' | 'mixed'
 
 export type Lean = 'left' | 'center-left' | 'center' | 'center-right' | 'right' | 'official'
 
-export const CATEGORIES = ['World', 'US', 'Business & Markets'] as const
+export const CATEGORIES = [
+  'World',
+  'US',
+  'Business & Markets',
+  'Technology',
+  'Environment',
+] as const
 export type CategoryName = (typeof CATEGORIES)[number]
 
 export type SourceLink = {

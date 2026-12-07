@@ -14,7 +14,7 @@ My personal website built using [React](reactjs.org/), [Material-UI Component Li
 
 A GitHub Action (`.github/workflows/daily-briefing.yml`) generates a briefing every day at 7:00 AM Eastern:
 
-1. `yarn briefing:generate` collects the last ~26 hours from the feeds in `scripts/briefing/sources.ts`, runs two Claude passes (Haiku 5.5 groups, categorizes and ranks stories; Sonnet 5.5 writes one factual summary each for World, US, and Business & Markets), and writes `data/briefings/YYYY-MM-DD.json`. Token counts and cost go into that file and `data/briefings/usage.csv`.
+1. `yarn briefing:generate` collects the last ~26 hours from the feeds in `scripts/briefing/sources.ts`, runs two Claude passes (Haiku 5.5 groups, categorizes and ranks stories; Sonnet 5.5 writes one factual summary each for World, US, Business & Markets, Technology, and Environment), and writes `data/briefings/YYYY-MM-DD.json`. Token counts and cost go into that file and `data/briefings/usage.csv`.
 2. The file is committed, the site rebuilds, and `/briefing` shows the latest day (`/briefing/YYYY-MM-DD` for past days).
 
 GitHub schedules run in UTC, so the workflow runs at both 11:00 and 12:00 UTC and only the first run at or after 7:00 AM Eastern generates the briefing; this keeps it at 7 AM through daylight saving changes. Run it by hand any time from the Actions tab.

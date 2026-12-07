@@ -6,7 +6,7 @@ import type { Item } from './collect'
 import { costUsd } from './pricing'
 
 // Pass 1 reads everything, so it uses the cheapest model.
-// Pass 2 reads only the shortlisted stories and writes the three summaries.
+// Pass 2 reads only the shortlisted stories and writes one summary per category.
 const TRIAGE_MODEL = 'claude-haiku-5-5'
 const WRITER_MODEL = 'claude-sonnet-5-5'
 
@@ -38,11 +38,13 @@ Each input line is one item: id | source | source region | published | headline 
 
 Do this:
 1. Group items that report the same event or development into one story. A story may have one item or many.
-2. Give each story a short neutral title and one topic:
+2. Give each story a short neutral title and one topic. When a story fits more than one, use the first that fits in this order:
+   - "Technology": the tech industry and its products, AI, software, the internet, social media, cybersecurity, telecoms, semiconductors, spaceflight, and laws, court cases and regulation about technology.
+   - "Environment": climate change, emissions, energy and climate policy, pollution, wildlife and conservation, environmental science findings, and extreme weather when the story is about its environmental causes or effects.
    - "Business & Markets": economy, markets, companies, trade, jobs, inflation, interest rates.
-   - "US": other news mainly about the United States (politics, government, courts, national events).
+   - "US": other news mainly about the United States (politics, government, courts, national events, including disasters and their human toll).
    - "World": other news mainly about countries outside the US, including US foreign policy abroad.
-   - "Other": opinion, editorials, commentary and analysis pieces (even on serious topics), plus sports, entertainment, celebrity, lifestyle, health tips, science features, recipes and puzzles.
+   - "Other": opinion, editorials, commentary and analysis pieces (even on serious topics), plus sports, entertainment, celebrity, lifestyle, health tips, science features outside the environment, product reviews and buying guides, recipes and puzzles.
 3. Score importance from 1 to 10:
    - 9-10: major consequences for many people, nationally or globally (wars, elections, major laws, disasters, market shocks).
    - 6-8: significant policy, diplomatic, economic or security developments.
@@ -77,7 +79,7 @@ const WriterSchema = z.object({
   ),
 })
 
-const WRITER_SYSTEM = `You write a morning news briefing for one reader who wants to know what actually happened each day: facts only, no opinion, no spin. The briefing is exactly one summary for each of three categories: World, US, and Business & Markets.
+const WRITER_SYSTEM = `You write a morning news briefing for one reader who wants to know what actually happened each day: facts only, no opinion, no spin. The briefing is exactly one summary for each of five categories: World, US, Business & Markets, Technology, and Environment.
 
 You receive, for each category, its most important stories of the last day, most important first. Under each story are the source items reporting it: id, outlet, headline and snippet.
 

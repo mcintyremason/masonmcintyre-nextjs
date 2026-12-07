@@ -25,33 +25,50 @@
   color: var(--primary-color);
 }
 
-.card {
+.month {
   border-radius: 12px;
   border-color: #e3e5ea;
   box-shadow: 0 1px 3px rgba(15, 15, 15, 0.06);
+  overflow: hidden;
 }
 
-.card-header {
-  padding: 14px 20px;
+/* MUI draws a divider line above each accordion; cards don't need it. */
+.month::before {
+  display: none;
+}
+
+.month .month-header {
+  padding: 4px 20px;
   background-color: var(--background-secondary);
-  align-items: center;
 }
 
-.card-header .card-title {
+.month .month-header .month-title {
   color: var(--primary-color);
 }
 
-.card-header .card-count {
+.month .month-header .month-count {
+  margin-right: 12px;
   color: var(--secondary-color);
 }
 
-/* .card prefix so this wins over MUI's default CardContent padding. */
-.card .card-content {
-  padding: 16px 20px;
+.month .month-header .expand-icon {
+  color: var(--secondary-color);
 }
 
-/* The site's global link style adds a bottom border; buttons don't need it. */
-.card .day {
-  border-bottom-width: 1px;
-  text-transform: none;
+.month .month-days {
+  padding: 0;
+}
+
+/* The site's global link style adds a bottom border; rows use MUI dividers. */
+.month .day {
+  padding: 14px 20px;
+  border-bottom-color: #eceef2;
+}
+
+.month .day-icon {
+  color: #9a9ca3;
+}
+
+.month .day-text {
+  color: #1d1d1f;
 }

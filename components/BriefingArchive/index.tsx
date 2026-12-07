@@ -1,6 +1,18 @@
-import { Button, Card, CardContent, Grid2, Link, Typography } from '@mui/material'
+import ChevronRightIcon from '@mui/icons-material/ChevronRight'
+import ExpandMoreIcon from '@mui/icons-material/ExpandMore'
+import {
+  Accordion,
+  AccordionDetails,
+  AccordionSummary,
+  Grid2,
+  Link,
+  List,
+  ListItemButton,
+  ListItemText,
+  Typography,
+} from '@mui/material'
 import React from 'react'
-import { monthLabel, shortDate } from '../../lib/briefing/format'
+import { longDate, monthLabel } from '../../lib/briefing/format'
 import styles from './briefingArchive.module.css'
 
 type BriefingArchiveProps = {
@@ -35,32 +47,44 @@ const BriefingArchive: React.FC<BriefingArchiveProps> = ({ dates }: BriefingArch
 
       {dates.length === 0 && <Typography>No briefings yet.</Typography>}
 
-      {byMonth(dates).map(({ month, dates: monthDates }) => (
-        <Card key={month} component="section" variant="outlined" className={styles['card']}>
-          <Grid2 container justifyContent="space-between" className={styles['card-header']}>
-            <Typography variant="h3" className={styles['card-title']}>
-              {monthLabel(monthDates[0])}
-            </Typography>
-            <Typography className={styles['card-count']}>{monthDates.length}</Typography>
-          </Grid2>
-          <CardContent className={styles['card-content']}>
-            <Grid2 container spacing={1}>
-              {monthDates.map((d) => (
-                <Grid2 key={d} size={{ xs: 6, sm: 4, md: 3 }}>
-                  <Button
-                    fullWidth
-                    variant="outlined"
-                    size="small"
-                    href={`/briefing/${d}`}
-                    className={styles['day']}
-                  >
-                    {shortDate(d)}
-                  </Button>
-                </Grid2>
-              ))}
+      {byMonth(dates).map(({ month, dates: monthDates }, i) => (
+        <Accordion
+          key={month}
+          defaultExpanded={i === 0}
+          disableGutters
+          variant="outlined"
+          className={styles['month']}
+        >
+          <AccordionSummary
+            expandIcon={<ExpandMoreIcon className={styles['expand-icon']} />}
+            className={styles['month-header']}
+          >
+            <Grid2 container justifyContent="space-between" alignItems="center" size="grow">
+              <Typography variant="h3" className={styles['month-title']}>
+                {monthLabel(monthDates[0])}
+              </Typography>
+              <Typography className={styles['month-count']}>
+                {monthDates.length} {monthDates.length === 1 ? 'briefing' : 'briefings'}
+              </Typography>
             </Grid2>
-          </CardContent>
-        </Card>
+          </AccordionSummary>
+          <AccordionDetails className={styles['month-days']}>
+            <List disablePadding>
+              {monthDates.map((d, j) => (
+                <ListItemButton
+                  key={d}
+                  component="a"
+                  href={`/briefing/${d}`}
+                  divider={j < monthDates.length - 1}
+                  className={styles['day']}
+                >
+                  <ListItemText primary={longDate(d)} className={styles['day-text']} />
+                  <ChevronRightIcon className={styles['day-icon']} />
+                </ListItemButton>
+              ))}
+            </List>
+          </AccordionDetails>
+        </Accordion>
       ))}
     </Grid2>
   </Grid2>

@@ -66,23 +66,31 @@ type DayNavProps = {
   nextDate: string | null
 }
 
-const DayNav: React.FC<DayNavProps> = ({ previousDate, nextDate }: DayNavProps) =>
-  !previousDate && !nextDate ? null : (
-    <Grid2 container justifyContent="space-between" component="nav" aria-label="Other days">
-      {previousDate ? (
+// Previous day, the archive, and next day. Each slot takes a third of the
+// width so the archive link stays centred when a neighbour is missing.
+const DayNav: React.FC<DayNavProps> = ({ previousDate, nextDate }: DayNavProps) => (
+  <Grid2 container alignItems="center" component="nav" aria-label="Other days">
+    <Grid2 size={4}>
+      {previousDate && (
         <Button variant="outlined" size="small" href={`/briefing/${previousDate}`}>
           ← {shortDate(previousDate)}
         </Button>
-      ) : (
-        <Grid2 />
       )}
+    </Grid2>
+    <Grid2 size={4} container justifyContent="center">
+      <Button size="small" href="/briefing/archive">
+        All briefings
+      </Button>
+    </Grid2>
+    <Grid2 size={4} container justifyContent="flex-end">
       {nextDate && (
         <Button variant="outlined" size="small" href={`/briefing/${nextDate}`}>
           {shortDate(nextDate)} →
         </Button>
       )}
     </Grid2>
-  )
+  </Grid2>
+)
 
 const Briefing: React.FC<BriefingProps> = ({
   briefing,

@@ -4,3 +4,6 @@ node_modules
 .netlify
 out
 .DS_Store
+# Local-only briefing email preview
+data/briefings/email-preview.html
+tsconfig.tsbuildinfo

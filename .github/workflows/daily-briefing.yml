@@ -1,0 +1,50 @@
+name: Daily briefing
+
+on:
+  schedule:
+    # 10:00 UTC = 5:00 AM Eastern in winter, 6:00 AM in summer. GitHub may start it a few minutes late.
+    - cron: '0 10 * * *'
+  workflow_dispatch: # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write # to commit the day's briefing file
+
+concurrency:
+  group: daily-briefing
+  cancel-in-progress: false
+
+jobs:
+  briefing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: yarn
+
+      - run: yarn install --frozen-lockfile
+
+      - name: Generate briefing
+        run: yarn briefing:generate
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GUARDIAN_API_KEY: ${{ secrets.GUARDIAN_API_KEY }}
+
+      - name: Commit briefing
+        run: |
+          git config user.name "briefing-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/briefings
+          git commit -m "Briefing for $(TZ=America/New_York date +%F)"
+          git pull --rebase
+          git push
+
+      - name: Email briefing
+        run: yarn briefing:email
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          BRIEFING_EMAIL_TO: ${{ secrets.BRIEFING_EMAIL_TO }}
+          BRIEFING_EMAIL_FROM: ${{ secrets.BRIEFING_EMAIL_FROM }}

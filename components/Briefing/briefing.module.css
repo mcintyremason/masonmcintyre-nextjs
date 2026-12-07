@@ -1,0 +1,136 @@
+.page {
+  position: relative;
+  background: var(--background-primary);
+}
+
+.briefing {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: calc(var(--mobile-header-height) + 32px) 20px 48px;
+  color: #1d1d1f;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+@media (min-width: 768px) {
+  .briefing {
+    padding-top: calc(var(--desktop-header-height) + 48px);
+  }
+}
+
+/* The site's global link style adds a thick bottom border; drop it here. */
+.briefing a {
+  color: inherit;
+  border-bottom: none;
+}
+
+.empty {
+  padding: 48px 0;
+  text-align: center;
+}
+
+/* ---- masthead ---- */
+
+.masthead {
+  border-bottom: 2px solid #1d1d1f;
+  padding-bottom: 20px;
+  margin-bottom: 8px;
+}
+
+.eyebrow {
+  margin: 0;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #2a7cc7;
+}
+
+.date {
+  margin: 4px 0 12px;
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+.toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin-top: 16px;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 14px;
+}
+
+.toc a {
+  color: #2a7cc7;
+  text-decoration: none;
+}
+
+.toc a:hover {
+  text-decoration: underline;
+}
+
+/* ---- sections ---- */
+
+.section-title {
+  margin: 40px 0 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #d2d2d7;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.category {
+  scroll-margin-top: calc(var(--desktop-header-height) + 16px);
+}
+
+.paragraph {
+  padding: 12px 0;
+}
+
+.text {
+  margin: 0 0 6px;
+}
+
+.sources {
+  margin: 0;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  color: #6e6e73;
+}
+
+.sources a {
+  color: #2a7cc7;
+  text-decoration: none;
+}
+
+.sources a:hover {
+  text-decoration: underline;
+}
+
+/* ---- footer bits ---- */
+
+.meta {
+  margin-top: 40px;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  color: #6e6e73;
+}
+
+.archive ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  columns: 2;
+}
+
+.archive li {
+  padding: 3px 0;
+}

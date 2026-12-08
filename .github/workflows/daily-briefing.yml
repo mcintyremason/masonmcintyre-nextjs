@@ -2,11 +2,15 @@ name: Daily briefing
 
 on:
   schedule:
-    # GitHub schedules run in UTC, and 7:00 AM Eastern is 11:00 UTC in summer (EDT) but
-    # 12:00 UTC in winter (EST). Run at both; the "Check time" step lets through only the
-    # first run at or after 7:00 AM Eastern each day. GitHub may start a run a few minutes late.
-    - cron: '0 11 * * *'
-    - cron: '0 12 * * *'
+    # GitHub schedules run in UTC, and 6:00 AM Eastern is 10:00 UTC in summer (EDT) but
+    # 11:00 UTC in winter (EST). The "Check time" step lets through only the first run at or
+    # after 6:00 AM Eastern each day, so the later times are fallbacks. GitHub often delays or
+    # drops scheduled runs, especially ones on the hour, so these avoid :00.
+    - cron: '7 10 * * *'
+    - cron: '7 11 * * *'
+    - cron: '37 11 * * *'
+    - cron: '17 12 * * *'
+    - cron: '47 12 * * *'
   workflow_dispatch: # lets you run it by hand from the Actions tab (always runs)
 
 permissions:
@@ -31,8 +35,8 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "Manual run: generating the briefing for $today."
             echo "run=true" >> "$GITHUB_OUTPUT"
-          elif [ "$hour" -lt 7 ]; then
-            echo "It is $hour:00 in New York, before 7 AM; the later run will generate it."
+          elif [ "$hour" -lt 6 ]; then
+            echo "It is $hour:00 in New York, before 6 AM; the later run will generate it."
             echo "run=false" >> "$GITHUB_OUTPUT"
           elif [ -f "data/briefings/$today.json" ]; then
             echo "Today's briefing ($today) already exists."

@@ -25,7 +25,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      # Push with a deploy key: main is protected, and its ruleset lets deploy keys bypass it.
       - uses: actions/checkout@v4
+        with:
+          ssh-key: ${{ secrets.BRIEFING_DEPLOY_KEY }}
 
       - name: Check time
         id: check

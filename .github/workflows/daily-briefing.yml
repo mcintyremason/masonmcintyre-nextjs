@@ -3,10 +3,14 @@ name: Daily briefing
 on:
   schedule:
     # GitHub schedules run in UTC, and 7:00 AM Eastern is 11:00 UTC in summer (EDT) but
-    # 12:00 UTC in winter (EST). Run at both; the "Check time" step lets through only the
-    # first run at or after 7:00 AM Eastern each day. GitHub may start a run a few minutes late.
-    - cron: '0 11 * * *'
-    - cron: '0 12 * * *'
+    # 12:00 UTC in winter (EST). The "Check time" step lets through only the first run at or
+    # after 7:00 AM Eastern each day, so the later times are fallbacks. GitHub often delays or
+    # drops scheduled runs, especially ones on the hour, so these avoid :00.
+    - cron: '7 11 * * *'
+    - cron: '7 12 * * *'
+    - cron: '37 12 * * *'
+    - cron: '17 13 * * *'
+    - cron: '47 13 * * *'
   workflow_dispatch: # lets you run it by hand from the Actions tab (always runs)
 
 permissions:

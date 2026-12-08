@@ -1,0 +1,649 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T13:57:46.646Z",
+  "categories": [
+    {
+      "id": "world",
+      "name": "World",
+      "paragraphs": [
+        {
+          "text": "Ulrich Siegmund, the 36-year-old candidate of the Alternative for Germany (AfD), was elected premier of Saxony-Anhalt, making the AfD the first far-right party to lead a German state government since World War II. He lost a first vote with 41 votes, one short of a majority in the 83-seat assembly, then won a second round with 44 votes in a secret ballot, according to Reuters and Al Jazeera.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4jILdYv"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/8/afd-loses-first-vote-to-put-far-right-party-in-control-of-german-state?traffic_source=rss"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/germany-s-afd-becomes-first-far-right-party-to-lead-a-state-since-wwii/live-80147209?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/49MGFvm"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html"
+            }
+          ]
+        },
+        {
+          "text": "Israeli opposition leader Gadi Eisenkot announced he has formed a coalition to replace Prime Minister Benjamin Netanyahu. A confidence vote in parliament must be held within the next week. The New York Times reported he reached a deal with an ultra-Orthodox party and that coalition math involving ultra-Orthodox and Arab parties remains difficult.",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/show/eisenkot-moves-to-form-new-israeli-government-but-netanyahu-not-giving-up"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html"
+            }
+          ]
+        },
+        {
+          "text": "In the Gulf, Qatar condemned Iranian attacks on the gas carrier Umm Slal in the Strait of Hormuz, and Gulf stocks were subdued amid Saudi-Houthi clashes and Hormuz disruptions. A US F-16 was mistakenly shot down by another US aircraft near the Strait last week and its pilot was rescued. Iran said it captured a US drone boat involved in the rescue.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm?traffic_source=rss"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4tMr6x1"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/show/how-friendly-fire-brought-down-a-u-s-fighter-jet-near-strait-of-hormuz"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/video-shows-american-f-16-fighter-jet-accidentally-downed-other-us-pilot-near-iran/"
+            },
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/"
+            }
+          ]
+        },
+        {
+          "text": "Pakistan said an overnight airstrike in Afghanistan's Nimroz province killed more than three dozen militants at a compound it linked to the attack on the Reko Diq mining project. Afghanistan said at least three of its soldiers were killed.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4tOvFXU"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "text": "Australian police arrested and charged a 40-year-old Sydney accountant, accusing him of collecting information, including on Hong Kong democracy activists, religious leaders and Australian officials, for China's Ministry of State Security.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4lCHjTr"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/3XwtEU2"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html"
+            }
+          ]
+        },
+        {
+          "text": "Ukrainian President Volodymyr Zelenskyy, in London, won a pledge that missiles would be sent quickly from Britain, and then headed to Finland for a security summit.",
+          "sources": [
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/world/2026/12/07/zelensky-london-wins-pledge-missiles-be-rushed-britain/"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-all-1573-rdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "US",
+      "paragraphs": [
+        {
+          "text": "Congress faces a Friday deadline to fund the government. President Trump said a shutdown would force troop withdrawals from Asia, Europe and Africa and halt foreign aid, including to Ukraine. CBS News reported Defense Secretary Pete Hegseth has drafted an order to halt military support for Ukraine and redeploy some troops from Europe if the government shuts down. Lawmakers are working on a stopgap bill and largely agree on extending current funding through March, The Hill reported.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html"
+            },
+            {
+              "name": "Fox News Politics",
+              "url": "https://www.foxnews.com/politics/trump-warns-democrats-forcing-government-shutdown-would-trigger-overseas-troop-withdrawals-halt-foreign-aid"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6264853-live-updates-trump-congress-government-shutdown/"
+            }
+          ]
+        },
+        {
+          "text": "Rep. Alexandria Ocasio-Cortez announced she will run for the Senate in 2028 rather than for president. The announcement came two days after Senate Democratic leader Chuck Schumer said he will not seek reelection in 2028. She said a formal campaign launch will come in the new year.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4kZRJMP"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/Politics/alexandria-ocasio-cortez-run-senate-2028/story?id=138750754"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/aoc-senate-2028-president"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/campaign/6265230-alexandria-ocasio-cortez-announces-ny-senate-run/"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/latest-government-funding-negotiations/"
+            }
+          ]
+        },
+        {
+          "text": "The White House confirmed it is using $300 million from a Justice Department settlement with TikTok over children's privacy to pay for Trump's Washington projects, including a proposed arch. Vice President JD Vance said the money benefits Americans, Trump said the administration is allowed to use it, and Democrats called it illegal. Sen. Lisa Murkowski called it wrong. The arch is currently blocked by courts.",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money"
+            },
+            {
+              "name": "NPR Politics",
+              "url": "https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/trump-used-dojs-tiktok-settlement-funds-fund-dc-makeover-projects/"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/senate/6265171-murkowski-trump-tiktok-settlement-funds/"
+            },
+            {
+              "name": "Fox News Politics",
+              "url": "https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "A 17-year-old was indicted on murder charges in the beating death of Chinese immigrant chef Jacky Liang, 42, who was attacked on a Brooklyn subway on Nov. 25 and died Friday. Charges against three young suspects were upgraded to murder, one of whom was 12 at the time of the attack. Protests demanding justice took place in several cities.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4jHoM5Z"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/suspects-appear-court-alleged-deadly-subway-beating-chinese-immigrant/"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/video/138718611/"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "The Supreme Court heard arguments on Arizona voting laws, including a requirement for proof of citizenship to register with a state form and limits on removing voters shortly before elections. On Monday it heard a case on whether parents can challenge Washington state laws on transgender runaway youth, and appeared inclined to side with the parents, ABC News reported.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/supreme-court-to-hear-fight-over-arizona-voting-laws/"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/Politics/supreme-court-leans-parents-challenge-laws-meant-trans/story?id=138730988"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business-markets",
+      "name": "Business & Markets",
+      "paragraphs": [
+        {
+          "text": "The Federal Reserve is nearly certain to raise its key interest rate this week and will likely signal at least one more increase next year, the Associated Press reported, as inflation remains persistent.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4CMoCTl"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/49MSUbi"
+            }
+          ]
+        },
+        {
+          "text": "China's November exports rose 30.2% from a year earlier and imports rose 41.8%. The trade surplus reached $1.16 trillion for the first 11 months, on track to pass last year's record of nearly $1.2 trillion.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4A5LkmT"
+            }
+          ]
+        },
+        {
+          "text": "Nvidia and other AI stocks pulled Wall Street lower, while Asian markets were mostly higher. European shares edged higher, led by banks and industrials, and the FTSE 100 hit a new all-time high. Thyssenkrupp fell after warning of negative cash flow this fiscal year.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/3Vg0aJt"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4CMHmSH"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            }
+          ]
+        },
+        {
+          "text": "German industrial output fell more than expected in October. IATA said global airline net profits are expected to fall this year and next because of record jet fuel costs caused by the Iran war. Japan targeted 20 GW of added AI data center capacity by fiscal 2035, and DayOne announced a €5 billion data center campus in Portugal.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4glCoCS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "paragraphs": [
+        {
+          "text": "The UK government said children under 16 will be banned from holding accounts on social media platforms including Instagram, Snapchat and TikTok from May. It estimates around 200 services could meet the criteria.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4jAjtVN"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/uk-youth-social-media-ban-set-to-start-in-may/a-80164039?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "BBC Technology",
+              "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Tesla and SpaceX called off merger talks after failing to agree on valuations, according to filings. Tesla said it is dissolving the special committee formed for the merger. Separately, The New York Times sued SpaceX in federal court in San Francisco, alleging its Grok chatbot was trained on and reproduces Times articles without permission.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://bsky.app/profile/reuters.com/post/3n45uebws3s23"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+            },
+            {
+              "name": "New York Times (Technology)",
+              "url": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+            }
+          ]
+        },
+        {
+          "text": "Transcripts released by two House committees show Nvidia general counsel Tim Teter told lawmakers the company made a non-public agreement with China in 2020 when acquiring an Israeli firm. He also said he was unsure of CEO Jensen Huang's motivations after Huang admitted to an affair with a woman linked to Chinese intelligence.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/inside-nvidias-secret-agreement-with-china/"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (Technology)",
+              "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html"
+            }
+          ]
+        },
+        {
+          "text": "NASA released the first images from its Nancy Grace Roman Space Telescope, including a 10-gigapixel image of the Milky Way's center. EU regulators designated Amazon's and Microsoft's cloud services as \"gatekeepers\" under Big Tech rules. South Africa's Transnet said container operations recovered to about 70% capacity after a cyberattack.",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4tGCnik"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "Environment",
+      "paragraphs": [
+        {
+          "text": "The New York Times reported that the Trump administration waived pollution rules at a Texas plant that is emitting carcinogens, and that the chemical industry has pushed for exemptions for scores of polluters.",
+          "sources": [
+            {
+              "name": "New York Times (Climate)",
+              "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html"
+            }
+          ]
+        },
+        {
+          "text": "Laurene Powell Jobs named former EPA leader Lisa P. Jackson to run a foundation with $3.4 billion to spend over a decade fighting global warming. A California property tax exemption for solar is ending.",
+          "sources": [
+            {
+              "name": "New York Times (Climate)",
+              "url": "https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html"
+            }
+          ]
+        },
+        {
+          "text": "The US Fish and Wildlife Service plans to move forward on a petition for Endangered Species Act protection of the Birmingham darter, a fish found in central Alabama. Nations shelved a shipping emissions framework approved in April 2025 and restarted talks.",
+          "sources": [
+            {
+              "name": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/07122026/birmingham-darter-closer-to-endangered-species-status/"
+            },
+            {
+              "name": "Mongabay",
+              "url": "https://news.mongabay.com/2026/12/nations-shelve-landmark-shipping-climate-deal-and-restart-talks-at-square-one/"
+            }
+          ]
+        },
+        {
+          "text": "Kenyan conservancy Ol Pejeta named Ken Kimani interim head two weeks after CEO Justin Heath was arrested on suspicion of poaching and illegal possession of animal trophies.",
+          "sources": [
+            {
+              "name": "Mongabay",
+              "url": "https://news.mongabay.com/short-article/2026/12/kenyan-conservancy-ol-pejeta-names-interim-head-following-ceos-arrest/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "itemsCollected": 507,
+    "storiesFound": 45,
+    "sources": [
+      {
+        "name": "Associated Press (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Reuters (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Guardian (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "NPR",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "NPR Politics",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "PBS NewsHour",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "CBS News",
+        "items": 29,
+        "ok": true
+      },
+      {
+        "name": "ABC News",
+        "items": 18,
+        "ok": true
+      },
+      {
+        "name": "New York Times (US)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Politico",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "The Hill",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "BBC US & Canada",
+        "items": 17,
+        "ok": true
+      },
+      {
+        "name": "Fox News Politics",
+        "items": 23,
+        "ok": true
+      },
+      {
+        "name": "National Review",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "White House",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "White House Presidential Actions",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Department of Defense",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "BBC World",
+        "items": 12,
+        "ok": true
+      },
+      {
+        "name": "New York Times (World)",
+        "items": 26,
+        "ok": true
+      },
+      {
+        "name": "Washington Post (World)",
+        "items": 12,
+        "ok": true
+      },
+      {
+        "name": "Fox News World",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "Al Jazeera",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "DW (Germany)",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "South China Morning Post",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Economist",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "UN News",
+        "items": 11,
+        "ok": true
+      },
+      {
+        "name": "Ars Technica",
+        "items": 13,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "The Verge",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "BBC Technology",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Technology)",
+        "items": 11,
+        "ok": true
+      },
+      {
+        "name": "Fox News Tech",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "BBC Science & Environment",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Climate)",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "Inside Climate News",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "Mongabay",
+        "items": 14,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Energy & Environment)",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "NOAA",
+        "items": 0,
+        "ok": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "pass": "triage",
+      "model": "claude-haiku-5-5",
+      "inputTokens": 57770,
+      "outputTokens": 4101,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0078
+    },
+    {
+      "pass": "writer",
+      "model": "claude-sonnet-5-5",
+      "inputTokens": 25766,
+      "outputTokens": 3016,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0817
+    }
+  ],
+  "totalCostUsd": 0.0895
+}

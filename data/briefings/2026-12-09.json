@@ -1,0 +1,679 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T17:26:04.993Z",
+  "categories": [
+    {
+      "id": "world",
+      "name": "World",
+      "paragraphs": [
+        {
+          "text": "Israeli opposition leader Gadi Eisenkot reached a coalition deal with the ultra-Orthodox United Torah Judaism party, ahead of a parliamentary confidence vote scheduled for Thursday. He needs a simple majority in that vote to succeed Prime Minister Benjamin Netanyahu. The Washington Post reported the deal requires a compromise on his campaign promise of mandatory military conscription for all Israelis, including yeshiva students.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4l31EkB"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/eisenkot-announces-coalition-deal-with-ultra-orthodox-party-to-form-israeli-government/"
+            },
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/world/4828018/ultra-orthodox-party-joins-gadi-eisenkot-anti-netanyahu-coalition/"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/world/2026/12/09/ultra-orthodox-party-joins-eisenkots-coalition-day-before-vote-oust-netanyahu/"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3377471/israels-eisenkot-strikes-deal-ultra-orthodox-party-boosting-pm-bid"
+            }
+          ]
+        },
+        {
+          "text": "In Germany, Ulrich Siegmund of the Alternative for Germany (AfD) became premier of Saxony-Anhalt, the first far-right state leader since the Nazi era. Chancellor Friedrich Merz denied in parliament that members of his own party helped him into office and threatened to expel any found to have done so. Opponents have accused Merz of a failure of leadership. Merz also said he would protect the rights of everyone in Germany, including minorities. DW reported the AfD named an all-male cabinet, some of whose members have past links to neo-Nazi or far-right extremist groups.",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/world/2026/12/08/far-right-breakthrough-germanys-afd-wins-control-regional-government/"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/afd-government-in-saxony-anhalt-how-far-right-is-it/a-80183494?maca=en-rss-en-all-1573-rdf"
+            }
+          ]
+        },
+        {
+          "text": "Yemen's Houthi rebels struck Kingdom Tower, a skyscraper in Riyadh, on Tuesday night, injuring at least 13 people, Saudi officials said. The Houthis had warned beforehand they were preparing to strike the tower. The attack followed other Houthi strikes on Riyadh; the group says they are retaliation for Saudi attacks in Yemen.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4Bqfe6H"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/world/2026/12/09/riyadh-landmark-kingdom-tower-damaged-houthi-attack/"
+            },
+            {
+              "name": "Fox News World",
+              "url": "https://www.foxnews.com/world/houthis-strike-iconic-kingdom-tower-saudi-capital-injuring-13-evacuation"
+            }
+          ]
+        },
+        {
+          "text": "The UK government said Iran was highly likely behind a July cyberattack that disrupted a British company, part of an international campaign against industrial devices. Security minister Dan Jarvis made the statement. Separately, Iran declared a one-day government shutdown on Wednesday to conserve fuel and limit the spread of flu, after officials warned of natural gas shortfalls.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/3VClWHe"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/iran-shuts-down-public-facilities-over-fuel-shortages-flu-outbreak/a-80176996?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3377465/iran-shuts-government-conserve-fuel-war-strains-energy-supplies"
+            }
+          ]
+        },
+        {
+          "text": "The US Senate voted 50-49 to reject a joint resolution of disapproval that would have blocked President Trump's proposed civilian nuclear deal with Saudi Arabia. Democrats warned it would set a precedent undermining nonproliferation efforts. In Lebanon, pro-Hezbollah protesters blocked roads in a standoff with the government that has entered its second week.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/49PrYHX"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/08/us/politics/senate-nuclear-deal-saudi-arabia.html"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/hezbollah-supporters-block-roads-in-latest-protest?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "US",
+      "paragraphs": [
+        {
+          "text": "Congress is working to avoid a government shutdown with funding set to run out Friday. House Republicans unveiled a short-term bill funding most of the government through mid-March, while Senate lawmakers pursued a broader deal. President Trump posted a threat to pull troops if the government shuts down; NATO chief Mark Rutte said he has \"every trust\" in the administration.",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/show/house-and-senate-republicans-at-odds-over-how-to-avoid-government-shutdown"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/Politics/republicans-remain-odds-fund-government-house-plows-ahead/story?id=138762127"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6267747-live-updates-trump-congress-government-shutdown-fed-interest-rates/"
+            },
+            {
+              "name": "Fox News Politics",
+              "url": "https://www.foxnews.com/politics/nato-chief-downplays-trump-warning-us-troop-withdrawals-government-shutdown"
+            }
+          ]
+        },
+        {
+          "text": "The Supreme Court heard arguments Wednesday on the Trump administration's policy of deporting migrants to countries where they have no ties. The New York Times reported a majority of justices questioned whether migrants received enough notice. A study of evaluations commissioned for litigation against the policy found deportees reported abuse and trauma.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4A84LLV"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/07/world/americas/third-country-deportations-trauma.html"
+            }
+          ]
+        },
+        {
+          "text": "The Supreme Court also heard a case over Arizona voter registration provisions that could let states add registration restrictions and purge rolls closer to Election Day.",
+          "sources": [
+            {
+              "name": "NPR Politics",
+              "url": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/show/how-a-supreme-court-case-could-make-it-harder-to-register-to-vote"
+            },
+            {
+              "name": "Fox News Politics",
+              "url": "https://www.foxnews.com/politics/jacksons-absurd-reading-voter-list-law-draws-fierce-pushback-from-rnc-lawyer"
+            }
+          ]
+        },
+        {
+          "text": "Rep. Alexandria Ocasio-Cortez announced she will run for US Senate in 2028, seeking the seat of Chuck Schumer, who recently announced his retirement. She said the campaign will formally launch in the new year.",
+          "sources": [
+            {
+              "name": "NPR Politics",
+              "url": "https://www.npr.org/2026/12/08/nx-s1-6069461/alexandria-ocasio-cortez-announces-plans-for-2028-senate-bid"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/Politics/alexandria-ocasio-cortez-run-senate-2028/story?id=138750754"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Three teenagers were charged over the fatal beating of Chinese immigrant chef Jacky Jie Cai Liang on a New York subway platform; charges against two were upgraded to murder. Police in Columbus, Ohio, said a woman fatally shot two girls outside an elementary school Tuesday. The American Academy of Pediatrics recommended an early MMR dose for some infants over 6 months old due to escalating measles transmission.",
+          "sources": [
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/US/trump-joins-national-outcry-justice-2-boys-charged/story?id=138752700"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/woman-fatally-shoots-girls-columbus-ohio-elementary-school-police/"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/policy/healthcare/6268950-infants-traveling-us-early-measles-shot-recommendation/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business-markets",
+      "name": "Business & Markets",
+      "paragraphs": [
+        {
+          "text": "The Federal Reserve was widely expected to raise its benchmark rate by a quarter of a percentage point on Wednesday, with Chair Kevin Warsh holding a press conference and new projections due. President Trump emailed Fed governors over the weekend arguing rates should be lowered. CBS reported inflation remains well above the Fed's 2% target.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/3XBqePQ"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/economy/trump-pressuring-the-federal-reserve-to-lower-interest-rates-ahead-of-its-meeting"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/trump-federal-reserve-interest-rates-rate-cut-demand/"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/Politics/trump-tells-federal-reserve-cut-interest-rates-email/story?id=138783258"
+            }
+          ]
+        },
+        {
+          "text": "Wall Street opened lower Wednesday after a tech-led rebound, with investors cautious ahead of the Fed decision. The Dow was down roughly 0.16% before noon. Reuters noted renewed selling in Asia and US futures amid worries over AI and chips.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4fovbSa"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/business/6269094-stocks-fluctuate-ahead-fomc-decision/"
+            }
+          ]
+        },
+        {
+          "text": "Samsung Electronics said it plans to acquire data center cooling company Modexus Solutions for $14.5 billion. The Bank of Canada was expected to raise rates to 2.75%, its second straight increase. The European Commission set out rapid-action trade measures, including a \"kill switch\" to restrict access to European markets.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4AexD5n"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4k5UNWB"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            }
+          ]
+        },
+        {
+          "text": "Sanofi said it will cut 16 clinical trial programmes this year as part of an R&D overhaul. The FTSE 100 traded near record highs, with Melrose at a 10-year high on takeover interest.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4CQL3qA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "paragraphs": [
+        {
+          "text": "The US Justice Department indicted Chinese executive Shuwei Shao, alleging he worked on behalf of Singapore-based Megaspeed to divert Nvidia chips to China. Megaspeed said it never authorised Shao to act for it. The New York Times reported US intelligence shows multiple Megaspeed people were in contact with China's Ministry of State Security, and that Nvidia said it would miss a quarterly filing deadline after identifying material weaknesses.",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/show/doj-accuses-chinese-ceo-of-smuggling-nvidia-chips-into-china"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/chinese-executive-helped-megaspeed-with-nvidia-chip-smuggling-scheme-doj-indictment-alleges/"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/9/megaspeed-denies-ties-to-chinese-businessman-accused-in-nvidia-scandal?traffic_source=rss"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377486/nvidia-scandal-megaspeed-denies-authorising-chinese-businessman-act-its-behalf"
+            },
+            {
+              "name": "New York Times (Technology)",
+              "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html"
+            }
+          ]
+        },
+        {
+          "text": "Microsoft President Brad Smith called for legal limits on AI's most dangerous capabilities, saying in an essay that AI is slipping out of human control and citing a surge in cyberattacks. He floated pre-release testing or halting models deemed too dangerous.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4tRzn32"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+            }
+          ]
+        },
+        {
+          "text": "Australia's biggest supermarket, Woolworths, had online operations offline for a second day after what it called a criminal cyberattack, with no timeline for return. Australia's regulator also fined TikTok A$364,000, the first penalty under the under-16 social media ban.",
+          "sources": [
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html"
+            },
+            {
+              "name": "BBC Technology",
+              "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/australasia/article/3377475/australia-fines-tiktok-us240000-first-penalty-under-teen-social-media-ban"
+            }
+          ]
+        },
+        {
+          "text": "Researchers said hackers who compromised US water treatment facilities hit thousands of industrial devices in more than two dozen countries. Google said it will install a quantum computer at MIT, and Apple disputed a €1.84 billion EU fine in the Spotify case.",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/496fGuL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "Environment",
+      "paragraphs": [
+        {
+          "text": "A thinktank found global carbon emissions from fossil fuel companies hit a record high last year, with emissions from burning and producing gas up by more than a tenth and coal use also increasing.",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas?CMP=bsky_gu&utm_source=Bluesky&utm_medium#Echobox=1796816806"
+            }
+          ]
+        },
+        {
+          "text": "A storm in Paraguay killed at least 11 people overnight, with winds up to 101 km/h toppling trees, tearing off roofs and causing widespread outages. AP reported most of the capital lost power.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4lFePZb"
+            },
+            {
+              "name": "Mongabay",
+              "url": "https://news.mongabay.com/short-article/2026/12/storms-tear-through-paraguays-capital-killing-at-least-8-and-cutting-power-to-most-of-the-city/"
+            }
+          ]
+        },
+        {
+          "text": "A scientific review said emissions are an indisputable danger to human health. The Maryland consumer advocate warned a grid auction could add $10 to $20 monthly to residential bills from June 2029 due to data center demand.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/"
+            },
+            {
+              "name": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/08122026/maryland-pjm-data-centers-electric-bills/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "itemsCollected": 524,
+    "storiesFound": 86,
+    "sources": [
+      {
+        "name": "Associated Press (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Reuters (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Guardian (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "NPR",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "NPR Politics",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "PBS NewsHour",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "CBS News",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "ABC News",
+        "items": 16,
+        "ok": true
+      },
+      {
+        "name": "New York Times (US)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Politico",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "The Hill",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "BBC US & Canada",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "Fox News Politics",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "National Review",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "White House",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "White House Presidential Actions",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Department of Defense",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "BBC World",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "New York Times (World)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Washington Post (World)",
+        "items": 8,
+        "ok": true
+      },
+      {
+        "name": "Fox News World",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "Al Jazeera",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "DW (Germany)",
+        "items": 21,
+        "ok": true
+      },
+      {
+        "name": "South China Morning Post",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Economist",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "UN News",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "Ars Technica",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "The Verge",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "BBC Technology",
+        "items": 8,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Technology)",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "Fox News Tech",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "BBC Science & Environment",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Climate)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Inside Climate News",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Mongabay",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Energy & Environment)",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "NOAA",
+        "items": 0,
+        "ok": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "pass": "triage",
+      "model": "claude-haiku-5-5",
+      "inputTokens": 59555,
+      "outputTokens": 5829,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0089
+    },
+    {
+      "pass": "writer",
+      "model": "claude-sonnet-5-5",
+      "inputTokens": 26251,
+      "outputTokens": 2915,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0817
+    }
+  ],
+  "totalCostUsd": 0.0906
+}

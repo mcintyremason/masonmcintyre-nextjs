@@ -3,14 +3,14 @@ name: Daily briefing
 on:
   schedule:
     # GitHub schedules run in UTC, and 6:00 AM Eastern is 10:00 UTC in summer (EDT) but
-    # 11:00 UTC in winter (EST). The "Check time" step lets through only the first run at or
-    # after 6:00 AM Eastern each day, so the later times are fallbacks. GitHub often delays or
-    # drops scheduled runs, especially ones on the hour, so these avoid :00.
-    - cron: '7 10 * * *'
-    - cron: '7 11 * * *'
-    - cron: '37 11 * * *'
-    - cron: '17 12 * * *'
-    - cron: '47 12 * * *'
+    # 11:00 UTC in winter (EST). This runs every 30 minutes from 10:07 to 13:37 UTC; the
+    # "Check time" step lets through only the first run at or after 6:00 AM Eastern each day,
+    # and later runs stop once the day's briefing exists. GitHub often delays or drops
+    # scheduled runs, especially ones on the hour, so these avoid :00.
+    - cron: '7,37 10-13 * * *'
+    # TEMPORARY: every 15 minutes for the rest of Dec 10 (UTC), to confirm scheduled runs fire.
+    # Each one exits at "Check time" because today's briefing already exists. Remove after.
+    - cron: '*/15 15-23 10 12 *'
   workflow_dispatch: # lets you run it by hand from the Actions tab (always runs)
 
 permissions:

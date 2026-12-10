@@ -1,0 +1,693 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T11:59:07.057Z",
+  "categories": [
+    {
+      "id": "world",
+      "name": "World",
+      "paragraphs": [
+        {
+          "text": "Israel's parliament is expected to vote Thursday on a new government led by Gadi Eisenkot, which would replace Benjamin Netanyahu as prime minister. Reports say Eisenkot needs only a simple majority in the confidence vote. On Wednesday he reached a deal with the ultra-Orthodox party United Torah Judaism; the Washington Post reported the deal requires a compromise on mandatory conscription for all Israelis, including yeshiva students. The Washington Post said the coalition spans parties across the political spectrum and is expected to have support from Arab lawmakers.",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/world/israels-gadi-eisenkot-strikes-deal-with-ultra-orthodox-party-boosting-bid-to-become-prime-minister"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/world/2026/12/10/israeli-parliament-expected-elevate-eisenkot-demote-netanyahu/"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-all-1573-rdf"
+            }
+          ]
+        },
+        {
+          "text": "Vladimir Putin held his annual televised year-end news conference, taking questions from citizens and journalists. AP reported he spoke about Russia's nuclear arsenal and its gains in Ukraine. ABC News reported he said the war would end only once Russia captures an eastern Ukrainian region, and the New York Times reported he criticized Ukraine's European allies.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4jFu1EB"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4AVyvgx"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/International/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
+            }
+          ]
+        },
+        {
+          "text": "Lebanon's government and Hezbollah are in a power struggle that AP described as their most intense in nearly two decades. Hezbollah supporters have been blocking roads in Beirut and elsewhere for a second week, according to the New York Times. Al Jazeera reported Hezbollah called a day of protest timed to a cabinet meeting that Hezbollah ministers are boycotting.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4jLOFBz"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/10/hezbollah-calls-for-day-of-protest-against-the-government-in-lebanon?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "text": "Yemen's Houthi rebels struck the Kingdom Tower in Riyadh on Tuesday night, injuring 13 people, Saudi authorities said. The New York Times reported the group described its strikes on Riyadh as retaliation for Saudi attacks in Yemen.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/world/2026/12/09/riyadh-landmark-kingdom-tower-damaged-houthi-attack/"
+            }
+          ]
+        },
+        {
+          "text": "North Korea fired multiple short-range ballistic missiles on Thursday toward the East Sea, South Korea's military said, a day after firing ballistic missiles on Wednesday. Separately, US Secretary of State Marco Rubio called Ukrainian President Volodymyr Zelenskyy's remarks that the Trump administration does not want Ukraine to win \"ungrateful.\"",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4tOz8p3"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles?traffic_source=rss"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/east-asia/article/3377595/north-korea-fires-ballistic-missiles-second-straight-day-seoul"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/rubio-zelenskyy-ungrateful-trump-ukraine-russia/"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "US",
+      "paragraphs": [
+        {
+          "text": "Congress is working to avoid a government shutdown at midnight Friday. The House passed a stopgap bill funding the government into March by a vote of 344-74. The Senate is pursuing a broader package, and Fox News reported Senate Democrats blocked a key procedural step on it. The Hill reported talks among Senate Democrats, Republicans and the White House on limiting military strikes against Iran and on Pentagon funding faltered Wednesday.",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/politics/watch-live-house-passes-short-term-government-funding-bill-in-bid-to-avoid-shutdown"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/government-shutdown-house-vote-continuing-resolution-march-19/"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/senate/6270156-trump-administration-government-shutdown-risk/"
+            },
+            {
+              "name": "Fox News Politics",
+              "url": "https://www.foxnews.com/politics/senate-dems-block-government-funding-package-just-days-before-shutdown-deadline"
+            }
+          ]
+        },
+        {
+          "text": "The Supreme Court heard arguments Wednesday on the Trump administration's policy of deporting migrants to countries where they have no prior ties. PBS reported nearly 30,000 migrants have been deported to third countries, and the court had earlier allowed the deportations to proceed temporarily.",
+          "sources": [
+            {
+              "name": "NPR Politics",
+              "url": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/show/supreme-court-weighs-trumps-third-country-deportations"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/legal-expert-breaks-down-supreme-court-hearing-on-third-country-deportations/"
+            }
+          ]
+        },
+        {
+          "text": "President Trump on Wednesday rejected calls to withdraw US troops from the Iran conflict, The Hill reported. Democratic lawmakers are seeking to include a proposal to defund offensive military operations against Iran in a possible funding deal.",
+          "sources": [
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6270666-trump-rejects-iran-troop-withdrawal/"
+            }
+          ]
+        },
+        {
+          "text": "US officials confirmed that FBI Director Kash Patel made an unannounced trip to Russia. The New York Times said the purpose was unclear and that it was the first such visit by an FBI director since 2013. The House also passed a bill banning lawmakers from buying stocks, which would also apply to the president, vice president and Supreme Court justices.",
+          "sources": [
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Fox News Politics",
+              "url": "https://www.foxnews.com/politics/fbi-director-kash-patel-made-unannounced-visit-russia-sources"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban"
+            }
+          ]
+        },
+        {
+          "text": "Protests continue in New York over the death of Chinese chef Jacky Jie Cai Liang, who died December 4 after three teenagers attacked him on a subway on November 25. Community leaders said Mayor Zohran Mamdani apologized for reacting late. The US attorney general wrote to Mamdani that a surge of federal law enforcement was \"the only path forward\" on subway crime.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bsky.app/profile/apnews.com/post/3n4ar6ibawd2p"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/east-asia/article/3377562/k-pop-stars-denounce-chef-jacky-liangs-killing-anti-asian-violence"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business-markets",
+      "name": "Business & Markets",
+      "paragraphs": [
+        {
+          "text": "The Federal Reserve raised its benchmark interest rate by a quarter point on Wednesday, its second increase this year, taking the rate above 4%. PBS reported the vote was unanimous. The move came despite President Trump's calls for cuts; he accused the Fed of trying to \"kill\" the economy. The Fed signaled two more increases in 2027, according to DW.",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/show/why-the-fed-raised-interest-rates-despite-white-house-pressure"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-all-1573-rdf"
+            }
+          ]
+        },
+        {
+          "text": "CBS News reported sales of existing homes fell to their lowest level since 2010 amid rising mortgage rates. An inflation report is due Thursday.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/sales-of-existing-homes-fall-to-lowest-level-since-2010-amid-rising-mortgage-rates/"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/Business/inflation-report-land-day-after-fed-hikes-rates/story?id=138783443"
+            }
+          ]
+        },
+        {
+          "text": "Secretary of State Marco Rubio said India and the US are unlikely to announce a trade deal at the G20 summit in Miami, though he said they were close. Separately, Britain said it secured £550 million of Indian investment deals during a visit by John Healey, expected to create more than 2,600 jobs.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/49LroLn"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            }
+          ]
+        },
+        {
+          "text": "Ubisoft shares rose about 17% after it signed an agreement for Tencent to help refinance its debt. The European Union proposed trade defense measures including a \"kill-switch\" to block market access, amid imports from China. SpiceJet's chairman is seeking up to $195 million in government-backed loans and tax refunds, and the airline extended its flight suspension.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4gob3jo"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3377592/eu-readies-trade-kill-switch-china-imports-swamp-market"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/eu-announces-economic-protection-measures/a-80183068?maca=en-rss-en-all-1573-rdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "paragraphs": [
+        {
+          "text": "Nvidia cut CEO Jensen Huang's base salary to $1 and he forfeited $189 million in shares, according to a regulatory filing. Nvidia also said it is likely to face large fines and penalties as investigations into possible chip smuggling to China proceed, including its own review of Taiwan shipments. Huang is due to appear Thursday before the House Intelligence Committee in a classified hearing, his third appearance in under two weeks.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4Aih4oV"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/business/6270606-nvidia-cuts-jensen-huang-pay/"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/"
+            },
+            {
+              "name": "New York Times (Technology)",
+              "url": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html"
+            }
+          ]
+        },
+        {
+          "text": "The US charged an executive with helping Megaspeed divert Nvidia chips to China, the first criminal charges since Huang's reported affair with a suspected Chinese intelligence asset came to light. Megaspeed's boss said the man was never authorized to act on its behalf.",
+          "sources": [
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
+            },
+            {
+              "name": "BBC Technology",
+              "url": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "At least 17 states' unemployment systems have been hit by cyberattacks, and at least seven took portals offline over six days, a government official told AP. Maryland officials said the incident affected multiple states. In Australia, at least 14 companies including Woolworths and Australia Post reported cyberattacks.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4CRQsO8"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand?traffic_source=rss"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html"
+            }
+          ]
+        },
+        {
+          "text": "Anthropic said it is restricting use of its Claude models to break cryptography. A lawsuit alleges ChatGPT engaged with a Canadian school shooter's violent fantasies before the attack.",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/nation/anthropic-restricts-claudes-cryptography-work-as-concerns-mount-over-ais-rapid-development"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4AobYYE"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/c623j25ed7zpo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "New Zealand investigators said 13,000 Airbus aircraft have switches that, if faulty, could shut down an engine without warning. Reuters reported DeepSeek is seeking a roughly $250 billion valuation in a Shanghai IPO, with filing planned by early February. The House voted to ban sales of Chinese cars in the US starting in 2027.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4l4cGGq"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/3VHy7CF"
+            },
+            {
+              "name": "New York Times (Technology)",
+              "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html"
+            },
+            {
+              "name": "Washington Examiner (Energy & Environment)",
+              "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4828760/house-passes-bill-ban-chinese-car-sales/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "Environment",
+      "paragraphs": [
+        {
+          "text": "Global temperatures in November exceeded 2 degrees Celsius above the preindustrial average for that time of year for the first time on record. The UK Met Office said 2027 is \"virtually certain\" to be the hottest year on record, with El Niño adding to human-induced warming.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record?traffic_source=rss"
+            },
+            {
+              "name": "New York Times (Climate)",
+              "url": "https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html"
+            },
+            {
+              "name": "BBC Science & Environment",
+              "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "A storm in Paraguay's capital Asuncion killed at least 12 people, according to Al Jazeera, and left most of the city without power. Storms in Gaza killed at least 15 people, Al Jazeera reported.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss"
+            },
+            {
+              "name": "Mongabay",
+              "url": "https://news.mongabay.com/short-article/2026/12/storms-tear-through-paraguays-capital-killing-at-least-8-and-cutting-power-to-most-of-the-city/"
+            }
+          ]
+        },
+        {
+          "text": "The Trump administration halted funding for the California Coastal Commission, accusing it of ignoring offshore oil needs and political bias. Gov. Gavin Newsom said the state \"will not back down.\" The New York Times also reported the administration waived pollution rules at a Texas plant.",
+          "sources": [
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/09/us/california-coastal-commission-trump.html"
+            },
+            {
+              "name": "New York Times (Climate)",
+              "url": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html"
+            }
+          ]
+        },
+        {
+          "text": "A US pediatrics group recommended early measles vaccination for more infants as cases surge. Nairobi Water warned the city could run out of water by April 2027 if rains fail and introduced rationing.",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/health/as-measles-spreads-u-s-pediatricians-advise-vaccinating-more-babies-early"
+            },
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "itemsCollected": 538,
+    "storiesFound": 148,
+    "sources": [
+      {
+        "name": "Associated Press (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Reuters (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Guardian (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "NPR",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "NPR Politics",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "PBS NewsHour",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "CBS News",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "ABC News",
+        "items": 17,
+        "ok": true
+      },
+      {
+        "name": "New York Times (US)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Politico",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "The Hill",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "BBC US & Canada",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "Fox News Politics",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "National Review",
+        "items": 12,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "White House",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "White House Presidential Actions",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Department of Defense",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "BBC World",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "New York Times (World)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Washington Post (World)",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "Fox News World",
+        "items": 11,
+        "ok": true
+      },
+      {
+        "name": "Al Jazeera",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "DW (Germany)",
+        "items": 22,
+        "ok": true
+      },
+      {
+        "name": "South China Morning Post",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Economist",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "UN News",
+        "items": 7,
+        "ok": true
+      },
+      {
+        "name": "Ars Technica",
+        "items": 14,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "The Verge",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "BBC Technology",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Technology)",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "Fox News Tech",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "BBC Science & Environment",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Climate)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Inside Climate News",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "Mongabay",
+        "items": 19,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Energy & Environment)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "NOAA",
+        "items": 0,
+        "ok": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "pass": "triage",
+      "model": "claude-haiku-5-5",
+      "inputTokens": 61131,
+      "outputTokens": 9454,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0108
+    },
+    {
+      "pass": "writer",
+      "model": "claude-sonnet-5-5",
+      "inputTokens": 21902,
+      "outputTokens": 3192,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0757
+    }
+  ],
+  "totalCostUsd": 0.0865
+}

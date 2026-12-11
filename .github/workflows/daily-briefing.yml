@@ -7,7 +7,14 @@ on:
     # after the day's briefing exists, so the first run at or after 3 AM generates it, and if a
     # run is late, dropped or fails, the next hour's run tries again.
     - cron: '17 * * * *'
-  workflow_dispatch: # lets you run it by hand from the Actions tab (always runs)
+  # Run it by hand from the Actions tab (always runs). The Vercel Cron route
+  # (pages/api/cron/briefing.ts) also starts it each morning, with check_time set.
+  workflow_dispatch:
+    inputs:
+      check_time:
+        description: 'Apply the scheduled-run rules (skip before 3 AM Eastern or if today is done)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write # to commit the day's briefing file
@@ -31,7 +38,7 @@ jobs:
         run: |
           today=$(TZ=America/New_York date +%F)
           hour=$(TZ=America/New_York date +%-H)
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.check_time }}" != "true" ]; then
             echo "Manual run: generating the briefing for $today."
             echo "run=true" >> "$GITHUB_OUTPUT"
           elif [ "$hour" -lt 3 ]; then

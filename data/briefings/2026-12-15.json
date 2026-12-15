@@ -1,0 +1,647 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T08:11:25.555Z",
+  "categories": [
+    {
+      "id": "world",
+      "name": "World",
+      "paragraphs": [
+        {
+          "text": "The Group of 20 summit opened Monday at President Trump's Trump National Doral Miami resort, with divisions on show over the war in Ukraine and trade. Russian President Vladimir Putin joined by video link and defended Russia's war; European leaders, including UK Prime Minister Andy Burnham and Italy's Giorgia Meloni, challenged him. Trump said \"it takes two to tango\" to end the war. Saudi Crown Prince Mohammed bin Salman was absent, and Trump barred South Africa's Cyril Ramaphosa.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/3VTI00k"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6280287-g20-summit-trump-putin-ukraine-takeaways/"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/ukraine-dominates-g20-discussions-putin-virtually-joined-zelenskyy-not-invited/"
+            }
+          ]
+        },
+        {
+          "text": "On trade, Chinese President Xi Jinping said at the summit that \"unfettered trade is critical to the metabolism of a healthy global economy.\" Other leaders also criticized US tariffs, according to the Washington Examiner. Trump hosted a dinner for leaders at Mar-a-Lago, where he said there are a few leaders he does not like or respect.",
+          "sources": [
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/white-house/4833410/world-leaders-take-aim-trump-tariffs-g20/"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Fox News Politics",
+              "url": "https://www.foxnews.com/politics/trump-brings-world-leaders-onto-his-home-turf-trade-fights-old-feuds-far-from-settled"
+            }
+          ]
+        },
+        {
+          "text": "A earthquake struck Gansu province in northwest China on Monday, killing at least 61 to 62 people and injuring more than 120, according to state media-based reports. The magnitude was reported as 5.4 by the New York Times and Washington Post and 5.8 by the BBC and South China Morning Post. Rescuers worked in snow and freezing temperatures, and the South China Morning Post reported more than 7,500 residents were relocated.",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/world/2026/12/14/deadly-earthquake-kills-least-61-northwest-china/"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/politics/article/3378136/chinese-rescuers-relocate-7500-after-gansu-quake-fragile-rural-housing-draws-attention"
+            },
+            {
+              "name": "Fox News World",
+              "url": "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts"
+            }
+          ]
+        },
+        {
+          "text": "Israel's new government, led by Prime Minister Gadi Eisenkot, approved a state commission of inquiry into the security failures around the Oct. 7, 2023 attack. Fox News reported the cabinet approved it unanimously. The inquiry is expected to take years and to examine decisions by former Prime Minister Benjamin Netanyahu and other officials going back more than a decade.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4BCUrgh"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/world/what-to-know-about-israels-newly-launched-commission-of-inquiry-into-the-oct-7-attack"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html"
+            },
+            {
+              "name": "Fox News World",
+              "url": "https://www.foxnews.com/world/eisenkots-cabinet-approves-oct-7-investigation-3-years-after-terrorist-attack"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Venezuela's interim president, Delcy Rodriguez, pardoned more than 1,000 people prosecuted for or convicted of acts of political unrest. In India, at least 50 miners remained trapped in a West Bengal coal mine 36 hours after an explosion that killed one person, Reuters reported. Russia's Defense Ministry announced three 48-hour ceasefires in Ukraine covering Christmas and New Year holidays.",
+          "sources": [
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon?traffic_source=rss"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4jOLIA3"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "US",
+      "paragraphs": [
+        {
+          "text": "A federal judge on Monday dismissed the criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a reporter, ruling the Justice Department missed a 10-year time limit for bringing an indictment. It was the third case the Justice Department has filed against Comey. The BBC reported that the president says it will be refiled.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4ALPp0T"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/politics/judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/judge-dismisses-doj-attempt-charge-james-comey/"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "The Supreme Court declined to hear challenges to laws in Texas and Louisiana requiring public schools to display the Ten Commandments in classrooms, leaving lower-court rulings upholding the laws in place.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4AMFxEb"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/cq702ddk8w4xo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "The White House held a \"hearing\" on mortgage fraud allegations against Federal Reserve Governor Lisa Cook, who did not take part. The Guardian reported the proceeding continues despite a Supreme Court ruling that Trump's earlier firing of her was illegal.",
+          "sources": [
+            {
+              "name": "NPR Politics",
+              "url": "https://www.npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing?utm_term=Autofeed&CMP=bsky_gu&utm_medium=&utm_source=Bluesky#Echobox=1797277517"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/Politics/white-house-holds-hearing-fed-governor-lisa-cook/story?id=138906359"
+            }
+          ]
+        },
+        {
+          "text": "A New York judge ruled that a 17-year-old charged in the fatal beating of Chinese immigrant chef Jacky Liang on a Brooklyn subway platform will be tried as an adult. He pleaded not guilty to charges including second-degree murder and manslaughter. The other two suspects, aged 13 and 15, face family court proceedings or are not charged in his death, according to CBS and the BBC.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4fDVIv0"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/jacky-liang-nyc-subway-attack-teen-suspects-court/"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "The House passed a bipartisan healthcare package 358-6, sending it to the Senate. The Senate voted 83-6 to advance a five-year farm bill that delays SNAP cuts for two years. Ohio reported its first measles-associated death in decades, an unvaccinated 17-year-old from Wayne County.",
+          "sources": [
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/6280375-house-passes-bipartisan-healthcare-package/"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4AOh4yh"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business-markets",
+      "name": "Business & Markets",
+      "paragraphs": [
+        {
+          "text": "The US signed interim trade deals with India and Vietnam on the sidelines of the G20 summit. Trump said the India deal is worth at least $500 billion; Indian shares gave up early gains on Tuesday as investors awaited details on final tariff rates, while the rupee hit a two-week high. The Vietnam deal, per the White House and PBS, ends nearly all tariffs on American goods; the New York Times said the preliminary agreements still need to be finalized.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4CWUQeN"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/politics/watch-u-s-and-india-sign-trade-deal-at-g20-summit-but-details-are-scarce"
+            },
+            {
+              "name": "White House",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html"
+            }
+          ]
+        },
+        {
+          "text": "Asian shares slipped to a three-week low on Tuesday as Oracle's earnings did not ease concerns about the AI boom, which had pressured Nvidia and Wall Street overnight. The dollar held at a one-year high ahead of central bank decisions this week. Gold rose after falling nearly 2% the previous session.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4jGnVUo"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/business/china-business/article/3378091/hong-kong-stocks-near-3-week-low-ai-investment-angst-and-slow-china-economy"
+            }
+          ]
+        },
+        {
+          "text": "The Bank of Japan is set to raise interest rates to a 31-year high on Friday, according to Reuters. China's new home prices extended their decline in November, and Reuters reported the economy is increasingly reliant on exports.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/3WqTMzu"
+            }
+          ]
+        },
+        {
+          "text": "BP agreed to sell its North Sea operations for $3.6 billion, ending its oil and gas operations there. A group of 24 state attorneys general sued to block a federal rule that would allow prediction markets to offer sports betting.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4gwQbqh"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule"
+            },
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/justice/4834272/red-blue-states-trump-lawsuit-prediction-market-rules/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "paragraphs": [
+        {
+          "text": "Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls, Reuters reported citing sources. CEO Jensen Huang skipped Trump's G20 dinner as the company faces congressional scrutiny over China export controls. Separately, the Financial Times reported Nvidia gave Amazon up to a year to pay for tens of billions of dollars of AI chips.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/49neEup"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/tech/big-tech/article/3378085/nvidia-ceo-jensen-huang-skips-trumps-mar-lago-g20-dinner-amid-china-export-scrutiny"
+            }
+          ]
+        },
+        {
+          "text": "More than 80 federal, state and local government agencies were targeted by hackers exploiting a flaw in Microsoft's .NET framework, according to reports by SOCRadar and Infrawatch as cited by Politico.",
+          "sources": [
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/policy/technology/6280248-hackers-target-government-microsoft-flaw/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+            }
+          ]
+        },
+        {
+          "text": "OpenAI launched Skydive, a voice-controlled computer-use feature for ChatGPT on macOS. Google began rolling out a free Gemini Agent in the US, Canada, Australia and South Korea. Apple said it is delaying Siri Recap and Live Rewind.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+            },
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+            }
+          ]
+        },
+        {
+          "text": "Microsoft investigated an outage affecting Azure and Microsoft 365 services and said it found no indication of a security breach. Meta also resolved a brief outage of Instagram, Facebook and WhatsApp. Separately, South Korea's first driverless taxi began service in Seoul with a safety operator aboard, and Kodiak began driverless freight runs for Ikea in Texas.",
+          "sources": [
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/business/2026/12/14/microsoft-outage-affects-flights-india/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4CU2SoK"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "Environment",
+      "paragraphs": [
+        {
+          "text": "Raoni Metuktire, the Amazonian Indigenous leader known for resisting encroachment on Indigenous lands and deforestation, died in Brazil at an estimated age of 94, according to the Raoni Institute. He spent his final days in the Peixoto de Azevedo region of Mato Grosso state.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4Aks9px"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/world/amazonian-leader-raoni-metuktire-a-fierce-defender-of-indigenous-lands-dies-at-94"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html"
+            }
+          ]
+        },
+        {
+          "text": "The Trump administration halted disaster aid to Minnesota, the New York Times reported, following accusations by the president and officials that the state has tolerated abuse of federal programs.",
+          "sources": [
+            {
+              "name": "New York Times (Climate)",
+              "url": "https://www.nytimes.com/2026/12/14/climate/trump-minnesota-disaster-aid-halt.html"
+            }
+          ]
+        },
+        {
+          "text": "The EPA is preparing to close its searchable web archive on December 31, which researchers and public health advocates say endangers tens of thousands of historical records, The Verge reported.",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "itemsCollected": 483,
+    "storiesFound": 47,
+    "sources": [
+      {
+        "name": "Associated Press (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Reuters (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Guardian (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "NPR",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "NPR Politics",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "PBS NewsHour",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "CBS News",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "ABC News",
+        "items": 18,
+        "ok": true
+      },
+      {
+        "name": "New York Times (US)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Politico",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "The Hill",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "BBC US & Canada",
+        "items": 11,
+        "ok": true
+      },
+      {
+        "name": "Fox News Politics",
+        "items": 18,
+        "ok": true
+      },
+      {
+        "name": "National Review",
+        "items": 7,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "White House",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "White House Presidential Actions",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Department of Defense",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "BBC World",
+        "items": 19,
+        "ok": true
+      },
+      {
+        "name": "New York Times (World)",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "Washington Post (World)",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "Fox News World",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "Al Jazeera",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "DW (Germany)",
+        "items": 19,
+        "ok": true
+      },
+      {
+        "name": "South China Morning Post",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Economist",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "UN News",
+        "items": 7,
+        "ok": true
+      },
+      {
+        "name": "Ars Technica",
+        "items": 14,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "The Verge",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "BBC Technology",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Technology)",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "Fox News Tech",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "BBC Science & Environment",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Climate)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Inside Climate News",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "Mongabay",
+        "items": 13,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Energy & Environment)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "NOAA",
+        "items": 0,
+        "ok": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "pass": "triage",
+      "model": "claude-haiku-5-5",
+      "inputTokens": 55375,
+      "outputTokens": 3336,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0072
+    },
+    {
+      "pass": "writer",
+      "model": "claude-sonnet-5-5",
+      "inputTokens": 26520,
+      "outputTokens": 2981,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0828
+    }
+  ],
+  "totalCostUsd": 0.09
+}

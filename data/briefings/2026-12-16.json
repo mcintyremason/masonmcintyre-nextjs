@@ -1,0 +1,666 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T08:04:33.696Z",
+  "categories": [
+    {
+      "id": "world",
+      "name": "World",
+      "paragraphs": [
+        {
+          "text": "Russia and Ukraine exchanged 500 prisoners of war each on Tuesday in the first stage of what is expected to be the largest prisoner swap of the nearly five-year-old war. NPR and BBC reported the first part took place in Belarus after the swap was agreed during talks in Abu Dhabi last month. PBS reported it is due to be completed Wednesday, and the New York Times reported more than 3,000 prisoners are expected to return home in the exchange, which it said was brokered by the United States.",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-say-theyve-exchanged-500-prisoners-of-war-from-each-side"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html"
+            }
+          ]
+        },
+        {
+          "text": "The two-day G20 summit, hosted by President Trump at his Doral resort near Miami, ended Tuesday with a joint \"Doral Declaration.\" The declaration focuses on cutting regulatory red tape, energy, private-sector-led innovation including AI, and open supply chains. PBS and DW reported it did not mention Russia's war in Ukraine, and the South China Morning Post reported Brazil refused to sign it. The White House said Trump secured trade deals with India and Vietnam during the summit.",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/show/g20-ends-with-divisions-over-russia-and-ukraine-war-on-full-display"
+            },
+            {
+              "name": "White House",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/g20-no-mention-of-ukraine-in-final-doral-declaration/live-80214236?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3378289/g20-doral-declaration"
+            },
+            {
+              "name": "Fox News Politics",
+              "url": "https://www.foxnews.com/politics/trump-declares-america-undisputed-leader-world-g20-summit-concludes"
+            }
+          ]
+        },
+        {
+          "text": "At a closing news conference, Trump said he believes Putin wants a deal to end the war in Ukraine and does not believe Zelensky does, adding \"Now I may be wrong.\" The New York Times reported that other leaders at the summit had said ending the war was Putin's decision. Zelensky told Reuters on Tuesday he would step down and not seek re-election if it would help end the war, according to the Guardian and Washington Examiner.",
+          "sources": [
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6283548-trump-putin-deal-zelensky/"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/15/us/trump-zelensky-ukraine-war-russia-g20.html"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/16/ukraine-war-briefing-zelenskyy-step-down-president-to-end-conflict?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/world/4835600/zelensky-offers-step-down-russia-peace-deal/"
+            }
+          ]
+        },
+        {
+          "text": "Trump held a private dinner with Chinese leader Xi Jinping lasting more than 2.5 hours after the summit. Beijing's readout, reported by the South China Morning Post, said Trump signalled openness to expanding chip exports to China and said US policy on Taiwan is unchanged. Trump said he would discuss AI guardrails with Xi.",
+          "sources": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3378238/ai-table-trump-and-xi-sit-down-private-dinner-g20-ends"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/politics/watch-trump-says-hell-discuss-ai-guardrails-with-xi-after-g20"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit"
+            }
+          ]
+        },
+        {
+          "text": "In India, the death toll from a Sunday coal mine explosion in West Bengal's Kulti area rose to 18, officials said. At least 50 miners were trapped, and Reuters reported rescuers privately said chances of finding survivors are bleak. Rescue efforts were slowed by toxic gases, heat and debris, according to Al Jazeera.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://bsky.app/profile/reuters.com/post/3n4rekudsxc2q"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf"
+            }
+          ]
+        },
+        {
+          "text": "In Germany, Ulrich Siegmund, the first state premier from the far-right AfD, presented his Saxony-Anhalt government's agenda. It includes an office to organise \"remigration,\" a work requirement for asylum-seekers, and a move to cancel the state's contract with the regional public broadcaster. Parties in the coalition government in Berlin criticised the remigration plan.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/3XFhrwp"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/germany-news-parties-criticize-afd-s-saxony-anhalt-remigration-plan/live-80235752?maca=en-rss-en-all-1573-rdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "US",
+      "paragraphs": [
+        {
+          "text": "Minnesota prosecutors charged Border Patrol agent Jesus Ochoa, 44, with two counts of second-degree murder in the January shooting death of Alex Pretti in Minneapolis. Pretti, a U.S. citizen and intensive care nurse, was shot during an immigration enforcement operation. The New York Times reported he suffered 10 gunshot wounds according to the charges, and that the Justice Department says its own investigation continues.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4tYXsop"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/15/us/visual-analysis-pretti-shooting.html"
+            }
+          ]
+        },
+        {
+          "text": "A prosecutor told a judge Tuesday that a federal grand jury last week declined to indict former FBI Director James Comey in a classified leak case. A federal judge on Monday had dismissed the case, which accused him of authorizing a disclosure of classified information to a journalist.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/3XBP4PK"
+            },
+            {
+              "name": "NPR Politics",
+              "url": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/politics/grand-jury-refused-to-indict-comey-in-classified-leak-case-prosecutor-says"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/US/prosecutors-failed-secure-grand-jury-indictment-comey-judge/story?id=138954995"
+            }
+          ]
+        },
+        {
+          "text": "The House passed the revised Protect College Sports Act 218-205 on Tuesday, sending it back to the Senate. The bill regulates money in college sports and gives the NCAA an antitrust protection. The House had rejected an earlier version less than a week before.",
+          "sources": [
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/house/4835602/house-trump-college-sports-overhaul-senate/"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/house/6283784-house-passes-protect-college-sports-ncaa/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4jLkDiz"
+            }
+          ]
+        },
+        {
+          "text": "The Supreme Court turned away challenges to Texas and Louisiana laws on displaying the Ten Commandments in public schools. Separately, it denied an emergency appeal from a Washington state high school wrestler challenging rules allowing transgender athletes on girls' teams; Justices Alito and Thomas dissented.",
+          "sources": [
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/Politics/supreme-court-allows-ten-commandment-laws-texas-louisiana/story?id=138906368"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/3XOBatx"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/politics/supreme-court-wont-intervene-in-lawsuit-over-washington-states-trans-athlete-rules"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/supreme-court-declines-intervene-washington-transgender-athlete-policy/"
+            }
+          ]
+        },
+        {
+          "text": "Two LaGuardia air traffic controllers were fired for leaving the tower an hour early on the night an Air Canada jet hit a fire truck, killing both pilots, according to a Department of Transportation inspector general memo. Four House Republicans joined Democrats in blocking a $1.15 trillion defense policy bill on Tuesday.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4D4puTE"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3378242/us-fires-2-air-traffic-controllers-who-left-early-night-deadly-laguardia-crash"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/house/6283591-house-gop-blocks-ndaa/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business-markets",
+      "name": "Business & Markets",
+      "paragraphs": [
+        {
+          "text": "Asian stocks fell to a more than eight-month low on Wednesday, Reuters reported, amid worries about the AI trade and expected US interest rate hikes. The dollar held at a 21-month high, and gold fell. Goldman Sachs moved its forecast for the final Fed rate hike of the cycle to January after New York Fed President John Williams suggested a gradual pace of tightening was less likely.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4g8UlEG"
+            }
+          ]
+        },
+        {
+          "text": "Oil prices rose Wednesday from four-month lows after data showed an unexpected fall in US crude stockpiles and Middle East supply disruptions continued. Concern about weaker demand limited gains.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4lXE8FY"
+            }
+          ]
+        },
+        {
+          "text": "New York Attorney General Letitia James is investigating what Nvidia's board and executives knew about CEO Jensen Huang's extramarital affairs and dealings with a customer suspected of smuggling AI chips to China, the Wall Street Journal reported. The New York Times reported Huang told lawmakers in a classified briefing of more affairs with foreign nationals than he had previously acknowledged.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/3VTkkch"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/6283730-jensen-huang-other-affairs-foreign-women/"
+            }
+          ]
+        },
+        {
+          "text": "TSMC chose Brazos County, Texas, for a $22.6 billion chip campus, Governor Greg Abbott said. UK inflation held at 3.6% in November. The IMF approved release of about $900 million for Argentina. US wholesale prices fell 0.1% in November and were up 5.7% from a year earlier.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4BBaGKD"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/economy/wholesale-prices-dropped-0-1-last-month-on-plunging-energy-prices-but-inflation-remains-high"
+            }
+          ]
+        },
+        {
+          "text": "General Motors named former Tesla executive Sterling Anderson president, reporting to chair and CEO Mary Barra.",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/"
+            },
+            {
+              "name": "New York Times (Technology)",
+              "url": "https://www.nytimes.com/2026/12/15/business/general-motors-sterling-anderson-mary-barra.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "paragraphs": [
+        {
+          "text": "The FDA approved Grail's Galleri blood test, the first cleared to screen for dozens of cancer types with one blood draw. Ars Technica reported the test costs $800 and that experts raised concerns about false positives and false negatives.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/fda-approves-grail-galleri-cancer-blood-test/"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4fUAsRV"
+            },
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
+            }
+          ]
+        },
+        {
+          "text": "Commerce Secretary Howard Lutnick is to testify before the Senate Banking Committee on oversight of Nvidia's chip exports to China. CBS News reported records show China's military sought Nvidia AI chips for over 300 projects since 2023. TechCrunch reported Nvidia is pausing shipments of several AI chips to China. Reuters reported firms linked to blacklisted Inspur shipped at least $4 billion of computing technology to ByteDance after the blacklisting.",
+          "sources": [
+            {
+              "name": "BBC Technology",
+              "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/show/gina-raimondo-says-lutnick-unwound-safeguards-against-ai-chip-exports-to-china"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/chinas-military-sought-nvidia-ai-chips-for-over-300-projects-records-show/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4lRHSsz"
+            }
+          ]
+        },
+        {
+          "text": "UK Prime Minister Andy Burnham said after meeting AI company leaders at the G20 that a dangerous AI incident could be weeks or months away, including cyber-attacks that block access to bank accounts.",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/europe/article/3378291/uks-burnham-warns-ai-cyberattack-could-block-access-cash-savings"
+            },
+            {
+              "name": "BBC Technology",
+              "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "The EU approved Tesla's assisted-driving software for sale across the bloc; it requires a person behind the wheel. The New York Times announced an AI licensing deal with Google.",
+          "sources": [
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/eu-greenlights-assisted-driving-software-for-musk-s-tesla/a-80229749?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"
+            },
+            {
+              "name": "BBC Technology",
+              "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "Environment",
+      "paragraphs": [
+        {
+          "text": "Copernicus said global fire emissions fell to a 24-year low in 2026 as seasonal fires in Africa declined, despite intense fires in Europe, North America and parts of Asia.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/3Wqripz"
+            }
+          ]
+        },
+        {
+          "text": "Mongabay reported the strongest El Niño since records began in 1950 is affecting Pacific Islands, with drought, wildfires and threats to agriculture; governments have declared disasters or activated emergency responses. Ars Technica reported record Arctic greening and worsening ocean acidification in 2026.",
+          "sources": [
+            {
+              "name": "Mongabay",
+              "url": "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/"
+            },
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/"
+            }
+          ]
+        },
+        {
+          "text": "The EPA approved interstate smog plans from eight states that the Biden administration had found wholly or partially insufficient. Ofwat said water firms in England and Wales will cut bills by £209 million over poor performance.",
+          "sources": [
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/newsletters/energy-environment/6283659-trump-oks-smog-plans-biden-deemed-insufficient/"
+            },
+            {
+              "name": "BBC Science & Environment",
+              "url": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Ars Technica reported screwworm cases in Texas have tripled since early November.",
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "itemsCollected": 506,
+    "storiesFound": 254,
+    "sources": [
+      {
+        "name": "Associated Press (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Reuters (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Guardian (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "NPR",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "NPR Politics",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "PBS NewsHour",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "CBS News",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "ABC News",
+        "items": 19,
+        "ok": true
+      },
+      {
+        "name": "New York Times (US)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Politico",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "The Hill",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "BBC US & Canada",
+        "items": 12,
+        "ok": true
+      },
+      {
+        "name": "Fox News Politics",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "National Review",
+        "items": 7,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "White House",
+        "items": 8,
+        "ok": true
+      },
+      {
+        "name": "White House Presidential Actions",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Department of Defense",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "BBC World",
+        "items": 18,
+        "ok": true
+      },
+      {
+        "name": "New York Times (World)",
+        "items": 22,
+        "ok": true
+      },
+      {
+        "name": "Washington Post (World)",
+        "items": 7,
+        "ok": true
+      },
+      {
+        "name": "Fox News World",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "Al Jazeera",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "DW (Germany)",
+        "items": 23,
+        "ok": true
+      },
+      {
+        "name": "South China Morning Post",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Economist",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "UN News",
+        "items": 7,
+        "ok": true
+      },
+      {
+        "name": "Ars Technica",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "The Verge",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "BBC Technology",
+        "items": 8,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Technology)",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "Fox News Tech",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "BBC Science & Environment",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Climate)",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "Inside Climate News",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Mongabay",
+        "items": 16,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Energy & Environment)",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "NOAA",
+        "items": 3,
+        "ok": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "pass": "triage",
+      "model": "claude-haiku-5-5",
+      "inputTokens": 57703,
+      "outputTokens": 13850,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0127
+    },
+    {
+      "pass": "writer",
+      "model": "claude-sonnet-5-5",
+      "inputTokens": 21627,
+      "outputTokens": 3213,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0754
+    }
+  ],
+  "totalCostUsd": 0.0881
+}

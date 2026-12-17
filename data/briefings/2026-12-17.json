@@ -1,0 +1,670 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T08:11:27.444Z",
+  "categories": [
+    {
+      "id": "world",
+      "name": "World",
+      "paragraphs": [
+        {
+          "text": "Russia and Ukraine exchanged 502 prisoners each on Wednesday, bringing the total released over two days to 2,004, in the largest prisoner swap of the war. The exchange took place in Belarus and was overseen by U.S. envoys Steve Witkoff and Jared Kushner. The New York Times reported that each side is set to release 1,702 soldiers in total and that the exchange is expected to continue later this month.",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/policy/international/6286587-trump-largest-russia-ukraine-prisoner-swap/"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html"
+            }
+          ]
+        },
+        {
+          "text": "Four Nepalese UN peacekeepers were killed on Wednesday when an Israeli artillery shell hit a UN position in the Golan Heights in southern Syria. The Israeli military said the shell struck the facility inadvertently and expressed regret. The New York Times reported that Israeli Prime Minister Gadi Eisenkot ordered an investigation. Nepal called for an investigation, and Syria's Foreign Ministry condemned the strike and called for the withdrawal of Israeli forces from Syrian territory.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/49px4uE"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/world/2026/12/16/israeli-military-says-it-inadvertently-struck-un-facility-syria/"
+            },
+            {
+              "name": "Fox News World",
+              "url": "https://www.foxnews.com/world/israeli-forces-fire-syria-compound-by-mistake-killing-four-un-peacekeepers"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "UN News",
+              "url": "https://news.un.org/feed/view/en/story/2026/12/1169017"
+            }
+          ]
+        },
+        {
+          "text": "President Trump told Reuters that Taiwan was not much discussed in his meeting with Chinese President Xi Jinping, after China's readout cited him as speaking about Taiwan's president. China said Trump told Xi the U.S. is willing to export more chips; the White House has not released its own readout. The Washington Post reported that White House officials denied Trump changed U.S. policy on Taiwan or chips, and ABC News reported the administration said there is no change in chip policy.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4jUVK2P"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735"
+            },
+            {
+              "name": "Fox News Politics",
+              "url": "https://www.foxnews.com/politics/china-says-trump-told-xi-us-willing-export-more-chips"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/world/2026/12/16/white-house-pushes-back-china-account-trump-xi-dinner/"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/16/us/china-trump-xi-dinner-g20.html"
+            }
+          ]
+        },
+        {
+          "text": "The Philippine Senate began voting on Thursday in the impeachment trial of Vice President Sara Duterte, ending a 23-week process. South China Morning Post reported that the first vote went against her. She faces a possible conviction on charges of amassing unexplained wealth, which could remove her from office.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4lQOzLA"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378457/first-vote-goes-against-sara-duterte-philippine-senate-decides-impeachment-fate"
+            }
+          ]
+        },
+        {
+          "text": "The death toll from an explosion at an Indian coal mine rose to 33 on Thursday, officials said. About 60 miners had been trapped underground, and dozens remain trapped.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/49ucSYo"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "US",
+      "paragraphs": [
+        {
+          "text": "President Trump vetoed the Epstein Files Transparency Act II on Wednesday, minutes before it would have become law. The bill, which would compel release of more Justice Department records on Jeffrey Epstein, passed the House 419-4 and the Senate by unanimous consent. Trump called it unconstitutional and said it would harm victims and innocent witnesses. Lawmakers said they would seek to override the veto.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4a1XMcQ"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/"
+            },
+            {
+              "name": "Fox News Politics",
+              "url": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/us-president-donald-trump-vetoes-epstein-files-bill/a-80246739?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3378427/trump-vetoes-bill-release-epstein-files-old-yesterdays-news"
+            }
+          ]
+        },
+        {
+          "text": "Minnesota prosecutors charged Border Patrol agent Jesus Ochoa with two counts of second-degree murder in the shooting death of Alex Pretti in Minneapolis. A judge issued a nationwide arrest warrant on Tuesday. Court records say his whereabouts are unknown, and he is believed to be in Texas. The Justice Department opposes his arrest.",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/show/minnesota-charges-against-agent-in-pretti-killing-set-up-state-federal-legal-battle"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/video/us/100000011344713/why-the-agent-who-shot-alex-pretti-was-charged-with-murder.html"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "The House voted 333-88 to extend FISA Section 702 surveillance authority until June 17, 2027, after Democrats reached a deal with the White House on disclosing how Justice Department settlement funds are used. The House also passed the ROTOR Act, an aviation safety package based on the 2025 midair collision near Washington, sending it to Trump.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/3VPNola"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/house/6286626-house-extends-fisa-section-702/"
+            },
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/house/4837181/house-passes-fisa-spy-program-extension/"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/house-aviation-safety-bill-rotor-act-dca-crash/"
+            }
+          ]
+        },
+        {
+          "text": "The House rejected the $1.15 trillion National Defense Authorization Act 205-216, the third failed vote in two weeks. Separately, the Supreme Court agreed to hear the appeal of the roughly $83 million defamation judgment won by E. Jean Carroll against Trump. It also agreed to review New Jersey's 10-round limit on gun magazines.",
+          "sources": [
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/house/6286235-house-rejects-ndaa-third-attempt/"
+            },
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/house/4837167/gop-revolt-sinks-ndaa-annual-defense-bill/"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/supreme-court-trump-e-jean-carroll/"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/US/supreme-court-hear-trumps-appeal-83-million-jean/story?id=138974069"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business-markets",
+      "name": "Business & Markets",
+      "paragraphs": [
+        {
+          "text": "Commerce Secretary Howard Lutnick is to testify before the Senate Banking Committee on Thursday about oversight of Nvidia chip exports to China. CBS News reported on a State Department cable saying officials in Taiwan warned six months ago of large-scale chip smuggling to China, with evidence that at least $1.2 billion of chips and hardware were diverted. Cantor Fitzgerald said nearly all of its Nvidia trades since Lutnick joined Commerce were hedges for client transactions.",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4jKIOOa"
+            }
+          ]
+        },
+        {
+          "text": "New York's attorney general is investigating Nvidia, a source told the AP, after CEO Jensen Huang disclosed extramarital affairs. ABC News reported the investigation is civil. Fox News and the BBC reported that Huang told Congress of more encounters with foreign nationals than first disclosed.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4AtnlOK"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/US/new-york-attorney-general-investigating-nvidias-jensen-huang/story?id=138972119"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Fox News Tech",
+              "url": "https://www.foxnews.com/tech/nvidia-ceo-jensen-huang-reportedly-tells-congress-affairs-foreign-women"
+            }
+          ]
+        },
+        {
+          "text": "The dollar hovered near a 21-month high on Thursday ahead of ECB and Bank of England decisions. Oil rose 2% in early trade after attacks on tankers in the Middle East. Asian stocks rose after gains on Wall Street. The Bank of England looks set to raise rates, Reuters reported, with a divided committee expected.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4jRsM3Q"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            }
+          ]
+        },
+        {
+          "text": "Police near Los Angeles recovered an estimated $200 million in stolen Nvidia chips after chasing a stolen tractor-trailer, and two men were arrested. Santos and its partners approved a $13.85 billion investment in the Papua LNG project. Japan is considering about 40 trillion yen in new debt issuance for the fiscal year starting in April, according to sources.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4u2Wwzq"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4jTgRE5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "paragraphs": [
+        {
+          "text": "Google agreed to pay $1 billion in a settlement with the Federal Trade Commission, which had accused it of deceptively integrating AI into its software. Google said it will let K-12 schools use Search without AI Overviews, AI Mode or Lens. This reverses its earlier position that AI could not be disabled in school products.",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/google-agrees-to-pay-1-billion-allow-schools-to-turn-off-ai-search-features-in-ftc-settlement/"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+            },
+            {
+              "name": "New York Times (Technology)",
+              "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html"
+            }
+          ]
+        },
+        {
+          "text": "A group of four states led by New Mexico sued OpenAI, Anthropic and Google, asking a federal court to require safety measures for frontier AI and to make AI firms liable for harms caused by their models. The attorneys general are relying on existing negligence and public nuisance laws.",
+          "sources": [
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+            },
+            {
+              "name": "New York Times (Technology)",
+              "url": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html"
+            }
+          ]
+        },
+        {
+          "text": "President Trump announced that Amazon and Microsoft will sign the White House Accord on Super Intelligence. Trump also told Reuters that Xi Jinping appears \"inclined to do something\" on AI guardrails.",
+          "sources": [
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/white-house/4837113/trump-amazon-microsoft-sign-white-house-ai-accord/"
+            },
+            {
+              "name": "BBC Technology",
+              "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/what-we-know-about-trumps-conversation-with-chinas-xi-on-ai-safety/"
+            }
+          ]
+        },
+        {
+          "text": "The Trump administration launched a tracker of AI's effect on jobs and said jobs are so far changing rather than being eliminated. Meta rolled out teen safety features, including break reminders, following its settlement with states. At least 30 major Australian businesses and government bodies have been hit by cyberattacks over two weeks, and Woolworths said its hacked websites will be down until next year.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4fyjFE2"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/economy/ap-report-trump-administration-says-ai-is-changing-jobs-so-far-not-eliminating-them-in-a-new-tracker"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (Technology)",
+              "url": "https://www.nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/politics/article/3378395/cyberattacks-surge-across-asia-ai-supercharges-hacks"
+            },
+            {
+              "name": "BBC Technology",
+              "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "Environment",
+      "paragraphs": [
+        {
+          "text": "The International Energy Agency found that global coal use reached a record high, as oil and gas disruptions in the Strait of Hormuz during the Iran war reversed a projected decline in coal demand.",
+          "sources": [
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html"
+            }
+          ]
+        },
+        {
+          "text": "The UK Met Office said 2026 will likely be the UK's warmest year since records began in 1884, with an average temperature of about 10.25C, beating the record set last year. A new report said the entire length of the Great Barrier Reef is at risk of severe coral bleaching in the coming months.",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "BBC Science & Environment",
+              "url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "The Energy Department announced a conditional loan commitment of up to $4.3 billion to Fervo Energy for an enhanced geothermal plant in Utah being built to supply Google. Separately, record rainfall in Florida in November and December has caused persistent flooding, with up to 30 inches in Seminole County.",
+          "sources": [
+            {
+              "name": "New York Times (Climate)",
+              "url": "https://www.nytimes.com/2026/12/16/climate/geothermal-fervo-energy-department-trump.html"
+            },
+            {
+              "name": "Washington Examiner (Energy & Environment)",
+              "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4835830/energy-department-largest-geothermal-project-utah/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/"
+            },
+            {
+              "name": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/16122026/florida-el-nino-record-rainfall/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "itemsCollected": 511,
+    "storiesFound": 54,
+    "sources": [
+      {
+        "name": "Associated Press (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Reuters (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Guardian (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "NPR",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "NPR Politics",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "PBS NewsHour",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "CBS News",
+        "items": 29,
+        "ok": true
+      },
+      {
+        "name": "ABC News",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "New York Times (US)",
+        "items": 24,
+        "ok": true
+      },
+      {
+        "name": "Politico",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "The Hill",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "BBC US & Canada",
+        "items": 16,
+        "ok": true
+      },
+      {
+        "name": "Fox News Politics",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "National Review",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "White House",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "White House Presidential Actions",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Department of Defense",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "BBC World",
+        "items": 17,
+        "ok": true
+      },
+      {
+        "name": "New York Times (World)",
+        "items": 28,
+        "ok": true
+      },
+      {
+        "name": "Washington Post (World)",
+        "items": 13,
+        "ok": true
+      },
+      {
+        "name": "Fox News World",
+        "items": 8,
+        "ok": true
+      },
+      {
+        "name": "Al Jazeera",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "DW (Germany)",
+        "items": 22,
+        "ok": true
+      },
+      {
+        "name": "South China Morning Post",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Economist",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "UN News",
+        "items": 7,
+        "ok": true
+      },
+      {
+        "name": "Ars Technica",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "The Verge",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "BBC Technology",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Technology)",
+        "items": 8,
+        "ok": true
+      },
+      {
+        "name": "Fox News Tech",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "BBC Science & Environment",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Climate)",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "Inside Climate News",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "Mongabay",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Energy & Environment)",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "NOAA",
+        "items": 0,
+        "ok": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "pass": "triage",
+      "model": "claude-haiku-5-5",
+      "inputTokens": 58445,
+      "outputTokens": 3521,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0076
+    },
+    {
+      "pass": "writer",
+      "model": "claude-sonnet-5-5",
+      "inputTokens": 22992,
+      "outputTokens": 2961,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0756
+    }
+  ],
+  "totalCostUsd": 0.0832
+}

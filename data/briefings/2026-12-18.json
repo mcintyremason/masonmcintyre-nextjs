@@ -1,0 +1,663 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T08:11:46.014Z",
+  "categories": [
+    {
+      "id": "world",
+      "name": "World",
+      "paragraphs": [
+        {
+          "text": "Cuba said it has updated its defence plans and stepped up military preparations, warning it is preparing for possible US airstrikes, as it reported intensified US surveillance flights. Fox News reported that high-level planning for a potential US military operation in Cuba is underway, with Southern Command and special operations leaders involved. Fox News also reported, citing officials, that the Pentagon is sending hundreds of US troops to Guantánamo Bay for training exercises.",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/18/cuba-boosts-military-defences-us-surveillance-flights?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "Fox News World",
+              "url": "https://www.foxnews.com/world/washington-ramps-high-level-planning-possible-military-operation-cuba-report"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "text": "The New York Times reported that health officials are trying to stop an Ebola outbreak in Congo from travelling down the Congo River to Kinshasa, a city of 17 million, and that those efforts are faltering. In the town of Bafwasende, the response effectively collapsed after a nurse was killed and a new treatment center was firebombed. Aid workers and medical staff have left and suspected patients are being turned away.",
+          "sources": [
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html"
+            }
+          ]
+        },
+        {
+          "text": "An Israeli artillery strike on Wednesday killed four Nepalese UN peacekeepers and injured 11 others in southern Syria, in the UN Disengagement Observer Force zone in the Golan. The UN Security Council met on Thursday to discuss the force. Dozens of Nepalis protested outside Israel's embassy in Kathmandu on Friday, and Nepal's foreign minister was planning a trip to Israel and then Syria.",
+          "sources": [
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/south-asia/article/3378591/nepalis-demand-israel-answer-attack-after-un-peacekeepers-killed-syria"
+            },
+            {
+              "name": "UN News",
+              "url": "https://news.un.org/feed/view/en/story/2026/12/1169019"
+            }
+          ]
+        },
+        {
+          "text": "The Philippine Senate, sitting as an impeachment court, found Vice President Sara Duterte guilty on Thursday of amassing unexplained wealth. The verdict removes her from office and bars her from public office permanently. BBC reported she said she accepts the verdict.",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/world/2026/12/17/sara-duterte-convicted-philippines-impeachment-trial/"
+            }
+          ]
+        },
+        {
+          "text": "An Australian royal commission's final report on antisemitism found no intelligence failure that could have prevented the shooting at a Hanukkah celebration at Bondi Beach, in which two gunmen killed 15 people. The New York Times reported the report also found a flawed process allowed the gunmen to obtain firearms.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4u0nbNb"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/bondi-attack-may-not-have-been-preventable-australia-inquiry-says/a-80260413?maca=en-rss-en-all-1573-rdf"
+            }
+          ]
+        },
+        {
+          "text": "The death toll from an explosion at an underground coal mine in eastern India rose to 42 on the sixth day of rescue operations. Rescuers were working against toxic gases, and hopes of finding trapped workers alive were fading.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4lWFEbr"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "text": "US Southern Command said it carried out a lethal strike on a vessel in the Caribbean on Thursday, killing three people. CBS News reported the US strikes on alleged drug boats have killed more than 250 people since September 2025.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4D37sRD"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-caribbean/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "US",
+      "paragraphs": [
+        {
+          "text": "Congress overrode President Trump's veto of the Epstein Files Transparency Act II, making it law less than a day after he vetoed it. The House voted 415-5 and the Senate voted 98-1 to override. Trump said he has \"nothing to hide\"; he had argued the bill put victims' privacy at risk and exposed officials to legal attack. The New York Times reported that Blanche said he would challenge the law in court.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4gGsYSC"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/videos/c6jreez4ln7ro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/17/us/politics/epstein-bill-trump-veto-blanche-court.html"
+            },
+            {
+              "name": "Fox News Politics",
+              "url": "https://www.foxnews.com/politics/senate-overrides-trumps-epstein-files-veto-tuberville-casts-lone-no-vote"
+            }
+          ]
+        },
+        {
+          "text": "A Census Bureau report found the US population grew by about 507,800 over the past year, driven by natural increase, at the slowest rate on record. More people left the country than arrived, the first net migration loss since the 1950s. NPR reported 17 states and Washington, D.C. lost population.",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3378555/more-people-leave-us-arrive-first-time-72-years-amid-immigration-crackdown"
+            }
+          ]
+        },
+        {
+          "text": "The Arkansas Supreme Court suspended Chief Justice Karen Baker on Thursday amid a scandal over tampering with bar exams. In an unsigned opinion, the court said she engaged in conduct causing serious and irreparable harm to the administration of justice. The New York Times reported her son potentially benefited from the scheme.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4BDZYTD"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/regulation/court-battles/6289552-arkansas-supreme-court-chief-justice-suspended-bar-exam-scandal/"
+            }
+          ]
+        },
+        {
+          "text": "A family court judge released the 15-year-old girl charged in connection with the New York City subway beating that killed Jacky Liang, to live with her mother in Connecticut pending trial. She is not accused of murder but of attempted assault, menacing and fare evasion, per DW. Separately, a judge sentenced former death row inmate Richard Glossip to time served and probation in the 1997 Oklahoma motel killing.",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/nation/judge-releases-15-year-old-girl-arrested-after-nyc-subway-beating-that-killed-liang-jiecai"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/family-court-judge-grants-15-year-old-jacky-liang-case-suspect-release-to-her-mother/"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/new-york-15-year-old-girl-bailed-in-jacky-liang-murder-case/a-80260367?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/3Xwizm5"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/17/us/richard-glossip-death-row-inmate-sentence.html"
+            }
+          ]
+        },
+        {
+          "text": "Luigi Mangione faces sentencing Friday; prosecutors seek life in prison.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business-markets",
+      "name": "Business & Markets",
+      "paragraphs": [
+        {
+          "text": "The Bank of Japan raised its key interest rate to about 1.5% on Friday, a 31-year high, in a widely expected move. The yen stayed firm against the dollar and Japan's Nikkei extended gains.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/3YdnwjN"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4B34k6X"
+            }
+          ]
+        },
+        {
+          "text": "Oil was on track for a weekly gain of more than 5% as Iranian attacks on tankers revived supply concerns. Goldman Sachs said shipping costs would likely stay elevated until the Middle East conflict is resolved. The European Central Bank raised rates for the third time in 2026, citing an energy shock that began in March.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4DdwnSM"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700"
+            }
+          ]
+        },
+        {
+          "text": "Congress gave final approval to a bill banning vehicles from China, Russia, Iran and North Korea for at least 15 years, until at least 2042, and sent it to Trump. BBC noted Chinese cars are already effectively barred by high tariffs.",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (Technology)",
+              "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html"
+            }
+          ]
+        },
+        {
+          "text": "Block, parent of Cash App and Square, agreed to pay nearly $1 billion in fines and forfeited profits after federal prosecutors found it willfully loosened anti-money laundering policies. FIFA announced Netflix won US rights to the 2030 and 2034 men's World Cups.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/3WCmfCr"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/sports/2026/12/18/fifa-world-cup-2030-2034-netflix-broadcasting-rights-united-states-fox?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "text": "The average 30-year US mortgage rate fell to 7.15% from 7.23% last week, Freddie Mac said.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4jKR8xx"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "paragraphs": [
+        {
+          "text": "Commerce Secretary Howard Lutnick faced bipartisan questioning at a Senate Banking Committee hearing over Nvidia chips reaching China. He denied responsibility, rejected calls to resign, and said he knew of no way Nvidia CEO Jensen Huang put national security at risk. Lutnick said he would require chipmakers to add software making smuggled chips unusable.",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+            },
+            {
+              "name": "New York Times (Technology)",
+              "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html"
+            }
+          ]
+        },
+        {
+          "text": "The Senate Banking Committee asked Nvidia's board, its general counsel and a Commerce Department official to testify, some publicly next year and some in closed-door interviews.",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+            },
+            {
+              "name": "New York Times (Technology)",
+              "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html"
+            }
+          ]
+        },
+        {
+          "text": "The EU fined TikTok a record €1.9 billion under the Digital Services Act over addictive design and demanded changes such as removing infinite scroll and autoplay. TikTok said it strongly disagreed and would appeal.",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-all-1573-rdf"
+            }
+          ]
+        },
+        {
+          "text": "Google agreed to pay $1 billion and let students use its search without AI features in a settlement with the FTC. South Korea plans to double maximum prison terms for hacking after reported data breaches more than tripled this year. AMP said a third-party breach exposed data of nearly 4,950 people.",
+          "sources": [
+            {
+              "name": "New York Times (Technology)",
+              "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4lDoVtV"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "Environment",
+      "paragraphs": [
+        {
+          "text": "The New York Times reported the Trump administration is pursuing far fewer cases against companies accused of violating laws such as the Clean Air Act and Clean Water Act. Congress sent Trump a bipartisan bill providing up to $3.6 billion over two years for maintenance at national parks and public lands.",
+          "sources": [
+            {
+              "name": "New York Times (Climate)",
+              "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/newsletters/energy-environment/6289532-congress-passes-bipartisan-parks-bill/"
+            }
+          ]
+        },
+        {
+          "text": "AP reported federal officials found PFAS from sewage sludge used as fertilizer in milk and beef and downplayed the risk; the extent of contamination is unclear because regulators haven't comprehensively measured it.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4liLfc0"
+            },
+            {
+              "name": "Mongabay",
+              "url": "https://news.mongabay.com/short-article/2026/12/us-officials-found-forever-chemicals-from-sewage-sludge-in-milk-and-beef-they-downplayed-the-risk/"
+            }
+          ]
+        },
+        {
+          "text": "A mudslide in the Peruvian Andes killed at least 13 people, BBC reported, after heavy rain worsened by El Niño. The Met Office said 2026 will be the UK's warmest year on record. A UN loss and damage fund selected Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu as the first recipients.",
+          "sources": [
+            {
+              "name": "BBC Science & Environment",
+              "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Puerto Rico's power provider connected the island's largest solar and battery storage project to its grid.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4ByusXg"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "itemsCollected": 524,
+    "storiesFound": 70,
+    "sources": [
+      {
+        "name": "Associated Press (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Reuters (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Guardian (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "NPR",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "NPR Politics",
+        "items": 7,
+        "ok": true
+      },
+      {
+        "name": "PBS NewsHour",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "CBS News",
+        "items": 29,
+        "ok": true
+      },
+      {
+        "name": "ABC News",
+        "items": 22,
+        "ok": true
+      },
+      {
+        "name": "New York Times (US)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Politico",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "The Hill",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "BBC US & Canada",
+        "items": 16,
+        "ok": true
+      },
+      {
+        "name": "Fox News Politics",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "National Review",
+        "items": 8,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "White House",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "White House Presidential Actions",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Department of Defense",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "BBC World",
+        "items": 12,
+        "ok": true
+      },
+      {
+        "name": "New York Times (World)",
+        "items": 26,
+        "ok": true
+      },
+      {
+        "name": "Washington Post (World)",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "Fox News World",
+        "items": 8,
+        "ok": true
+      },
+      {
+        "name": "Al Jazeera",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "DW (Germany)",
+        "items": 24,
+        "ok": true
+      },
+      {
+        "name": "South China Morning Post",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Economist",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "UN News",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "Ars Technica",
+        "items": 12,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "The Verge",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "BBC Technology",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Technology)",
+        "items": 16,
+        "ok": true
+      },
+      {
+        "name": "Fox News Tech",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "BBC Science & Environment",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Climate)",
+        "items": 7,
+        "ok": true
+      },
+      {
+        "name": "Inside Climate News",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "Mongabay",
+        "items": 16,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Energy & Environment)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "NOAA",
+        "items": 0,
+        "ok": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "pass": "triage",
+      "model": "claude-haiku-5-5",
+      "inputTokens": 59601,
+      "outputTokens": 4486,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0082
+    },
+    {
+      "pass": "writer",
+      "model": "claude-sonnet-5-5",
+      "inputTokens": 28549,
+      "outputTokens": 3098,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0881
+    }
+  ],
+  "totalCostUsd": 0.0963
+}

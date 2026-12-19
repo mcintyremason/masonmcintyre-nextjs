@@ -14,7 +14,7 @@ My personal website built using [React](reactjs.org/), [Material-UI Component Li
 
 A GitHub Action (`.github/workflows/daily-briefing.yml`) generates a briefing every day starting at 3:00 AM Eastern:
 
-1. `yarn briefing:generate` collects the last ~26 hours from the feeds in `scripts/briefing/sources.ts`, runs two Claude passes (Haiku 5.5 groups, categorizes and ranks stories; Sonnet 5.5 writes one factual summary each for World, US, Business & Markets, Technology, and Environment), and writes `data/briefings/YYYY-MM-DD.json`. Token counts and cost go into that file and `data/briefings/usage.csv`.
+1. `yarn briefing:generate` collects the last ~26 hours from the feeds in `scripts/briefing/sources.ts`, runs two Claude passes (Haiku 5.5 groups, categorizes and ranks stories; Sonnet 5.5 writes one factual summary each for World, US, Business & Markets, AI, Technology, and Environment), and writes `data/briefings/YYYY-MM-DD.json`. Token counts and cost go into that file and `data/briefings/usage.csv`.
 2. The file is committed, the site rebuilds, and `/briefing` shows the latest day (`/briefing/YYYY-MM-DD` for past days).
 
 GitHub schedules run in UTC and are often late, so the workflow runs every hour at :17 and only acts when it's 3:00 AM Eastern or later and that day's briefing doesn't exist yet; a late, dropped or failed run is picked up by the next hour's. Vercel Cron also starts the workflow each morning at 08:00 UTC (3 AM EST / 4 AM EDT) through `pages/api/cron/briefing.ts` (schedule in `vercel.json`), since GitHub's own scheduled runs are often late; whichever run comes first makes the briefing. Run it by hand any time from the Actions tab.

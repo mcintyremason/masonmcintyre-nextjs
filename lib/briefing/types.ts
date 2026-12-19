@@ -9,6 +9,7 @@ export const CATEGORIES = [
   'World',
   'US',
   'Business & Markets',
+  'AI',
   'Technology',
   'Environment',
 ] as const

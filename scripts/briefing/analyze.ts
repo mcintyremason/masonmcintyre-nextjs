@@ -11,7 +11,9 @@ const TRIAGE_MODEL = 'claude-haiku-5-5'
 const WRITER_MODEL = 'claude-sonnet-5-5'
 
 // How many of the day's top stories per category the summary is written from.
+// AI gets more, so big policy stories don't crowd out new models and new uses.
 const STORIES_PER_CATEGORY = 10
+const AI_STORIES = 16
 
 // Stories in 'Other' (sports, entertainment, lifestyle…) are dropped.
 const TOPICS = [...CATEGORIES, 'Other'] as const
@@ -39,18 +41,20 @@ Each input line is one item: id | source | source region | published | headline 
 Do this:
 1. Group items that report the same event or development into one story. A story may have one item or many.
 2. Give each story a short neutral title and one topic. When a story fits more than one, use the first that fits in this order:
-   - "Technology": the tech industry and its products, AI, software, the internet, social media, cybersecurity, telecoms, semiconductors, spaceflight, and laws, court cases and regulation about technology.
+   - "AI": stories mainly about artificial intelligence: new AI models and their features; AI politics and policy (laws, regulation, elections, court cases, government use, safety, export controls on AI chips); and new uses of AI in people's lives (health, work, school, home, transport, science, public services). A story that only mentions AI, or is only about an AI company's finances, belongs under another topic.
+   - "Technology": the rest of the tech industry and its products, software, the internet, social media, cybersecurity, telecoms, semiconductors, spaceflight, and laws, court cases and regulation about technology.
    - "Environment": climate change, emissions, energy and climate policy, pollution, wildlife and conservation, environmental science findings, and extreme weather when the story is about its environmental causes or effects.
    - "Business & Markets": economy, markets, companies, trade, jobs, inflation, interest rates.
    - "US": other news mainly about the United States (politics, government, courts, national events, including disasters and their human toll).
    - "World": other news mainly about countries outside the US, including US foreign policy abroad.
-   - "Other": opinion, editorials, commentary and analysis pieces (even on serious topics), plus sports, entertainment, celebrity, lifestyle, health tips, science features outside the environment, product reviews and buying guides, recipes and puzzles.
+   - "Other": opinion, editorials, commentary and analysis pieces (even on serious topics), plus sports, entertainment, celebrity, lifestyle, health tips, science features outside AI and the environment, product reviews and buying guides, recipes and puzzles.
 3. Score importance from 1 to 10:
    - 9-10: major consequences for many people, nationally or globally (wars, elections, major laws, disasters, market shocks).
    - 6-8: significant policy, diplomatic, economic or security developments.
    - 3-5: notable but limited impact.
    - 1-2: minor, routine, or soft news.
-   More independent sources covering it is evidence of importance. Government press releases alone are not.
+   For AI stories, a new model or major feature from a leading AI company, or a new use of AI that reaches many people, is 6-8; small feature updates and company promotion are 1-3.
+   More independent sources covering it is evidence of importance. Government or company press releases alone are not.
 
 Every item id should appear in exactly one story. Use only the ids given.`
 
@@ -79,20 +83,21 @@ const WriterSchema = z.object({
   ),
 })
 
-const WRITER_SYSTEM = `You write a morning news briefing for one reader who wants to know what actually happened each day: facts only, no opinion, no spin. The briefing is exactly one summary for each of five categories: World, US, Business & Markets, Technology, and Environment.
+const WRITER_SYSTEM = `You write a morning news briefing for one reader who wants to know what actually happened each day: facts only, no opinion, no spin. The briefing is exactly one summary for each of six categories: World, US, Business & Markets, AI, Technology, and Environment.
 
 You receive, for each category, its most important stories of the last day, most important first. Under each story are the source items reporting it: id, outlet, headline and snippet.
 
 For each category, write a single summary of the day:
 - 3 to 5 short paragraphs, most important development first. Each paragraph is 2-4 sentences and covers one development, or a few closely related ones.
 - The opening sentence of the first paragraph states the single most important thing to know in that category today.
+- For AI, cover each of these that has a worthwhile story, in separate paragraphs: new models and what they can do; politics and policy around AI; new uses of AI in people's lives. Name the specific features or uses.
 - Leave out stories that add little; it is fine not to mention every story.
 - For each paragraph, list in sourceItemIds the ids of the items you drew on.
 
 Facts, not opinion:
 - Report only verifiable events: what happened, who did it, when, where, and figures. Leave out commentary, analysis, predictions and opinion pieces entirely.
 - No loaded or emotive words, no characterizations ("controversial", "sweeping", "slammed", "historic"), and no judgments of whether something is good or bad. Use the same plain wording whoever is involved.
-- Claims are not facts. When a government, party, official or group asserts something, attribute it ("the White House said", "Russia's defense ministry claimed") and do not present it as established.
+- Claims are not facts. When a government, company, party, official or group asserts something, including how well its own product performs, attribute it ("the White House said", "Russia's defense ministry claimed") and do not present it as established.
 - Prefer facts that several independent sources agree on. If only one source reports something, attribute it to that source. When sources disagree on a fact, state the disagreement plainly without taking a side.
 - Do not weigh a source as more or less credible because of who it is; weigh the facts by how well they are corroborated.
 - Use only facts stated in the source items. Do not add background from your own knowledge, and never guess at numbers, names or outcomes.
@@ -191,7 +196,9 @@ export const analyze = async (items: Item[]) => {
   // Shortlist the top stories in each category.
   const shortlist = CATEGORIES.map((name) => ({
     name,
-    stories: stories.filter((s) => s.topic === name).slice(0, STORIES_PER_CATEGORY),
+    stories: stories
+      .filter((s) => s.topic === name)
+      .slice(0, name === 'AI' ? AI_STORIES : STORIES_PER_CATEGORY),
   }))
 
   const writerInput = shortlist

@@ -11,7 +11,7 @@ import type { Lean, Region } from '../../lib/briefing/types'
 // lean:   rough editorial lean. Only used to keep the source list balanced across the spectrum;
 //         it is never shown to the summarizing model or on the page.
 //
-// Feeds checked 2026-12-07. Not included: AP and Reuters RSS (discontinued; both are pulled
+// Feeds checked 2026-12-07 (AI feeds 2026-12-19). Not included: AP and Reuters RSS (discontinued; both are pulled
 // from Bluesky instead), France 24 and Guardian RSS (block automated requests), WSJ RSS
 // (stale since Jan 2025), NHK English (no working feed found), State Department (refuses
 // requests that identify as a bot; its news still reaches us through the outlets above).
@@ -293,6 +293,124 @@ export const SOURCES: Source[] = [
     url: 'https://moxie.foxnews.com/google-publisher/tech.xml',
     region: 'mixed',
     lean: 'right',
+  },
+
+  // --- AI: news coverage (models, uses, industry) ---
+  {
+    name: 'New York Times (AI)',
+    type: 'rss',
+    url: 'https://www.nytimes.com/svc/collections/v1/publish/https://www.nytimes.com/spotlight/artificial-intelligence/rss.xml',
+    region: 'mixed',
+    lean: 'center-left',
+  },
+  {
+    name: 'TechCrunch (AI)',
+    type: 'rss',
+    url: 'https://techcrunch.com/category/artificial-intelligence/feed/',
+    region: 'mixed',
+    lean: 'center',
+  },
+  {
+    name: 'The Verge (AI)',
+    type: 'rss',
+    url: 'https://www.theverge.com/rss/ai-artificial-intelligence/index.xml',
+    region: 'mixed',
+    lean: 'center-left',
+  },
+  {
+    name: 'Wired (AI)',
+    type: 'rss',
+    url: 'https://www.wired.com/feed/tag/ai/latest/rss',
+    region: 'mixed',
+    lean: 'center-left',
+  },
+  {
+    name: 'MIT Technology Review (AI)',
+    type: 'rss',
+    url: 'https://www.technologyreview.com/topic/artificial-intelligence/feed',
+    region: 'mixed',
+    lean: 'center',
+  },
+  {
+    name: 'The Decoder',
+    type: 'rss',
+    url: 'https://the-decoder.com/feed/',
+    region: 'mixed',
+    lean: 'center',
+  },
+  {
+    name: 'STAT Health Tech',
+    type: 'rss',
+    url: 'https://www.statnews.com/category/health-tech/feed/',
+    region: 'us',
+    lean: 'center',
+  },
+
+  // --- AI: politics and policy ---
+  {
+    name: 'Politico Technology',
+    type: 'rss',
+    url: 'https://rss.politico.com/technology.xml',
+    region: 'us',
+    lean: 'center-left',
+  },
+  {
+    name: 'The Hill Technology',
+    type: 'rss',
+    url: 'https://thehill.com/policy/technology/feed/',
+    region: 'us',
+    lean: 'center',
+  },
+  {
+    name: 'Washington Examiner (Technology)',
+    type: 'rss',
+    url: 'https://www.washingtonexaminer.com/policy/technology/feed/',
+    region: 'us',
+    lean: 'right',
+  },
+  {
+    name: 'Nextgov (AI)',
+    type: 'rss',
+    url: 'https://www.nextgov.com/rss/artificial-intelligence/',
+    region: 'us',
+    lean: 'center',
+  },
+
+  // --- AI: model makers (their own announcements; Anthropic has no working feed) ---
+  {
+    name: 'OpenAI',
+    type: 'rss',
+    url: 'https://openai.com/news/rss.xml',
+    region: 'mixed',
+    lean: 'official',
+  },
+  {
+    name: 'Google AI',
+    type: 'rss',
+    url: 'https://blog.google/technology/ai/rss/',
+    region: 'mixed',
+    lean: 'official',
+  },
+  {
+    name: 'Google DeepMind',
+    type: 'rss',
+    url: 'https://deepmind.google/blog/rss.xml',
+    region: 'mixed',
+    lean: 'official',
+  },
+  {
+    name: 'Meta',
+    type: 'rss',
+    url: 'https://about.fb.com/news/feed/',
+    region: 'mixed',
+    lean: 'official',
+  },
+  {
+    name: 'Mistral AI',
+    type: 'rss',
+    url: 'https://mistral.ai/rss.xml',
+    region: 'mixed',
+    lean: 'official',
   },
 
   // --- Environment (The Guardian's environment section is above) ---

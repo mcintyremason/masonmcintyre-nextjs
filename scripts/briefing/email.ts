@@ -1,4 +1,4 @@
-// Emails today's summaries (World, US, Business & Markets, Technology, Environment), each linking back to its section on the site.
+// Emails today's summaries (World, US, Business & Markets, AI, Technology, Environment), each linking back to its section on the site.
 //
 //   yarn briefing:email            waits for the page to be live, then sends
 //   yarn briefing:email --preview  writes the email HTML to data/briefings/email-preview.html, sends nothing

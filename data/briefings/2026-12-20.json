@@ -1,0 +1,661 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T08:11:44.243Z",
+  "categories": [
+    {
+      "id": "world",
+      "name": "World",
+      "paragraphs": [
+        {
+          "text": "Talks to end the Iran war have stalled, and Iran has broadened the scope and intensity of strikes on vessels in the Strait of Hormuz and around the Persian Gulf, the Washington Post reported. Secretary of State Marco Rubio said the U.S. is no closer to ending the conflict, according to Al Jazeera, which reported Hormuz flows at 80%. Iran warned of a \"greater risk\" to U.S. troops if fighting resumes.",
+          "sources": [
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "text": "Thousands of anti-government protesters rallied in Tel Aviv on Saturday night, the largest protest since Gadi Eisenkot took office as prime minister earlier this month. Former prime minister Benjamin Netanyahu had called for the rally and addressed the crowd by video. Protesters blocked the Ayalon Highway and lit bonfires, and police used water cannons and tear gas. Police gave differing figures: Al Jazeera cited 43 officers injured and 45 arrests, the New York Times reported at least 20 arrests, and the South China Morning Post cited 29 officers injured.",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/world/2026/12/19/netanyahu-rallies-protesters-against-israels-new-government/"
+            },
+            {
+              "name": "Fox News World",
+              "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3378731/israel-protests-turn-violent-netanyahu-calls-toppling-eisenkots-government"
+            }
+          ]
+        },
+        {
+          "text": "The New York Times reported that U.S. intelligence believes Russia's GRU was behind the December 12 explosions at the Pva Iskra explosives factory in Baric, Serbia. At least 16 people were killed and more than 1,700 injured, according to the Times. Serbia said it is not ruling out any cause, including sabotage, and is seeking international help with the investigation.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/policy/international/6292978-u-s-suspects-russia-serbia-explosions/"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says"
+            }
+          ]
+        },
+        {
+          "text": "Romanian President Nicușor Dan accused Russia of drone attacks on three merchant ships in the Black Sea, one of which was set ablaze, saying Romania has evidence from drone debris. An F-16 also shot down a drone in Romanian airspace, DW reported.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Fox News World",
+              "url": "https://www.foxnews.com/world/romanian-president-blames-russia-black-sea-drone-strikes-warns-wider-war-europe"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships"
+            }
+          ]
+        },
+        {
+          "text": "Cuban President Miguel Diaz-Canel said anyone attacking Cuba would find \"hell on Earth,\" responding to U.S. threats. U.N. Ambassador Mike Waltz said that if the U.S. intervenes, Cubans' situation \"will be far better,\" and cited charges against Raúl Castro. Separately, security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina, leaving at least seven dead and 61 injured, according to AP and Al Jazeera.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/americas/article/3378739/cuba-fires-back-trumps-toppling-threats-hell-earth-warning"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4DrrN3s"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "US",
+      "paragraphs": [
+        {
+          "text": "The Senate passed the Protect College Sports Act 71-27 early Sunday, sending the bill to President Trump for his signature. It sets national rules on athlete compensation and transfers and would give the NCAA antitrust protection from litigation over enforcement of its rules.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4jYvoOR"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4jQNNgj"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/"
+            }
+          ]
+        },
+        {
+          "text": "Secretary of State Marco Rubio issued an order determining that Somali refugees who have not obtained permanent residence are a potential national security threat, clearing the way for deportation of more than 4,400 people. The State Department said they present a \"persistent terrorist threat.\" CBS reported ICE has asked USCIS for a list of Somali immigrants who could be arrested.",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/politics/2026/12/19/trump-administration-paves-way-deport-more-than-4000-somali-refugees/"
+            }
+          ]
+        },
+        {
+          "text": "The Senate confirmed more than 100 Trump executive branch nominees, including Brian Johnson to lead the Consumer Financial Protection Bureau. It rejected Christopher Mufarrige's nomination to the Federal Trade Commission. It also confirmed Brian Meyers as a district judge, the 64th Trump district court judge of this Congress.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4DcmZP5"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4jZRS0q"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/senate/6293006-trump-judicial-nominee-confirmed-nc/"
+            }
+          ]
+        },
+        {
+          "text": "Vice President JD Vance was booed and heckled at Turning Point USA's AmericaFest in Phoenix on Saturday. He acknowledged the midterm results were disappointing for Republicans and called critics \"a few ankle biters.\"",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4lYz5oL"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html"
+            }
+          ]
+        },
+        {
+          "text": "Ohio's Supreme Court ruled 6-1 to uphold the state's ban on hormone therapy and puberty blockers for minors, overturning a lower-court ruling. Separately, the Pentagon said a U.S. strike on an alleged drug boat in the Caribbean killed four people Saturday, the third strike in three days. Three people survived a Friday strike in the Eastern Pacific.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4geOTQI"
+            },
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/policy/healthcare/4840807/ohio-supreme-court-upholds-ban-puberty-blockers-transgender-youth/"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/3YlinpT"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/policy/defense/6292825-southcom-drug-boat-strike-three-rescued/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business-markets",
+      "name": "Business & Markets",
+      "paragraphs": [
+        {
+          "text": "Scrutiny of Nvidia and chip export controls continued in Washington. The Commerce Department added Long Wins Ltd. to its Entity List the day after Commerce Secretary Howard Lutnick was questioned over not blacklisting companies accused of helping China obtain AI technology. Senate Banking Chair Tim Scott sent letters to four departments asking them to preserve records related to Nvidia.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/"
+            },
+            {
+              "name": "The Hill Technology",
+              "url": "https://thehill.com/policy/technology/6292675-tim-scott-nvidia-records/"
+            }
+          ]
+        },
+        {
+          "text": "Senators are making a last-ditch effort to pass three chip export control bills on their own after the annual defense bill stalled.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "url": "https://thehill.com/policy/technology/6292094-senate-pushes-chip-export-bills/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "paragraphs": [
+        {
+          "text": "Meta released Muse Glimmer 1.5, an open 30-billion-parameter model that runs on a single 24GB graphics card. According to Artificial Analysis, it outperforms other open models under 50 billion parameters. OpenAI launched Skydive, which lets ChatGPT control computers on macOS and Windows using a live video feed of the screen; Pro users in Europe are excluded at launch. Anthropic released Rattle, a research programming language for formally verifying code down to machine level.",
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
+            }
+          ]
+        },
+        {
+          "text": "Former OpenAI and Anthropic researchers alleged in sworn declarations that both companies weakened safety standards under competitive pressure. Four U.S. state attorneys general are pushing for independent safety oversight. Anthropic said it will block Claude requests related to pretraining large language models starting with its next Opus model, while its own labs are exempt. Google DeepMind's Neel Nanda resigned, warning that control of AI could be lost.",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+            },
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+            }
+          ]
+        },
+        {
+          "text": "Revelen, an AI system used by about a dozen U.S. police departments, matches bullet casings photographed with a smartphone to past cases in minutes. The ATF warns it could fragment the national NIBIN database. An FAA air traffic controller said the rollout of an AI tool called SMART has left colleagues \"confused and frustrated.\"",
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "Environment",
+      "paragraphs": [
+        {
+          "text": "The New York Times reported that a record El Niño is disrupting global markets, with effects expected to continue into the new year. In Ecuador, rains tied to El Niño killed at least 12 people, with rescuers searching for survivors in San Vicente.",
+          "sources": [
+            {
+              "name": "New York Times (Climate)",
+              "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html"
+            }
+          ]
+        },
+        {
+          "text": "Chile suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago; a criminal investigation is under way.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf"
+            }
+          ]
+        },
+        {
+          "text": "AP reported that U.S. officials learned years ago that forever chemicals in sewage sludge fertilizer can transfer into food, and that new testing found them in milk and beef. The Trump administration is aiming to finalize methane rules for oil and gas. The Guardian reported Sellafield's cleanup cost forecast rose £40bn in a year to £190.7bn, with completion moved from 2120 to 2145.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/49rkCKT"
+            },
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "itemsCollected": 370,
+    "storiesFound": 34,
+    "sources": [
+      {
+        "name": "Associated Press (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Reuters (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Guardian (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "NPR",
+        "items": 8,
+        "ok": true
+      },
+      {
+        "name": "NPR Politics",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "PBS NewsHour",
+        "items": 11,
+        "ok": true
+      },
+      {
+        "name": "CBS News",
+        "items": 23,
+        "ok": true
+      },
+      {
+        "name": "ABC News",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "New York Times (US)",
+        "items": 14,
+        "ok": true
+      },
+      {
+        "name": "Politico",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "The Hill",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "BBC US & Canada",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Fox News Politics",
+        "items": 17,
+        "ok": true
+      },
+      {
+        "name": "National Review",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "White House",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "White House Presidential Actions",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Department of Defense",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "BBC World",
+        "items": 14,
+        "ok": true
+      },
+      {
+        "name": "New York Times (World)",
+        "items": 14,
+        "ok": true
+      },
+      {
+        "name": "Washington Post (World)",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "Fox News World",
+        "items": 7,
+        "ok": true
+      },
+      {
+        "name": "Al Jazeera",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "DW (Germany)",
+        "items": 21,
+        "ok": true
+      },
+      {
+        "name": "South China Morning Post",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Economist",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "UN News",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Ars Technica",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "The Verge",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "BBC Technology",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Technology)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Fox News Tech",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "New York Times (AI)",
+        "items": 7,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "The Verge (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Wired (AI)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "MIT Technology Review (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "The Decoder",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "STAT Health Tech",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Politico Technology",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "The Hill Technology",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Technology)",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Nextgov (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "OpenAI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Google AI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Google DeepMind",
+        "items": 0,
+        "ok": false,
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      },
+      {
+        "name": "Meta",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Mistral AI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "BBC Science & Environment",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Climate)",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "Inside Climate News",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Mongabay",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Energy & Environment)",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "NOAA",
+        "items": 0,
+        "ok": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "pass": "triage",
+      "model": "claude-haiku-5-5",
+      "inputTokens": 44120,
+      "outputTokens": 2619,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0057
+    },
+    {
+      "pass": "writer",
+      "model": "claude-sonnet-5-5",
+      "inputTokens": 17478,
+      "outputTokens": 2745,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0624
+    }
+  ],
+  "totalCostUsd": 0.0681
+}

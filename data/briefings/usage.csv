@@ -29,3 +29,5 @@ date,pass,model,input_tokens,output_tokens,cache_read_tokens,cache_write_tokens,
 2026-12-21,writer,claude-sonnet-5-5,20653,2902,0,0,0.0703
 2026-12-22,triage,claude-haiku-5-5,59063,14426,0,0,0.0131
 2026-12-22,writer,claude-sonnet-5-5,25457,3233,0,0,0.0832
+2026-12-23,triage,claude-haiku-5-5,58489,5837,0,0,0.0088
+2026-12-23,writer,claude-sonnet-5-5,20205,3299,0,0,0.0734

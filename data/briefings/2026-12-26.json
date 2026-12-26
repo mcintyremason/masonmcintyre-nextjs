@@ -1,0 +1,673 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T08:11:47.776Z",
+  "categories": [
+    {
+      "id": "world",
+      "name": "World",
+      "paragraphs": [
+        {
+          "text": "Kyiv was hit by missiles shortly after a 48-hour Christmas ceasefire between Russia and Ukraine ended, Mayor Vitali Klitschko said on Saturday, urging residents to stay in shelters. BBC reported one person killed and 13 injured in a strike that damaged a residential building and an educational institution, and said much of the city was left without water. The truce was the first of three planned for the holiday period; DW reported it largely held, though Russia and Ukraine each accused the other of violating it.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4k9FFq0"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "Fox News World",
+              "url": "https://www.foxnews.com/world/russia-ukraine-trade-blame-over-drone-strikes-violating-christmas-ceasefire"
+            }
+          ]
+        },
+        {
+          "text": "The US Navy warship Hershel \"Woody\" Williams was spotted off the coast of Cuba over the Christmas holiday in a video taken by cruise ship passengers and verified by Reuters. The Pentagon said the US is conducting \"training events\" in the area. Fox News reported Cuba is conducting air-raid drills and deploying troops, and Trinidad and Tobago said it will withdraw diplomatic personnel from Havana over concerns about a potential US military intervention, with the downgrade effective immediately.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4kxoXBp"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/"
+            },
+            {
+              "name": "Fox News World",
+              "url": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4keghj5"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/politics/trinidad-and-tobago-pulls-diplomats-from-cuba-as-fears-of-u-s-military-intervention-grow"
+            }
+          ]
+        },
+        {
+          "text": "Finnish President Alexander Stubb said an object shot down in Finnish airspace was \"highly likely\" a Russian Kh-101 cruise missile carrying explosives. He said there was no indication of a targeted attack on Finland. Finland summoned Russia's ambassador, and NATO said it will continue to strengthen its eastern defences.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4B0LrBx"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/world/finnish-president-says-its-highly-likley-downed-object-was-a-russian-cruise-missile"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            }
+          ]
+        },
+        {
+          "text": "An attack by Boko Haram on a Chadian military patrol in the Lake Chad region killed 56 soldiers and wounded 145, the Chadian army said. The army said it killed more than 200 of the group's fighters. Separately, a stampede at a Christmas charity event in Calabar, Nigeria, killed at least 19 people and injured 12, police said, and police are investigating the cause.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/49C5D0L"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4k76EE9"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/africa/article/3379372/stampede-christmas-charity-event-nigeria-leaves-least-19-dead"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
+            }
+          ]
+        },
+        {
+          "text": "Ethiopia said it is concerned by escalating fighting on its western border between Sudan's army and the Rapid Support Forces, and denied that attacks came from its territory. Sudan's foreign minister called alleged Ethiopian aggression through the RSF a \"declaration of war\". Elsewhere, floods in Kinshasa killed at least 115 people, and Japan's Cabinet approved a record defense budget of more than $82.8 billion.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4ahvACV"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/environment/2026/dec/26/kinshasa-floods-deadly-clogged-rivers-overflow-dr-congo?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/world/at-least-115-people-killed-in-congo-during-days-of-flooding-in-kinshasa"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4B0UZfR"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "US",
+      "paragraphs": [
+        {
+          "text": "Winter storms continued to disrupt US holiday travel into the long weekend. FlightAware data cited by The Hill showed more than 11,000 flights delayed and over 800 cancelled on Friday. The storms also caused flooding, downed trees and power outages, with the Northeast hardest hit, and new severe weather affected the Great Lakes and West Coast.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4kagkfR"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel/"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Rep. Robert Garcia, incoming chair of the House Oversight Committee, and the Justice Department disagreed over the release of Epstein records. The DOJ said Garcia had visited its Epstein files room twice in 11 months.",
+          "sources": [
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/"
+            },
+            {
+              "name": "Fox News Politics",
+              "url": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months"
+            }
+          ]
+        },
+        {
+          "text": "Defense Secretary Pete Hegseth named evangelical activist Ryan Higgins to head the Pentagon's new religious affairs office, the Guardian reported. Director of National Intelligence Jay Clayton said the federal government would step in on New York City crime if the city cannot deliver safety. A police sergeant was shot in Davidson, North Carolina, and the suspect was later found dead.",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6302454-clayton-threatens-new-york-intervention/"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4BTs25J"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business-markets",
+      "name": "Business & Markets",
+      "paragraphs": [
+        {
+          "text": "Holiday shoppers spent at least 5% more than last year, according to Visa and Mastercard, while US credit card balances stand at an all-time high of nearly $1.3 trillion. Shares fell in Tokyo and Shanghai after US stocks finished a second straight winning week.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/holiday-spending-puts-focus-on-all-time-high-us-credit-card-balances/"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4k1YVpq"
+            }
+          ]
+        },
+        {
+          "text": "AAA said the national average diesel price fell below $5 a gallon, to $4.9726, down from a September record of $6.52. The average price of regular gas on Christmas Day was $3.35, about 24 cents lower than a month earlier.",
+          "sources": [
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/"
+            },
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/4844783/us-gas-prices-hit-a-record-high-for-christmas-day-pricing/"
+            }
+          ]
+        },
+        {
+          "text": "UK Boxing Day spending is forecast at £3.7bn, 2% lower than in 2025. Reuters reported China is producing large quantities of lab-grown diamonds while Chinese buyers turn away from natural diamonds.",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4ufBVrL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "paragraphs": [
+        {
+          "text": "President Trump said he will sign legislation restricting China's access to advanced US computing chips, while using discretion allowed by the bill to decide which chips to sell. China threatened to retaliate and warned of global economic disruption. BBC reported Trump acknowledged the legislation would \"likely cause a large-scale trade war, and worse\".",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Washington Examiner (Technology)",
+              "url": "https://www.washingtonexaminer.com/policy/economy/4844675/china-threatens-retaliate-trump-sign-chip-restriction-bill/"
+            }
+          ]
+        },
+        {
+          "text": "A Dutch court ordered Meta to immediately stop selling its AI smart glasses and barred it from processing recordings for AI training, finding violations of GDPR. Meta faces penalties of up to €10 million if it does not comply.",
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/"
+            }
+          ]
+        },
+        {
+          "text": "An Iranian Revolutionary Guard general said Iran would destroy US AI infrastructure in the Middle East if war resumes. Google DeepMind's MultiVerse benchmark tested 12 AI models on tasks in replicas of Gmail, Slack and 33 other services; the top model, GPT-6 Astra, succeeded about 70 percent of the time.",
+          "sources": [
+            {
+              "name": "Fox News World",
+              "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes"
+            },
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/"
+            }
+          ]
+        },
+        {
+          "text": "Carnegie Mellon researchers released FlashCUA, an open-source toolkit that turns open models into agents that operate a computer, which they say responds in about 100 milliseconds per step. OpenAI explained that ChatGPT search can be personalized by location and earlier messages even with Memory off.",
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "paragraphs": [
+        {
+          "text": "The federal government and two more states sued Roblox's maker, alleging children were exploited by adult predators and that parents were deceived about the company's ability to protect them.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4m4WLYK"
+            }
+          ]
+        },
+        {
+          "text": "The Social Security Administration cut ties with state unemployment systems after cyberattacks hit a dozen states, putting new claims at risk of delay, Fox News reported.",
+          "sources": [
+            {
+              "name": "Fox News Tech",
+              "url": "https://www.foxnews.com/tech/social-security-cuts-state-access-cyberattacks"
+            }
+          ]
+        },
+        {
+          "text": "Residents of Tokyo's Akishima suburb sued developer GLP Japan to halt a data centre and logistics complex; their lawyers said it is the first such suit in Japan. Ukraine is using ground robots to evacuate civilians from frontline villages, according to SCMP.",
+          "sources": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/east-asia/article/3379380/residents-sue-developer-glp-japan-halt-data-centre-project"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "Environment",
+      "paragraphs": [
+        {
+          "text": "PBS reported that US wildlife officials were not informed when the Trump administration changed Endangered Species Act rules, which have since been finalized.",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/nation/u-s-wildlife-officials-were-left-in-the-dark-when-trump-upended-the-endangered-species-act"
+            }
+          ]
+        },
+        {
+          "text": "New South Wales, Australia, said it will end logging in public native hardwood forests by July 2030 and shift timber production to softwood plantations. In Zambia's Copperbelt, a mining waste spill released tailings into waterways, at least the fourth such incident in two years.",
+          "sources": [
+            {
+              "name": "Mongabay",
+              "url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/"
+            }
+          ]
+        },
+        {
+          "text": "Nepal's officials announced in July an estimated 429 wild tigers, Mongabay reported.",
+          "sources": [
+            {
+              "name": "Mongabay",
+              "url": "https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "itemsCollected": 334,
+    "storiesFound": 141,
+    "sources": [
+      {
+        "name": "Associated Press (Bluesky)",
+        "items": 22,
+        "ok": true
+      },
+      {
+        "name": "Reuters (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Guardian (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "NPR",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "NPR Politics",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "PBS NewsHour",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "CBS News",
+        "items": 23,
+        "ok": true
+      },
+      {
+        "name": "ABC News",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "New York Times (US)",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "Politico",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "The Hill",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "BBC US & Canada",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "Fox News Politics",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "National Review",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "White House",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "White House Presidential Actions",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Department of Defense",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "BBC World",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "New York Times (World)",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "Washington Post (World)",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "Fox News World",
+        "items": 7,
+        "ok": true
+      },
+      {
+        "name": "Al Jazeera",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "DW (Germany)",
+        "items": 16,
+        "ok": true
+      },
+      {
+        "name": "South China Morning Post",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Economist",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "UN News",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Ars Technica",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "The Verge",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "BBC Technology",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Technology)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Fox News Tech",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "New York Times (AI)",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "The Verge (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Wired (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "MIT Technology Review (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "The Decoder",
+        "items": 8,
+        "ok": true
+      },
+      {
+        "name": "STAT Health Tech",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Politico Technology",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "The Hill Technology",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Technology)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Nextgov (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "OpenAI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Google AI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Google DeepMind",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Meta",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Mistral AI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "BBC Science & Environment",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Climate)",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Inside Climate News",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Mongabay",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Energy & Environment)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "NOAA",
+        "items": 0,
+        "ok": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "pass": "triage",
+      "model": "claude-haiku-5-5",
+      "inputTokens": 39061,
+      "outputTokens": 9288,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0086
+    },
+    {
+      "pass": "writer",
+      "model": "claude-sonnet-5-5",
+      "inputTokens": 16887,
+      "outputTokens": 2714,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0609
+    }
+  ],
+  "totalCostUsd": 0.0695
+}

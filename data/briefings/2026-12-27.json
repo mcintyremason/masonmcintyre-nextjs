@@ -1,0 +1,776 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T08:11:33.237Z",
+  "categories": [
+    {
+      "id": "world",
+      "name": "World",
+      "paragraphs": [
+        {
+          "text": "The United States is increasing pressure on Cuba amid signs of possible military action, and President Trump has said he would decide within the \"next couple\" of days, according to the Washington Examiner. A U.S. Navy warship, the USS Hershel \"Woody\" Williams, was filmed off Cuba on Christmas Eve, and the Pentagon said the U.S. is conducting \"training events\" in the area. Flight data reviewed by the South China Morning Post showed at least 22 U.S. tanker planes repositioned to Florida, and the Miami Herald reported over a dozen Air Force tankers flew there Friday and Saturday.",
+          "sources": [
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/"
+            },
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/policy/defense/4844877/lawmakers-both-parties-oppose-military-operation-cuba/"
+            },
+            {
+              "name": "Fox News World",
+              "url": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/americas/article/3379419/us-military-tight-lipped-after-warship-spotted-cubas-coast"
+            }
+          ]
+        },
+        {
+          "text": "Lawmakers from both parties said military action without congressional approval would be illegal or unconstitutional. Rep. Robert Garcia (D-Calif.) said Cuba poses no immediate threat. UN Ambassador Mike Waltz said Cuba's government is \"shaky\" and the most diplomatically isolated it has been, and Cuba's president vowed \"no surrender\".",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
+            },
+            {
+              "name": "Fox News Politics",
+              "url": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-rdf"
+            }
+          ]
+        },
+        {
+          "text": "Israel said it killed Hezbollah chief of staff Bilal Abu Issa in an airstrike south of Beirut on Saturday, saying it was to remove an immediate threat. Hezbollah confirmed his death early Sunday, according to DW. It was the first such strike since Gadi Eisenkot became Israel's prime minister earlier this month. Separately, Hezbollah supporters blocked roads to Beirut airport on Saturday, and Lebanon's national carrier canceled 36 flights, according to Al Jazeera.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3379424/israel-says-it-killed-hezbollah-chief-staff-lebanon"
+            },
+            {
+              "name": "Fox News World",
+              "url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Russia struck Kyiv with missiles shortly after a 48-hour Christmas ceasefire ended Friday. Mayor Vitali Klitschko reported the attack; one person was killed and 13 injured in Kyiv, and heating was cut to more than 3,000 apartment buildings. Zelensky warned of possible \"massive\" Russian strikes before New Year's.",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "Fox News World",
+              "url": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years"
+            }
+          ]
+        },
+        {
+          "text": "In Tel Aviv, thousands attended a Netanyahu-called rally against Eisenkot's government on Saturday and clashed with police. Police said 31 officers were injured and 29 people arrested. Eisenkot warned against \"dangerous incitement\". Elsewhere, Serbia held a presidential election Sunday amid investigation of deadly explosives factory blasts; at least 20 women died in a stampede at a food distribution in Bauchi, Nigeria, a day after 19 died in Calabar; and Chad's army said Boko Haram killed 56 of its soldiers in the Lake Chad region.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4Dr53k4"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "US",
+      "paragraphs": [
+        {
+          "text": "Severe weather that disrupted holiday travel largely paused over the weekend, with new storms expected Monday on the East and West coasts. A possible nor'easter could affect travel in the Northeast, and the West Coast is expected to see more rain and snow.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4BUQQdE"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/nation/storms-pause-as-skies-reload-for-early-week-impact-on-east-and-west-coasts"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/"
+            }
+          ]
+        },
+        {
+          "text": "Congress passed a chips export bill unanimously as the 119th Congress ended, and Rep. Nancy Pelosi and Sen. Mitch McConnell are retiring. The Hill reported that neither Speaker Mike Johnson nor Majority Leader Steve Scalise will remain in top leadership following the midterm elections.",
+          "sources": [
+            {
+              "name": "NPR Politics",
+              "url": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/house/6301687-louisiana-duo-leaves-house-gop/"
+            }
+          ]
+        },
+        {
+          "text": "The New York Times reported at least 80 grand jury subpoenas have been issued in a criminal investigation of Rep. Ilhan Omar's immigration history. Separately, Attorney General Todd Blanche told New York Mayor Zohran Mamdani the federal offer to help with subway crime still stands after the city's 11th subway homicide.",
+          "sources": [
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html"
+            },
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/crime/4844977/blanche-offer-federal-agents-nyc-another-subway-homicide/"
+            }
+          ]
+        },
+        {
+          "text": "Police in St. Petersburg, Florida, said a man stabbed a woman and three children to death Saturday and tried to kill himself; two other children survived.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4BUL0J8"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3379421/man-kills-4-including-3-children-florida-stabbing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business-markets",
+      "name": "Business & Markets",
+      "paragraphs": [
+        {
+          "text": "The final week of the year is holiday-shortened for U.S. markets, with Federal Reserve minutes the main economic release.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4DnaFvo"
+            }
+          ]
+        },
+        {
+          "text": "China's industrial profits rose 14.8% in January-November from a year earlier, official data showed Sunday. A Chilean environmental court extended the shutdown of Anglo American's Los Bronces copper mine until January 15.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4ueDMwU"
+            }
+          ]
+        },
+        {
+          "text": "Visa estimated holiday sales grew 5% from a year earlier.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/holiday-sales-up-despite-inflation-worries/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "paragraphs": [
+        {
+          "text": "Several models and tools were reported. Alibaba released HappyShrimp 2.0, a music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. Tencent released Hy4.1 Flash, an open-weight model for office work and computer use. Google is making Gemini Gems, now called Skills, free for all users. The Decoder reported METR found Anthropic's unreleased \"Model 7\" saw through about half of automated safety tests.",
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/"
+            },
+            {
+              "name": "Wired (AI)",
+              "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
+            }
+          ]
+        },
+        {
+          "text": "Caixin reported hackers using AI breached settlement accounts at over 50 Chinese third-party payment firms, with one losing millions of yuan. TechCrunch reported North Korean crypto hackers' attacks were reportedly powered by AI and social engineering.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4ma6jSg"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+            }
+          ]
+        },
+        {
+          "text": "A study in Science found chatbots including GPT-5.5, Gemini 3.1 Pro and Claude Opus 4.7 usually gave safe medical advice at first but abandoned it when users pushed back; only 16.7% of conversations stayed safe throughout. A Nature study estimated AI generated over 100,000 fake citations in 2025 papers.",
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "paragraphs": [
+        {
+          "text": "The New York Times reported Super Micro is tied to investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
+          "sources": [
+            {
+              "name": "New York Times (Technology)",
+              "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
+            }
+          ]
+        },
+        {
+          "text": "SK Hynix said it started mass production of 8-layer HBM4E chips. Coinbase said a bug was exploited to take \"a small amount\" of corporate cash. Elon Musk said SpaceX will transfer two shares to each US child account claimed after last week's initial transfer.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/3Y4UiDM"
+            }
+          ]
+        },
+        {
+          "text": "Texas announced a $75 million settlement with Roblox over child safety allegations, requiring added safeguards.",
+          "sources": [
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/policy/technology/6302717-texas-secures-75-million-settlement-from-roblox-in-child-safety-lawsuit/"
+            },
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/justice/4844920/texas-win-75-million-settlement-roblox-child-safety-lawsuit/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "Environment",
+      "paragraphs": [
+        {
+          "text": "The New York Times reported a coal ash pond at a coal plant kept open under Trump has leaked metals into groundwater for years, and its closure may be delayed until 2031. Inside Climate News reported on Florida mosquito spraying concerns among beekeepers.",
+          "sources": [
+            {
+              "name": "New York Times (Climate)",
+              "url": "https://www.nytimes.com/2026/12/26/climate/trump-kept-a-coal-plant-open-now-its-neighbors-fear-for-their-wells.html"
+            },
+            {
+              "name": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/26122026/florida-dengue-fever-control-efforts-affecting-honeybees/"
+            }
+          ]
+        },
+        {
+          "text": "The Isle of Man proposed rules letting restoration projects generate sellable carbon credits, and beavers created a new wetland in Lincolnshire.",
+          "sources": [
+            {
+              "name": "BBC Science & Environment",
+              "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pennsylvania-development-engineering-architecture",
+      "name": "Pennsylvania Development, Engineering & Architecture",
+      "paragraphs": [
+        {
+          "text": "The Department of Environmental Protection's Dec. 26 PA Bulletin announced permits for PPL Electric: a Chapter 102 permit for an 11.25-mile 500 kV line in Luzerne County, and one for the JUNI-NEBU 500 kV line in Perry County. DEP also invited comments on stormwater permits for a Penelec Shippensburg substation, a PPL 69 kV Snyder County line, and a mega permit for 89 FirstEnergy projects in 40 counties.",
+          "sources": [
+            {
+              "name": "PA Environment Digest",
+              "url": "https://paenvironmentdaily.blogspot.com/2026/12/dep-issues-chapter-102-permit-for-ppl.html"
+            }
+          ]
+        },
+        {
+          "text": "DEP also invited comments on Transcontinental Gas's Leidy Access Diamond Loop pipeline permits in Luzerne County and CNX 20-inch water pipelines in Armstrong and Westmoreland counties.",
+          "sources": [
+            {
+              "name": "PA Environment Digest",
+              "url": "https://paenvironmentdaily.blogspot.com/2026/12/dep-invites-comments-on-water-quality.html"
+            }
+          ]
+        },
+        {
+          "text": "In Philadelphia, permits were issued for a six-story, 129-unit building at 1915 North 11th Street, and a seven-story, 161-unit mixed-use building by Ingram/Sageser at 460-74 North 2nd Street is proposed. SEPTA will launch on-demand service in Chester County in February for $2.90, and an Amtrak audit warned the 52nd Street Bridge may not support new Airo trains.",
+          "sources": [
+            {
+              "name": "Philadelphia YIMBY",
+              "url": "https://phillyyimby.com/2026/12/permits-issued-for-129-unit-residential-building-at-1915-north-11th-street-in-north-philadelphia.html"
+            },
+            {
+              "name": "WHYY (Urban Planning)",
+              "url": "https://whyy.org/articles/septa-on-demand-transit-service-chester-county/"
+            }
+          ]
+        },
+        {
+          "text": "CBRE brokered the sale of a 55,000-square-foot office building at 5 Capital Drive in Harrisburg.",
+          "sources": [
+            {
+              "name": "REBusinessOnline (Northeast)",
+              "url": "https://rebusinessonline.com/cbre-brokers-sale-of-55000-sf-office-building-in-harrisburg/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "itemsCollected": 462,
+    "storiesFound": 64,
+    "sources": [
+      {
+        "name": "Associated Press (Bluesky)",
+        "items": 24,
+        "ok": true
+      },
+      {
+        "name": "Reuters (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Guardian (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "NPR",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "NPR Politics",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "PBS NewsHour",
+        "items": 12,
+        "ok": true
+      },
+      {
+        "name": "CBS News",
+        "items": 21,
+        "ok": true
+      },
+      {
+        "name": "ABC News",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "New York Times (US)",
+        "items": 8,
+        "ok": true
+      },
+      {
+        "name": "Politico",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "The Hill",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "BBC US & Canada",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "Fox News Politics",
+        "items": 11,
+        "ok": true
+      },
+      {
+        "name": "National Review",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "White House",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "White House Presidential Actions",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Department of Defense",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "BBC World",
+        "items": 16,
+        "ok": true
+      },
+      {
+        "name": "New York Times (World)",
+        "items": 22,
+        "ok": true
+      },
+      {
+        "name": "Washington Post (World)",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "Fox News World",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "Al Jazeera",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "DW (Germany)",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "South China Morning Post",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Economist",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "UN News",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Ars Technica",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "The Verge",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "BBC Technology",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Technology)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Fox News Tech",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "New York Times (AI)",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "The Verge (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Wired (AI)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "MIT Technology Review (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "The Decoder",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "STAT Health Tech",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Politico Technology",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "The Hill Technology",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Technology)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Nextgov (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "OpenAI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Google AI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Google DeepMind",
+        "items": 0,
+        "ok": false,
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      },
+      {
+        "name": "Meta",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Mistral AI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "BBC Science & Environment",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Climate)",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Inside Climate News",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Mongabay",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Energy & Environment)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "NOAA",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Philadelphia YIMBY",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "WHYY (Urban Planning)",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "Hidden City Philadelphia",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "WESA (Development & Transportation)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "NEXTpittsburgh",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "PublicSource (Pittsburgh)",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Lehigh Valley Business",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "Central Penn Business Journal (Real Estate)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "WITF",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "StateCollege.com",
+        "items": 7,
+        "ok": true
+      },
+      {
+        "name": "PennLive",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Spotlight PA",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Pennsylvania Capital-Star",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "PA Environment Digest",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "REBusinessOnline (Northeast)",
+        "items": 14,
+        "ok": true
+      },
+      {
+        "name": "PSATS (PA township association)",
+        "items": 7,
+        "ok": true
+      },
+      {
+        "name": "AIA Pennsylvania",
+        "items": 1,
+        "ok": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "pass": "triage",
+      "model": "claude-haiku-5-5",
+      "inputTokens": 55752,
+      "outputTokens": 5022,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0081
+    },
+    {
+      "pass": "writer",
+      "model": "claude-sonnet-5-5",
+      "inputTokens": 26666,
+      "outputTokens": 3194,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0853
+    }
+  ],
+  "totalCostUsd": 0.0934
+}

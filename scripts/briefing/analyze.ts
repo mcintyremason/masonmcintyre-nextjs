@@ -1,7 +1,13 @@
 import Anthropic from '@anthropic-ai/sdk'
 import { betaZodOutputFormat } from '@anthropic-ai/sdk/helpers/beta/zod'
 import { z } from 'zod'
-import { CATEGORIES, CategorySummary, categoryId, UsageEntry } from '../../lib/briefing/types'
+import {
+  CATEGORIES,
+  CategorySummary,
+  categoryId,
+  PA_CATEGORY,
+  UsageEntry,
+} from '../../lib/briefing/types'
 import type { Item } from './collect'
 import { costUsd } from './pricing'
 
@@ -41,6 +47,7 @@ Each input line is one item: id | source | source region | published | headline 
 Do this:
 1. Group items that report the same event or development into one story. A story may have one item or many.
 2. Give each story a short neutral title and one topic. When a story fits more than one, use the first that fits in this order:
+   - "${PA_CATEGORY}": land development, engineering and architecture in Pennsylvania. Covers building and redevelopment projects (housing, commercial, industrial, warehouses, data centers); zoning, land use, subdivision and planning decisions; permits and stormwater or environmental approvals for projects; roads, bridges, transit, water and other infrastructure projects; civil, structural and environmental engineering; architecture, building design and historic preservation; and state or local laws, codes and funding that affect any of these. The story must be about a place, project or rule in Pennsylvania. Home listings, store openings and closings without construction, crime, traffic, weather and events do not belong here.
    - "AI": stories mainly about artificial intelligence: new AI models and their features; AI politics and policy (laws, regulation, elections, court cases, government use, safety, export controls on AI chips); and new uses of AI in people's lives (health, work, school, home, transport, science, public services). A story that only mentions AI, or is only about an AI company's finances, belongs under another topic.
    - "Technology": the rest of the tech industry and its products, software, the internet, social media, cybersecurity, telecoms, semiconductors, spaceflight, and laws, court cases and regulation about technology.
    - "Environment": climate change, emissions, energy and climate policy, pollution, wildlife and conservation, environmental science findings, and extreme weather when the story is about its environmental causes or effects.
@@ -54,7 +61,10 @@ Do this:
    - 3-5: notable but limited impact.
    - 1-2: minor, routine, or soft news.
    For AI stories, a new model or major feature from a leading AI company, or a new use of AI that reaches many people, is 6-8; small feature updates and company promotion are 1-3.
+   For "${PA_CATEGORY}", score by importance within Pennsylvania: 8-10 for statewide laws, codes or funding and the largest projects; 5-7 for major projects and decisions in a city or county; 2-4 for a single ordinary building or a routine permit.
    More independent sources covering it is evidence of importance. Government or company press releases alone are not.
+
+Items with source region "pennsylvania" are there only for the "${PA_CATEGORY}" topic. When such a story is about anything else, give it the topic "Other", unless it reports the same event as items from other regions.
 
 Every item id should appear in exactly one story. Use only the ids given.`
 
@@ -83,7 +93,7 @@ const WriterSchema = z.object({
   ),
 })
 
-const WRITER_SYSTEM = `You write a morning news briefing for one reader who wants to know what actually happened each day: facts only, no opinion, no spin. The briefing is exactly one summary for each of six categories: World, US, Business & Markets, AI, Technology, and Environment.
+const WRITER_SYSTEM = `You write a morning news briefing for one reader who wants to know what actually happened each day: facts only, no opinion, no spin. The briefing is exactly one summary for each of seven categories: ${CATEGORIES.join('; ')}.
 
 You receive, for each category, its most important stories of the last day, most important first. Under each story are the source items reporting it: id, outlet, headline and snippet.
 
@@ -91,6 +101,7 @@ For each category, write a single summary of the day:
 - 3 to 5 short paragraphs, most important development first. Each paragraph is 2-4 sentences and covers one development, or a few closely related ones.
 - The opening sentence of the first paragraph states the single most important thing to know in that category today.
 - For AI, cover each of these that has a worthwhile story, in separate paragraphs: new models and what they can do; politics and policy around AI; new uses of AI in people's lives. Name the specific features or uses.
+- For ${PA_CATEGORY}, the reader works from local detail: name the municipality or county, the developer, designer or agency, the size or cost, and the stage (proposed, approved, permitted, under construction, complete) when the items give them. These stories may be up to a week old, so say when something happened if the items give a date. Local news is thin on some days: write 1 to 5 paragraphs, and do not pad.
 - Leave out stories that add little; it is fine not to mention every story.
 - For each paragraph, list in sourceItemIds the ids of the items you drew on.
 
@@ -189,7 +200,14 @@ export const analyze = async (items: Item[]) => {
   })
 
   const stories = triage.stories
-    .map((s) => ({ ...s, itemIds: s.itemIds.filter((id) => byId.has(id)) }))
+    .map((s) => ({
+      ...s,
+      // Pennsylvania sources look back further, so they may only feed their own section.
+      itemIds: s.itemIds.filter(
+        (id) =>
+          byId.has(id) && (s.topic === PA_CATEGORY || byId.get(id)!.region !== 'pennsylvania'),
+      ),
+    }))
     .filter((s) => s.itemIds.length > 0 && s.topic !== 'Other')
     .sort((a, b) => b.importance - a.importance || b.itemIds.length - a.itemIds.length)
 

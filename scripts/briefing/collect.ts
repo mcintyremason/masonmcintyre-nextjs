@@ -1,5 +1,7 @@
 import Parser from 'rss-parser'
 import type { Lean, Region, SourceStat } from '../../lib/briefing/types'
+import { listBriefingDates, loadBriefing } from '../../lib/briefing/load'
+import { todayInNewYork } from '../../lib/briefing/paths'
 import { MAX_ITEMS_PER_SOURCE, SOURCES, Source, WINDOW_HOURS } from './sources'
 
 // One collected item, the same shape whatever kind of source it came from.
@@ -111,6 +113,24 @@ const label = (s: Source) =>
       ? `${s.name} (Bluesky)`
       : s.name
 
+const urlKey = (url: string) => url.split('?')[0].replace(/\/$/, '')
+
+// Articles linked from the last week's briefings, not counting today's (so a re-run can use
+// the same articles again).
+const recentlyLinked = (now: Date) => {
+  const today = todayInNewYork(now)
+  const dates = listBriefingDates()
+    .filter((d) => d < today)
+    .slice(0, 7)
+  return new Set(
+    dates.flatMap((d) =>
+      (loadBriefing(d)?.categories || []).flatMap((c) =>
+        c.paragraphs.flatMap((p) => p.sources.map((s) => urlKey(s.url))),
+      ),
+    ),
+  )
+}
+
 export const collect = async (now = new Date()) => {
   const since = new Date(now.getTime() - WINDOW_HOURS * 3600 * 1000)
   const hasGuardianKey = Boolean(process.env.GUARDIAN_API_KEY)
@@ -132,6 +152,7 @@ export const collect = async (now = new Date()) => {
     ),
   )
 
+  const linked = recentlyLinked(now)
   const stats: SourceStat[] = []
   const seen = new Set<string>()
   const items: Item[] = []
@@ -147,12 +168,14 @@ export const collect = async (now = new Date()) => {
       })
       return
     }
+    const from = s.windowHours ? new Date(now.getTime() - s.windowHours * 3600 * 1000) : since
     const kept = r.value
       .filter((it) => it.title && it.url)
-      .filter((it) => !it.publishedAt || new Date(it.publishedAt) >= since)
+      .filter((it) => !it.publishedAt || new Date(it.publishedAt) >= from)
+      .filter((it) => !s.windowHours || !linked.has(urlKey(it.url)))
       .sort((a, b) => (b.publishedAt || '').localeCompare(a.publishedAt || ''))
       .filter((it) => {
-        const key = it.url.split('?')[0].replace(/\/$/, '')
+        const key = urlKey(it.url)
         if (seen.has(key)) return false
         seen.add(key)
         return true

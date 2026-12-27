@@ -1,9 +1,12 @@
 // Shared types for the daily news briefing.
 // Used by the generator (scripts/briefing) and the site pages (pages/briefing).
 
-export type Region = 'us' | 'world' | 'mixed'
+// 'pennsylvania' sources only feed the Pennsylvania section, never the others.
+export type Region = 'us' | 'world' | 'mixed' | 'pennsylvania'
 
 export type Lean = 'left' | 'center-left' | 'center' | 'center-right' | 'right' | 'official'
+
+export const PA_CATEGORY = 'Pennsylvania Development, Engineering & Architecture'
 
 export const CATEGORIES = [
   'World',
@@ -12,6 +15,7 @@ export const CATEGORIES = [
   'AI',
   'Technology',
   'Environment',
+  PA_CATEGORY,
 ] as const
 export type CategoryName = (typeof CATEGORIES)[number]
 

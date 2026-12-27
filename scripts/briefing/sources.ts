@@ -26,7 +26,14 @@ export type Source = {
   lean: Lean
   // Skip this source when the Guardian API key is present (avoids duplicates).
   skipWhenGuardianKey?: boolean
+  // Look back this far instead of WINDOW_HOURS. Articles a recent briefing already linked to
+  // are dropped, so the overlap doesn't repeat them.
+  windowHours?: number
 }
+
+// Pennsylvania feeds: general local news, and the slower feeds mostly about building and design.
+const LOCAL_WINDOW_HOURS = 72
+const SPECIALIST_WINDOW_HOURS = 7 * 24
 
 export const SOURCES: Source[] = [
   // --- Wire services (via Bluesky) ---
@@ -455,6 +462,147 @@ export const SOURCES: Source[] = [
     url: 'https://www.noaa.gov/rss.xml',
     region: 'us',
     lean: 'official',
+  },
+
+  // --- Pennsylvania land development, engineering and architecture ---
+  // Local outlets publish little on this each day, so these look back further (see
+  // the two window constants above). Feeds checked 2026-12-26. Not included: The Morning Call, Reading Eagle
+  // and other sites that refuse automated requests, and the Pennsylvania Bulletin (no feed found).
+  {
+    name: 'Philadelphia YIMBY',
+    type: 'rss',
+    url: 'https://phillyyimby.com/feed',
+    region: 'pennsylvania',
+    lean: 'center',
+    windowHours: SPECIALIST_WINDOW_HOURS,
+  },
+  {
+    name: 'WHYY (Urban Planning)',
+    type: 'rss',
+    url: 'https://whyy.org/categories/urban-planning/feed/',
+    region: 'pennsylvania',
+    lean: 'center-left',
+    windowHours: SPECIALIST_WINDOW_HOURS,
+  },
+  {
+    name: 'Hidden City Philadelphia',
+    type: 'rss',
+    url: 'https://hiddencityphila.org/feed/',
+    region: 'pennsylvania',
+    lean: 'center',
+    windowHours: SPECIALIST_WINDOW_HOURS,
+  },
+  {
+    name: 'WESA (Development & Transportation)',
+    type: 'rss',
+    url: 'https://www.wesa.fm/development-transportation.rss',
+    region: 'pennsylvania',
+    lean: 'center-left',
+    windowHours: SPECIALIST_WINDOW_HOURS,
+  },
+  {
+    name: 'NEXTpittsburgh',
+    type: 'rss',
+    url: 'https://nextpittsburgh.com/feed/',
+    region: 'pennsylvania',
+    lean: 'center',
+    windowHours: SPECIALIST_WINDOW_HOURS,
+  },
+  {
+    name: 'PublicSource (Pittsburgh)',
+    type: 'rss',
+    url: 'https://www.publicsource.org/feed/',
+    region: 'pennsylvania',
+    lean: 'center-left',
+    windowHours: LOCAL_WINDOW_HOURS,
+  },
+  {
+    name: 'Lehigh Valley Business',
+    type: 'rss',
+    url: 'https://www.lvb.com/feed/',
+    region: 'pennsylvania',
+    lean: 'center',
+    windowHours: SPECIALIST_WINDOW_HOURS,
+  },
+  {
+    name: 'Central Penn Business Journal (Real Estate)',
+    type: 'rss',
+    url: 'https://www.cpbj.com/category/real-estate/feed/',
+    region: 'pennsylvania',
+    lean: 'center',
+    windowHours: SPECIALIST_WINDOW_HOURS,
+  },
+  {
+    name: 'WITF',
+    type: 'rss',
+    url: 'https://www.witf.org/feed/',
+    region: 'pennsylvania',
+    lean: 'center-left',
+    windowHours: LOCAL_WINDOW_HOURS,
+  },
+  {
+    name: 'StateCollege.com',
+    type: 'rss',
+    url: 'https://statecollege.com/feed/',
+    region: 'pennsylvania',
+    lean: 'center',
+    windowHours: LOCAL_WINDOW_HOURS,
+  },
+  {
+    name: 'PennLive',
+    type: 'rss',
+    url: 'https://www.pennlive.com/arc/outboundfeeds/rss/category/news/?outputType=xml',
+    region: 'pennsylvania',
+    lean: 'center',
+    windowHours: LOCAL_WINDOW_HOURS,
+  },
+  {
+    name: 'Spotlight PA',
+    type: 'rss',
+    url: 'https://www.spotlightpa.org/feeds/full.xml',
+    region: 'pennsylvania',
+    lean: 'center',
+    windowHours: LOCAL_WINDOW_HOURS,
+  },
+  {
+    name: 'Pennsylvania Capital-Star',
+    type: 'rss',
+    url: 'https://penncapital-star.com/feed/',
+    region: 'pennsylvania',
+    lean: 'center-left',
+    windowHours: LOCAL_WINDOW_HOURS,
+  },
+  {
+    name: 'PA Environment Digest',
+    type: 'rss',
+    url: 'https://paenvironmentdaily.blogspot.com/feeds/posts/default?alt=rss',
+    region: 'pennsylvania',
+    lean: 'center-left',
+    windowHours: LOCAL_WINDOW_HOURS,
+  },
+  {
+    name: 'REBusinessOnline (Northeast)',
+    type: 'rss',
+    url: 'https://www.rebusinessonline.com/category/northeast/feed/',
+    region: 'pennsylvania',
+    lean: 'center',
+    windowHours: SPECIALIST_WINDOW_HOURS,
+  },
+  {
+    name: 'PSATS (PA township association)',
+    type: 'rss',
+    url: 'https://www.psats.org/feed/',
+    region: 'pennsylvania',
+    lean: 'center',
+    windowHours: SPECIALIST_WINDOW_HOURS,
+  },
+  {
+    name: 'AIA Pennsylvania',
+    type: 'rss',
+    url: 'https://www.aiapa.org/feed',
+    region: 'pennsylvania',
+    lean: 'center',
+    windowHours: SPECIALIST_WINDOW_HOURS,
   },
 ]
 

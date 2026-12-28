@@ -1,0 +1,867 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T08:11:33.313Z",
+  "categories": [
+    {
+      "id": "world",
+      "name": "World",
+      "paragraphs": [
+        {
+          "text": "President Donald Trump said on Monday that the US military launched a \"precision strike\" against Cuba. He said the strike destroyed a military facility and naval shipyard in the Port of Havana, where he said Cuba had been building, assembling and testing attack drones, and that the aim was to eliminate Cuba's drone and missile program. Trump also said that if Cuba makes any offensive moves against the US, a more powerful attack would follow.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/3VVYCVj"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4ukW0wW"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/world/4845203/trump-announces-precision-strike-against-cuban-military-targets/"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf"
+            }
+          ]
+        },
+        {
+          "text": "Israel killed a senior Hezbollah military commander, Hajj Abu Issa (named by the Israeli military as Bilal Abu Issa), in an air strike in Mount Lebanon south of Beirut on Saturday. Hezbollah confirmed his death and a funeral was held. Israel then struck the Bekaa Valley in eastern Lebanon after telling residents to evacuate. Three explosions were reported in Beirut's southern suburbs; a Hezbollah lawmaker said they were caused by a chemical fire at a shoe factory, with no deaths or injuries.",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/world/2026/12/27/top-hezbollah-military-commander-killed-israeli-strike-near-beirut/"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "text": "Serbia's student-backed candidate Radomir Saičić declared victory in Sunday's presidential election. Pollster CRTA's preliminary data gave him 83.7% of the vote, in a race boycotted by the main opposition party. Official results had not yet been released.",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/world/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf"
+            }
+          ]
+        },
+        {
+          "text": "Congo's Health Ministry said 14,001 Ebola cases, including 7,066 deaths, have been recorded since the outbreak was declared in May. The outbreak is caused by the Bundibugyo virus, for which there is no approved vaccine or specific treatment; trials are underway.",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/health/the-number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+            }
+          ]
+        },
+        {
+          "text": "In Israel, a third consecutive weekend of protests against Prime Minister Gadi Eisenkot's government, called by former prime minister Benjamin Netanyahu, turned violent in Tel Aviv. CBS reported 100 arrests and 74 injuries. Eisenkot pledged a \"firm hand\".",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/"
+            },
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/world/4845129/eisenkot-pledges-firm-hand-third-weekend-protests/"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/world/2026/12/27/eisenkot-vows-firm-hand-after-violent-anti-government-protest/"
+            }
+          ]
+        },
+        {
+          "text": "Former Bangladeshi Prime Minister Sheikh Hasina arrived at the Indian border on Monday in an attempt to return, and later said she was not allowed to enter. Dhaka said she would be arrested on entry; she faces a death sentence. Russian attacks killed 12 people in Ukraine, officials said, and Ukraine said it struck a Russian plant using only domestically built missiles. At least 21 people died in a crowd crush before a Tiakola concert in Yaoundé, Cameroon.",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/week-asia/people/article/3379506/bangladeshs-ousted-pm-hasina-heads-home-clashes-kill-1-injure-20"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "US",
+      "paragraphs": [
+        {
+          "text": "Before Monday's strike on Cuba was announced, lawmakers from both parties had warned the Trump administration against military action there, saying it could be unconstitutional without congressional approval. Cuban President Miguel Díaz-Canel said an attack would be \"unjustifiable\" and that Cuba is not a threat to the US. Sen. Eric Schmitt said the US was likely to stay with economic sanctions. CARICOM offered to mediate between the two governments.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/policy/international/6303307-cuban-president-miguel-diaz-canel-us-attack-unjustifiable/"
+            },
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/world/4845187/schumer-aoc-join-democrats-warning-cuba-action/"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4BVhaUH"
+            }
+          ]
+        },
+        {
+          "text": "A nor'easter was forecast to hit a 14-state region from North Carolina to Maine, including Washington, Philadelphia, New York and Boston, with flood watches issued for major cities.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4B6nN6D"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/nation/powerful-noreaster-poised-to-strike-14-state-region-to-start-years-final-week"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "President Trump said he would sign an executive order banning remittances from the US to Somalia, citing alleged welfare fraud by members of the Somali community. This came a week after his administration moved to deport more than 4,000 Somali refugees, an action a judge temporarily halted.",
+          "sources": [
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6303156-trump-ban-money-transfers-somalia/"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move"
+            }
+          ]
+        },
+        {
+          "text": "Six people were hospitalized after a shooting at a Sikh temple in San Joaquin County, California, on Sunday, and the sheriff's office said one suspect was arrested. Gunfire at the American Dream Mall in East Rutherford, New Jersey, led to evacuations over the weekend.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/san-joaquin-county-sikh-temple-shooting/"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/US/6-hospitalized-after-shooting-sikh-temple-california-sheriff/story?id=139203332"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4BdAgG0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business-markets",
+      "name": "Business & Markets",
+      "paragraphs": [
+        {
+          "text": "Oil prices fell on Monday as US efforts to open direct talks with Iran raised hopes of easing Middle East tensions. Most Gulf markets rose in early trade on the same prospects, while Saudi shares slipped.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4fYhhGR"
+            }
+          ]
+        },
+        {
+          "text": "Global equity funds drew their largest weekly inflow in five weeks in the week through December 23. Gold fell more than 1% on Monday on expectations of further Federal Reserve rate hikes and a firm dollar, and the rand and Indian rupee weakened.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4fZBKuR"
+            }
+          ]
+        },
+        {
+          "text": "President Trump said the Federal Reserve is a more \"dangerous\" enemy than China or Russia and demanded lower interest rates.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "text": "Petrovietnam Gas began building a $1.1 billion LNG terminal in central Vietnam. Thailand approved 13.6 billion baht in new investment for Delta Electronics, and Leapmotor said it aims to sell 1.4 million vehicles in 2027.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4m92gWi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "paragraphs": [
+        {
+          "text": "President Trump said he will not sign the Export Controls Modernization Act of 2026, which restricts advanced AI chip exports, but will let it become law without his signature. Congress passed it with overwhelming bipartisan majorities. Trump said it is not necessary and would harm US-China relations; a report said a message on his behalf warned Republicans it could lead to \"World War III\".",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4maZkZe"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+            }
+          ]
+        },
+        {
+          "text": "Singapore charged Megaspeed International over alleged fraudulent purchases and transfers of servers containing Nvidia AI chips. It is the first country to charge the firm, which is under US investigation.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4BYzlco"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Google DeepMind is adding safeguards to its Gemini models Carbon and Neon to stop them from helping weaken encryption. OpenAI said its AI proved a stronger version of the Birch and Swinnerton-Dyer conjecture; this is OpenAI's claim as relayed in the report. Tencent's Hy World 3 turns text or images into editable 3D scenes.",
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+            }
+          ]
+        },
+        {
+          "text": "Apple's iOS 27.3 lets Siri organize trip photos, move up to 1,000 emails at once and reschedule meetings. South Korea said it is making \"all-out efforts\" to fix errors in its government-backed \"AI for All\" service.",
+          "sources": [
+            {
+              "name": "Fox News Tech",
+              "url": "https://www.foxnews.com/tech/iphone-smarter-5-new-siri-tricks"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4lRHf2z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "paragraphs": [
+        {
+          "text": "Several organizations reported cyber incidents. Vodafone said a December 22 attack compromised limited information about some customers, without affecting communications services. The government of Belgium's French-speaking region reported a major cybersecurity incident. Swisscom's CEO said attacks have surged since late September.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4keGhLe"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/3XXuHg8"
+            }
+          ]
+        },
+        {
+          "text": "Malayan Banking said a breach of its Singapore web banking platform led to unauthorised transfers affecting more than 1,100 customers; S$227,000 was taken from 138 accounts.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/3WbVp42"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379480/maybank-singapore-breach-drains-us175000-138-accounts"
+            }
+          ]
+        },
+        {
+          "text": "Quest Diagnostics said a hacker accessed its Quanum system for nine days, exposing data of 2.45 million people.",
+          "sources": [
+            {
+              "name": "Fox News Tech",
+              "url": "https://www.foxnews.com/tech/blood-test-giant-data-breach-exposes-2-45-million-patients"
+            }
+          ]
+        },
+        {
+          "text": "Astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to replace a failed cooling pump on the International Space Station, after freeing a jammed coolant line.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "Environment",
+      "paragraphs": [
+        {
+          "text": "UN agencies mobilised emergency help in Ecuador, where El Niño-linked rains have affected more than 373,000 people, left more than 100 dead and caused an oil spill.",
+          "sources": []
+        },
+        {
+          "text": "A chemical plant in Hohhot, Inner Mongolia began producing sulfur hexafluoride in September, with a 12,000 metric ton annual capacity for its first phase. The gas traps heat 24,300 times as effectively as carbon dioxide by weight.",
+          "sources": [
+            {
+              "name": "Inside Climate News",
+              "url": "https://insideclimatenews.org/news/27122026/china-sulfur-hexafluoride-production/"
+            }
+          ]
+        },
+        {
+          "text": "Offshore wind projects on the East Coast have continued construction and begun delivering power despite the Trump administration's stated opposition. UN Secretary-General António Guterres leaves office in a few days.",
+          "sources": [
+            {
+              "name": "Washington Examiner (Energy & Environment)",
+              "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4837311/five-offshore-wind-projects-survived-trump/"
+            },
+            {
+              "name": "New York Times (Climate)",
+              "url": "https://www.nytimes.com/2026/12/27/climate/un-antonio-guterres-successor-secretary-general.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pennsylvania-development-engineering-architecture",
+      "name": "Pennsylvania Development, Engineering & Architecture",
+      "paragraphs": [
+        {
+          "text": "PennDOT said the $970 million Central Susquehanna Valley Thruway is on schedule to open next October. Pennsylvania DCED Secretary Rick Siger will step down in February; he helped bring Eli Lilly's $3.5 billion and Chobani's $1.2 billion projects to the Lehigh Valley.",
+          "sources": [
+            {
+              "name": "PennLive",
+              "url": "https://www.pennlive.com/news/2026/12/major-central-pa-thruway-on-schedule-to-open-next-october-penndot-says.html"
+            },
+            {
+              "name": "Lehigh Valley Business",
+              "url": "https://lvb.com/pa-dced-secretary-rick-siger-who-helped-land-lilly-chobani-to-leave/"
+            }
+          ]
+        },
+        {
+          "text": "In Philadelphia, a seven-story, 161-unit mixed-use building is proposed at 460-74 North 2nd Street in Northern Liberties, designed by Ingram/Sageser at 147,258 square feet. Permits were issued for a three-story single-family house at 2657 Roberts Avenue (24-7 Design Group, architect; Catalyst Builders, contractor). An Amtrak audit warned the 52nd Street Bridge may not support its new $8 billion Airo fleet.",
+          "sources": [
+            {
+              "name": "Philadelphia YIMBY",
+              "url": "https://phillyyimby.com/2026/12/yimby-takes-detailed-look-at-161-unit-mixed-use-proposal-at-460-74-north-2nd-street-in-northern-liberties.html"
+            },
+            {
+              "name": "WHYY (Urban Planning)",
+              "url": "https://whyy.org/articles/amtrak-audit-bridges-repair-new-trains/"
+            }
+          ]
+        },
+        {
+          "text": "The state Department of Agriculture preserved 2,204 acres on 29 farms in 16 counties. More than $400 million in BEAD broadband funds remains available after $711 million in projects were approved. Act 103 of 2026 limits agenda changes at township meetings.",
+          "sources": [
+            {
+              "name": "PSATS (PA township association)",
+              "url": "https://www.psats.org/2204-acres-of-prime-township-farmland-preserved-in-16-counties/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "itemsCollected": 451,
+    "storiesFound": 46,
+    "sources": [
+      {
+        "name": "Associated Press (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Reuters (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Guardian (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "NPR",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "NPR Politics",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "PBS NewsHour",
+        "items": 11,
+        "ok": true
+      },
+      {
+        "name": "CBS News",
+        "items": 29,
+        "ok": true
+      },
+      {
+        "name": "ABC News",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "New York Times (US)",
+        "items": 14,
+        "ok": true
+      },
+      {
+        "name": "Politico",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "The Hill",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "BBC US & Canada",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "Fox News Politics",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "National Review",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "White House",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "White House Presidential Actions",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Department of Defense",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "BBC World",
+        "items": 14,
+        "ok": true
+      },
+      {
+        "name": "New York Times (World)",
+        "items": 17,
+        "ok": true
+      },
+      {
+        "name": "Washington Post (World)",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "Fox News World",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "Al Jazeera",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "DW (Germany)",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "South China Morning Post",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Economist",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "UN News",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "Ars Technica",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch",
+        "items": 8,
+        "ok": true
+      },
+      {
+        "name": "The Verge",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "BBC Technology",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Technology)",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Fox News Tech",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "New York Times (AI)",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "The Verge (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Wired (AI)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "MIT Technology Review (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "The Decoder",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "STAT Health Tech",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Politico Technology",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "The Hill Technology",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Technology)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Nextgov (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "OpenAI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Google AI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Google DeepMind",
+        "items": 0,
+        "ok": false,
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      },
+      {
+        "name": "Meta",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Mistral AI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "BBC Science & Environment",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Climate)",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Inside Climate News",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "Mongabay",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Energy & Environment)",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "NOAA",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Philadelphia YIMBY",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "WHYY (Urban Planning)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Hidden City Philadelphia",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "WESA (Development & Transportation)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "NEXTpittsburgh",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "PublicSource (Pittsburgh)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Lehigh Valley Business",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "Central Penn Business Journal (Real Estate)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "WITF",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "StateCollege.com",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "PennLive",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Spotlight PA",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Pennsylvania Capital-Star",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "PA Environment Digest",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "REBusinessOnline (Northeast)",
+        "items": 13,
+        "ok": true
+      },
+      {
+        "name": "PSATS (PA township association)",
+        "items": 7,
+        "ok": true
+      },
+      {
+        "name": "AIA Pennsylvania",
+        "items": 1,
+        "ok": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "pass": "triage",
+      "model": "claude-haiku-5-5",
+      "inputTokens": 53273,
+      "outputTokens": 4074,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0074
+    },
+    {
+      "pass": "writer",
+      "model": "claude-sonnet-5-5",
+      "inputTokens": 30853,
+      "outputTokens": 3614,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0978
+    }
+  ],
+  "totalCostUsd": 0.1052
+}

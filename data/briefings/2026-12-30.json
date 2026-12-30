@@ -1,0 +1,842 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T08:11:34.791Z",
+  "categories": [
+    {
+      "id": "world",
+      "name": "World",
+      "paragraphs": [
+        {
+          "text": "The US military struck a naval shipyard and other facilities in Havana's port on Monday, and the UN Security Council met in emergency session on Tuesday to discuss the strikes. President Trump said the strikes targeted Cuba's offensive drone and missile program; he also said intelligence did not indicate an imminent Cuban attack. Cuba denied it was developing offensive weapons. Washington Post satellite imagery analysis found at least 8 buildings damaged, and what was inside them remains unclear.",
+          "sources": [
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "At the Security Council meeting, called at the request of Cuba, Russia and China, UN Secretary-General António Guterres said the strikes violated international law. US Ambassador Mike Waltz said Trump acted to protect the American homeland from a growing offensive military threat and \"did his duty.\" Several US allies voiced criticism, while some nations softened their wording. More than 120 mostly US law faculty members signed a letter saying the attack violated international law.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/united-nations-security-council-holds-emergency-meeting-on-us-strikes-on-cuba/"
+            },
+            {
+              "name": "Fox News Politics",
+              "url": "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense"
+            },
+            {
+              "name": "NPR Politics",
+              "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/britain-france-australia-cuba-condemn"
+            }
+          ]
+        },
+        {
+          "text": "Trump said Secretary of State Marco Rubio is holding \"extremely good talks\" with the Cuban government. Cuba denied holding talks with the US. The New York Times reported Rubio spoke by phone with Fidel Castro's grandson and said the US could take further military action absent progress. Trump made the remarks at a Shield of the Americas meeting of 14 leaders at Mar-a-Lago, where he said he wants a \"free Cuba.\" Congressional Democrats said they plan votes next week on resolutions to halt military action in Cuba.",
+          "sources": [
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6307201-trump-rubio-cuba-talks/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4DlnuGF"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html"
+            }
+          ]
+        },
+        {
+          "text": "Russian air strikes hit Kyiv early Wednesday, less than 24 hours before a US-brokered New Year truce set for Dec. 31 to Jan. 2. Three people were hurt in Kyiv and one was killed in Boryspil. Russia and Ukraine are to exchange about 1,400 prisoners of war in Belarus.",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/world/2026/12/29/trump-hails-final-stages-ukraine-russia-prisoner-swap-holiday-ceasefire/"
+            },
+            {
+              "name": "Fox News World",
+              "url": "https://www.foxnews.com/world/russia-ukraine-swap-hundreds-prisoners-despite-unease-before-next-ceasefire"
+            }
+          ]
+        },
+        {
+          "text": "Finland shot down a Russian Kh-101 cruise missile that entered its airspace. Putin apologized and blamed a malfunction, Finnish President Alexander Stubb told the BBC. Separately, Spain's King Felipe VI nominated Popular Party leader Alberto Núñez Feijóo as a candidate for prime minister, and the Gaza Health Ministry said the death toll passed 75,000.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Fox News World",
+              "url": "https://www.foxnews.com/world/finland-shoots-nuclear-capable-russian-missile-first-wwii-putin-warning"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4lCgCyj"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "US",
+      "paragraphs": [
+        {
+          "text": "A series of storms is forecast to bring several days of heavy rain and snow to California, while the East Coast dug out from a nor'easter. CBS reported Monday's nor'easter killed at least several people, mostly from falling trees. Yosemite National Park said it would close Wednesday morning and reopen Friday, and officials said the storm could force postponement of the Rose Parade in Pasadena.",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/noreaster-leaves-several-dead-while-west-braces-cascade-of-storms/"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888"
+            }
+          ]
+        },
+        {
+          "text": "Democrats said they will push war powers resolutions on Cuba when Congress reconvenes. Experts quoted by ABC and others said the drones in images released by the administration would not pose a threat to the US mainland, while another expert said they could threaten US forces nearby.",
+          "sources": [
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/video/139245259/"
+            },
+            {
+              "name": "Fox News Politics",
+              "url": "https://www.foxnews.com/politics/cubas-drones-threaten-us-forces-even-if-they-cant-reach-florida-experts-warn"
+            }
+          ]
+        },
+        {
+          "text": "A federal judge, J. Paul Oetken, ruled Tuesday that President Trump's paid early-access service for Truth Social posts, priced at $100,000 a month, likely violates the First and Fifth Amendments. The suit was brought by the Intercept and Freedom of the Press Foundation.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/"
+            },
+            {
+              "name": "Fox News Politics",
+              "url": "https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional"
+            },
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/white-house/4847486/trump-likely-violating-constitution-early-truth-social-access/"
+            }
+          ]
+        },
+        {
+          "text": "Oregon state investigators said Katie Timmerman, 26, shot and killed by a police officer outside a grocery store in Burns, was unarmed. In Hawaii, a brush fire on the Big Island grew to at least 600 acres, with mandatory evacuation orders for about 950 homes and apartments.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/katie-timmernan-shot-killed-oregon-police-officer-unarmed-investigators-say/"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/28/us/politics/burns-oregon-police-shooting-timmerman.html"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4C3WLx7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business-markets",
+      "name": "Business & Markets",
+      "paragraphs": [
+        {
+          "text": "The Trump administration pointed to Cuba's position near key US oil and gas shipping lanes as part of its reasoning for the strikes. Analysts told the New York Times that rising tensions there could increase insurance and freight costs.",
+          "sources": [
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/newsletters/energy-environment/6306984-trump-uses-cubas-proximity-to-oil-shipping-as-justification/"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+            }
+          ]
+        },
+        {
+          "text": "Samsung SDI said it will pay $812 million for Stellantis' 49% stake in StarPlus Energy, ending their US battery joint venture. Reckitt Benckiser said it reached an agreement to resolve over 15,000 US claims against its Mead Johnson baby formula unit, paying up to $425 million.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4maOuT8"
+            }
+          ]
+        },
+        {
+          "text": "Johnson & Johnson said it will make an initial $3 billion payment early next year under a prior talc settlement. The Association of Banks in Singapore said banks will compensate customers for losses from breaches of their cybersecurity defenses.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/johnson-johnson-talc-settlement-ovarian-cancer-claims/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4BS3s5c"
+            }
+          ]
+        },
+        {
+          "text": "China announced expanded car subsidies, giving first-time buyers of electric vehicles up to 20,000 yuan per car. Chinese chip designers CVA Innovation and XTX Technology rose in Hong Kong debuts after raising a combined HK$973.1 million.",
+          "sources": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/business/china-business/article/3379710/china-offers-first-time-ev-buyers-12-subsidy-revive-slowing-car-market"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4C4ygjn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "paragraphs": [
+        {
+          "text": "Google said an attacker used an employee's credentials to enter a testing environment on Dec. 24 and 25 and steal code from two Gemini models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google found no sign user data was accessed. The New York Times reported it was the first time a major AI developer confirmed its proprietary code was stolen by an outsider.",
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/"
+            },
+            {
+              "name": "New York Times (Technology)",
+              "url": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html"
+            },
+            {
+              "name": "Washington Examiner (Technology)",
+              "url": "https://www.washingtonexaminer.com/policy/technology/4846878/google-blocked-hack-exploit-gemini-ai-models/"
+            }
+          ]
+        },
+        {
+          "text": "The House Energy and Commerce Committee announced a Feb. 9 hearing with Anthropic's Dario Amodei, OpenAI's Sam Altman, Meta's Mark Zuckerberg, SpaceX's Elon Musk and Google's Sundar Pichai. Sen. Bernie Sanders, incoming chair of the Senate HELP Committee, sent letters inviting AI leaders to testify before his panel.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "url": "https://thehill.com/policy/technology/6305857-ai-ceos-to-testify-congress/"
+            },
+            {
+              "name": "Washington Examiner (Technology)",
+              "url": "https://www.washingtonexaminer.com/policy/technology/4846646/ai-amodei-altman-musk-testimony-congress-february/"
+            }
+          ]
+        },
+        {
+          "text": "Meta's chief AI officer Alexandr Wang apologized Tuesday for using a slur and other language in private summer remarks, reported by the New York Times, in which he said AI would replace humans in business-building. He said the remarks were taken out of context.",
+          "sources": [
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/policy/technology/4847532/meta-ai-chief-slur-leak-remarks-replace-humans/"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak"
+            },
+            {
+              "name": "New York Times (Technology)",
+              "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html"
+            }
+          ]
+        },
+        {
+          "text": "Anthropic removed a module called \"Umber Finch\" from Claude Desktop that gathered device information, said it affected fewer than 10 percent of personal accounts, and said it is deleting the data. OpenAI's Codex Cloud added live previews of iPhone and iPad apps in the browser. Spanish police arrested a man suspected of using an AI tool to automate a cyberattack on the national traffic authority.",
+          "sources": [
+            {
+              "name": "The Verge (AI)",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+            },
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/3WbV6pG"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "paragraphs": [
+        {
+          "text": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk, their third in a week, to replace a faulty cooling pump on the International Space Station.",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "text": "Wyoming's governor declared a state of emergency after cyberattacks on state agencies. One incident affected the payroll system and delayed vendor payments, and a later one led the state to take several websites offline.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "url": "https://thehill.com/homenews/state-watch/6305336-wyoming-cyberattacks-state-of-emergency/"
+            }
+          ]
+        },
+        {
+          "text": "BT will switch off its copper landline network on 31 January, and thousands of customers who did not move to digital service are expected to be shifted to emergency backups. Nissan recalled 197,000 vehicles over a rearview camera software problem.",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/2026/dec/30/digital-deadline-looms-uk-landline-customers-bt?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/nissan-recall-kicks-sentra-rearview-camera-glitch/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "Environment",
+      "paragraphs": [
+        {
+          "text": "The European Union's deforestation regulation took effect Dec. 30 for large and medium-sized companies after two years of delays, with small companies delayed until June 2027.",
+          "sources": [
+            {
+              "name": "Mongabay",
+              "url": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally/"
+            }
+          ]
+        },
+        {
+          "text": "President Trump ordered the EPA to expedite its review of the herbicide paraquat, and actor Rosario Dawson urged lawmakers to ban it.",
+          "sources": [
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/blogs/in-the-know/6307032-rosario-dawson-paraquat-ban/"
+            }
+          ]
+        },
+        {
+          "text": "A new study found more than 2,000 uninvited species living indoors in the US and Canada. Heavy snow and ice are forecast to disrupt travel in Scotland on Wednesday.",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/science/beetles-spiders-and-flies-oh-my-scientists-find-2000-critter-species-sharing-our-homes"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pennsylvania-development-engineering-architecture",
+      "name": "Pennsylvania Development, Engineering & Architecture",
+      "paragraphs": [
+        {
+          "text": "PennDOT approved Waymo's driverless rideshare service for Allegheny County. PennDOT said it is committed to ensuring the technology prioritizes safety for all road users.",
+          "sources": [
+            {
+              "name": "WESA (Development & Transportation)",
+              "url": "https://www.wesanews.org/development-transportation/2026-12-29/waymo-pennsylvania-transportation-pennsylvania"
+            }
+          ]
+        },
+        {
+          "text": "In West Philadelphia, permits were issued for a three-story mixed-use building at 1117 North 40th Street in East Parkside, with two residential units above office space and a 3,562-square-foot footprint. A report found nearly a quarter of Pennsylvania rental properties funded through the Low-Income Housing Tax Credit no longer have federal affordability restrictions.",
+          "sources": [
+            {
+              "name": "Philadelphia YIMBY",
+              "url": "https://phillyyimby.com/2026/12/new-permits.html"
+            },
+            {
+              "name": "WHYY (Urban Planning)",
+              "url": "https://whyy.org/articles/pennsylvania-affordable-housing-protections-low-income/"
+            }
+          ]
+        },
+        {
+          "text": "In the Lehigh Valley, CBRE announced the $3.675 million sale of the 2,307-square-foot Embassy Bank branch at 1142 S. Cedar Crest Blvd., Allentown. Lehigh Valley International Airport recorded 98,034 passengers in November, its highest for that month. PennDOT is accepting pre-scoping forms for its Green Light-Go traffic signal grants.",
+          "sources": [
+            {
+              "name": "Lehigh Valley Business",
+              "url": "https://lvb.com/embassy-banks-cedar-crest-branch-in-allentown-sells-for-3-675m/"
+            },
+            {
+              "name": "PSATS (PA township association)",
+              "url": "https://www.psats.org/final-reminder-pre-scoping-forms-for-green-light-go-traffic-signal-grants/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "itemsCollected": 562,
+    "storiesFound": 129,
+    "sources": [
+      {
+        "name": "Associated Press (Bluesky)",
+        "items": 24,
+        "ok": true
+      },
+      {
+        "name": "Reuters (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Guardian (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "NPR",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "NPR Politics",
+        "items": 7,
+        "ok": true
+      },
+      {
+        "name": "PBS NewsHour",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "CBS News",
+        "items": 29,
+        "ok": true
+      },
+      {
+        "name": "ABC News",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "New York Times (US)",
+        "items": 16,
+        "ok": true
+      },
+      {
+        "name": "Politico",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "The Hill",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "BBC US & Canada",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "Fox News Politics",
+        "items": 14,
+        "ok": true
+      },
+      {
+        "name": "National Review",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "White House",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "White House Presidential Actions",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Department of Defense",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "BBC World",
+        "items": 18,
+        "ok": true
+      },
+      {
+        "name": "New York Times (World)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Washington Post (World)",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "Fox News World",
+        "items": 8,
+        "ok": true
+      },
+      {
+        "name": "Al Jazeera",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "DW (Germany)",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "South China Morning Post",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Economist",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "UN News",
+        "items": 0,
+        "ok": false,
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      },
+      {
+        "name": "Ars Technica",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "The Verge",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "BBC Technology",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Technology)",
+        "items": 7,
+        "ok": true
+      },
+      {
+        "name": "Fox News Tech",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "New York Times (AI)",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "The Verge (AI)",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Wired (AI)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "MIT Technology Review (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "The Decoder",
+        "items": 7,
+        "ok": true
+      },
+      {
+        "name": "STAT Health Tech",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Politico Technology",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "The Hill Technology",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Technology)",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "Nextgov (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "OpenAI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Google AI",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Google DeepMind",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Meta",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Mistral AI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "BBC Science & Environment",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Climate)",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Inside Climate News",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Mongabay",
+        "items": 22,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Energy & Environment)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "NOAA",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Philadelphia YIMBY",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "WHYY (Urban Planning)",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "Hidden City Philadelphia",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "WESA (Development & Transportation)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "NEXTpittsburgh",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "PublicSource (Pittsburgh)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Lehigh Valley Business",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "Central Penn Business Journal (Real Estate)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "WITF",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "StateCollege.com",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "PennLive",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Spotlight PA",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "Pennsylvania Capital-Star",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "PA Environment Digest",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "REBusinessOnline (Northeast)",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "PSATS (PA township association)",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "AIA Pennsylvania",
+        "items": 0,
+        "ok": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "pass": "triage",
+      "model": "claude-haiku-5-5",
+      "inputTokens": 65202,
+      "outputTokens": 8401,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0107
+    },
+    {
+      "pass": "writer",
+      "model": "claude-sonnet-5-5",
+      "inputTokens": 41749,
+      "outputTokens": 3499,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.1185
+    }
+  ],
+  "totalCostUsd": 0.1292
+}

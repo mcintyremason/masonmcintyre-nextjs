@@ -1,0 +1,881 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T08:11:34.489Z",
+  "categories": [
+    {
+      "id": "world",
+      "name": "World",
+      "paragraphs": [
+        {
+          "text": "President Trump is weighing a new round of major military strikes on Iran, according to reports from the New York Times, Axios and Reuters. The New York Times reported that administration officials met at Mar-a-Lago on Wednesday to discuss options and that the Israeli military was on high alert. The Times said Trump has not made a final decision and that the timing and scale of any attack remain unclear.",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/trump-meets-advisers-war-irans-future-days-after-attacking-cuba/"
+            },
+            {
+              "name": "Fox News World",
+              "url": "https://www.foxnews.com/world/trump-convenes-cabinet-level-national-security-meeting-iran-mar-a-lago"
+            }
+          ]
+        },
+        {
+          "text": "Iranian state media, quoting the country's army, said seven tankers caught fire after hitting naval mines in the Strait of Hormuz since 11:30 p.m. on Wednesday.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/3YWOuwk"
+            }
+          ]
+        },
+        {
+          "text": "Pope Leo XIV called for urgent talks between the United States and Cuba after U.S. strikes on the island, saying the welfare of the Cuban people must be at the center of all considerations and that Cuba's sovereignty should be respected.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4lCtEfc"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/pope-leo-cuba-u-s-talks/"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/world/2026/12/30/pope-leo-calls-dialogue-following-us-strikes-cuba/"
+            }
+          ]
+        },
+        {
+          "text": "Russia and Ukraine began the final stage of their largest prisoner-of-war swap on Wednesday, per Russian state media, with about 1,400 prisoners exchanged overall. A U.S.-brokered New Year ceasefire then took effect, due to last until the evening of January 1; the BBC reported it appeared to be holding. The truce followed heavy strikes by both sides, and the New York Times reported power cuts in at least nine Ukrainian regions.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4Donhm8"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/show/news-wrap-ukraine-and-russia-swap-prisoners-ahead-of-2nd-holiday-ceasefire"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/ukraine-war-new-year-ceasefire-begins-after-pow-swap/live-80321708?maca=en-rss-en-all-1573-rdf"
+            }
+          ]
+        },
+        {
+          "text": "At least five dozen people were feared buried under an avalanche in Gurez village in Indian Kashmir, an official said Thursday. Separately, a tour bus fell off an icy highway near Erzurum in eastern Turkey early Thursday, killing 23 people and injuring 25, officials said.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4ukoVRz"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/49RvAta"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "US",
+      "paragraphs": [
+        {
+          "text": "President Trump formally notified Congress of the U.S. airstrikes on a naval shipyard in Havana, carried out Monday, calling them limited and measured. In a letter, he said the strikes targeted Cuba's primary facility for developing and storing drones. Reuters, citing three people familiar with the findings, reported that U.S. intelligence assessments do not support Trump's claim that Cuba is developing missiles able to hit the United States, and CBS reported the CIA assessed Cuban-made drones could not reach the U.S.",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/trump-cuba-strikes-drone-development-and-storage-congress-notification/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4kFENuF"
+            }
+          ]
+        },
+        {
+          "text": "Trump said the U.S. is having \"extremely good talks\" with Cuba and that Secretary of State Marco Rubio is in touch with Cubans on an hourly basis. Cuban President Miguel Díaz-Canel said Cuba will not kneel. UN Secretary-General Guterres called the strikes a violation of international law.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "A massive winter storm brought flooding to California's northern coast and blizzard conditions to mountain areas Wednesday, with heavy rain forecast for Southern California. The Pasadena Tournament of Roses postponed the Rose Parade for the first time in its history, with a goal of holding it Saturday, Jan. 2.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/3YBdaKK"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/nation/blizzard-conditions-and-flooding-hit-california-while-southern-areas-prepare-for-heavy-rain"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/historic-rain-treacherous-snow-hammers-west/"
+            }
+          ]
+        },
+        {
+          "text": "A New Mexico legislative commission released a report on Jeffrey Epstein's Zorro Ranch. Staff interviewed said they saw young women coming and going but did not believe they were underage or in trouble, and the report said failures allowed the abuse to continue.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4fVWDak"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
+            },
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/justice/4848564/epstein-zorro-ranch-new-mexico-report/"
+            }
+          ]
+        },
+        {
+          "text": "A federal judge denied a D.C. request to block a Thursday National Capital Planning Commission vote on Trump-backed projects, including changes to the East Potomac golf course. Separately, new Medicaid work requirements begin being enforced in several states Friday.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/trump-golf-course-new-years-eve-ruling-dc-lawsuit/"
+            },
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/justice/4848465/judge-denies-dc-vote-trump-golf-course-overhaul/"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/30/us/politics/work-requirements-medicaid.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business-markets",
+      "name": "Business & Markets",
+      "paragraphs": [
+        {
+          "text": "President Trump signed legislation banning Chinese cars from the U.S. market for 15 years, until at least 2042, according to the New York Times.",
+          "sources": [
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html"
+            }
+          ]
+        },
+        {
+          "text": "Trump imposed a 15% tariff on refined copper imports starting Friday, rising to 30% a year later, under Section 232.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4uklTg9"
+            },
+            {
+              "name": "White House",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+            }
+          ]
+        },
+        {
+          "text": "Federal Reserve minutes showed almost all participants at the December meeting backed additional rate hikes to contain inflation. Reuters reported the Indian rupee was expected to open weaker Thursday on a stronger dollar and higher oil prices.",
+          "sources": [
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/newsletters/business-economy/6308959-fed-minutes-suggest-rate-hikes/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4mcl1Iu"
+            }
+          ]
+        },
+        {
+          "text": "Shares of India's Yes Bank fell more than 8% after it announced a deal worth up to $7.5 billion handing control to Japan's Sumitomo Mitsui Banking Corp and nearly doubling its share count. Reuters also said oil is the top commodity gainer this year, while precious metals fell.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4k6itKK"
+            }
+          ]
+        },
+        {
+          "text": "Kering CEO Luca de Meo apologized for comments describing luxury customers as being \"milked like cows.\"",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4AQ5OAC"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "paragraphs": [
+        {
+          "text": "Google said code for two Gemini 4 models, Hydrogen and Carbon, was stolen after a hacker used an employee credential to access a testing environment on Dec. 24 and 25. Google said it found no sign user data was accessed. The Financial Times reportedly said the FBI is investigating, per The Verge.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4kE44Fz"
+            },
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
+            },
+            {
+              "name": "The Hill Technology",
+              "url": "https://thehill.com/policy/technology/6307914-google-gemini-ai-code-stolen/"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+            }
+          ]
+        },
+        {
+          "text": "ByteDance launched SeedWorld, a model that generates interactive 4D worlds with physics, memory and sound, in limited preview. Alibaba released Qwen-Image-3.5, which it says preserves details through hundreds of edits. Anthropic now retains Claude Opus 5.6 prompts and responses for 30 days by default, even for Zero Data Retention customers, citing misuse protection.",
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/"
+            }
+          ]
+        },
+        {
+          "text": "Senate leader Chuck Schumer called for AI legislation after the Google breach. Democratic governors Sherrill, Moore, Shapiro, Spanberger and Meyer published a five-step plan on frontier AI.",
+          "sources": [
+            {
+              "name": "Washington Examiner (Technology)",
+              "url": "https://www.washingtonexaminer.com/policy/technology/4847681/five-democratic-governors-framework-ai-development/"
+            }
+          ]
+        },
+        {
+          "text": "The New York Times reported SpaceX engineers covertly used Anthropic's models to train Grok until access was cut. Musk said the dispute was resolved. Meta AI chief Alexandr Wang apologized for using a slur at a private event, and said his remarks about humans were taken out of context.",
+          "sources": [
+            {
+              "name": "New York Times (Technology)",
+              "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/business/6309133-musk-says-spacex-anthropic-dispute-resolved-after-cut-off/"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4AUg8rs"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "paragraphs": [
+        {
+          "text": "Snap agreed to pay $350 million, which could reach $500 million, to settle claims by 39 states and territories that Snapchat is addictive for young users. Snapchat will add a 90-minute daily teen time limit, nighttime restrictions and new algorithmic feed controls.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/3Y43zfn"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+            },
+            {
+              "name": "The Hill Technology",
+              "url": "https://thehill.com/policy/technology/6307808-snap-snapchat-social-media-addiction-young-users/"
+            }
+          ]
+        },
+        {
+          "text": "The NSA urged operators of sensitive national security systems to move to upgraded encryption on an accelerated timeline, citing AI-enabled threats.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/nsa-upgraded-encryption-ai-attacks/"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html"
+            }
+          ]
+        },
+        {
+          "text": "Woolworths Group expects to resume online shopping and delivery in January after cyberattacks; the BBC reported the incident cost the company $647m.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4BgZALc"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Greece bans social media accounts for children under 15 from Jan. 1, the first EU country to do so nationwide. Cambodia detained a North Korean national over crypto fraud and laundering involving more than $1.2 billion.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bsky.app/profile/apnews.com/post/3n5v2kmso6i2o"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4ka1F48"
+            }
+          ]
+        },
+        {
+          "text": "President Trump signed the DEATH BETS Act, banning CFTC-registered prediction markets from listing contracts on war, terrorism, assassination, U.S. military action or deaths.",
+          "sources": [
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/white-house/4848353/trump-signs-ban-death-bets-prediction-markets/"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law"
+            },
+            {
+              "name": "The Hill Technology",
+              "url": "https://thehill.com/policy/technology/6308462-death-bets-act-prediction-market-wagers/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "Environment",
+      "paragraphs": [
+        {
+          "text": "The Trump administration reinstated mining leases near Minnesota's Boundary Waters Canoe Area Wilderness, per the New York Times. The EPA said it will keep its online archive of historical records available for now, after initially setting a Dec. 31 shutdown.",
+          "sources": [
+            {
+              "name": "New York Times (Climate)",
+              "url": "https://www.nytimes.com/2026/12/30/climate/mining-leases-minnesota-boundary-waters.html"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
+            }
+          ]
+        },
+        {
+          "text": "The U.S. annual average diesel price exceeded $5 per gallon in 2026, according to GasBuddy. The Financial Times reported some European offshore wind projects, including BP and TotalEnergies ones, risk cancellation unless terms improve.",
+          "sources": [
+            {
+              "name": "Washington Examiner (Energy & Environment)",
+              "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4848190/us-diesel-prices-hit-yearly-record-high/"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4BcQ6QW"
+            }
+          ]
+        },
+        {
+          "text": "Wildcats bred freely in the English countryside for the first time in over a century, after landowners released 36 animals in Somerset's Forest of Selwood.",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pennsylvania-development-engineering-architecture",
+      "name": "Pennsylvania Development, Engineering & Architecture",
+      "paragraphs": [
+        {
+          "text": "In Philadelphia, permits were issued for a three-story, six-unit residential building at 1220 North 41st Street in East Parkside, with Jos. Serratore & Co. Architects Inc. listed. A seven-story, 161-unit mixed-use building at 460-74 North 2nd Street in Northern Liberties has been presented to the city's Civic Design Review committee.",
+          "sources": [
+            {
+              "name": "Philadelphia YIMBY",
+              "url": "https://phillyyimby.com/2026/12/permits-issued-for-six-unit-residential-building-at-1220-north-41st-street-in-east-parkside.html"
+            }
+          ]
+        },
+        {
+          "text": "Near Harrisburg, Royal Farms proposed a 5,126-square-foot store with gas pumps, demolishing part of a shopping center. The owner of the Safe Harbor and Holtwood hydroelectric plants on the Susquehanna River is selling a majority stake in a deal worth about $3 billion.",
+          "sources": [
+            {
+              "name": "PennLive",
+              "url": "https://www.pennlive.com/food/2026/12/royal-farms-wants-to-build-first-harrisburg-area-store-heres-where.html"
+            }
+          ]
+        },
+        {
+          "text": "PennDOT approved Waymo's application to operate driverless vehicles in select municipalities. Reading and Lebanon will raise property taxes in 2027, while Harrisburg, Lancaster and York will not.",
+          "sources": [
+            {
+              "name": "PSATS (PA township association)",
+              "url": "https://www.psats.org/waymo-driverless-vehicles-approved-in-select-municipalities/"
+            },
+            {
+              "name": "WITF",
+              "url": "https://www.witf.org/2026/12/30/which-central-pa-cities-are-raising-property-taxes-in-2027-heres-what-to-know/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "itemsCollected": 563,
+    "storiesFound": 71,
+    "sources": [
+      {
+        "name": "Associated Press (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Reuters (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Guardian (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "NPR",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "NPR Politics",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "PBS NewsHour",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "CBS News",
+        "items": 27,
+        "ok": true
+      },
+      {
+        "name": "ABC News",
+        "items": 13,
+        "ok": true
+      },
+      {
+        "name": "New York Times (US)",
+        "items": 18,
+        "ok": true
+      },
+      {
+        "name": "Politico",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "The Hill",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "BBC US & Canada",
+        "items": 14,
+        "ok": true
+      },
+      {
+        "name": "Fox News Politics",
+        "items": 18,
+        "ok": true
+      },
+      {
+        "name": "National Review",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "White House",
+        "items": 8,
+        "ok": true
+      },
+      {
+        "name": "White House Presidential Actions",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Department of Defense",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "BBC World",
+        "items": 16,
+        "ok": true
+      },
+      {
+        "name": "New York Times (World)",
+        "items": 24,
+        "ok": true
+      },
+      {
+        "name": "Washington Post (World)",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "Fox News World",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "Al Jazeera",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "DW (Germany)",
+        "items": 21,
+        "ok": true
+      },
+      {
+        "name": "South China Morning Post",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Economist",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "UN News",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "Ars Technica",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "The Verge",
+        "items": 8,
+        "ok": true
+      },
+      {
+        "name": "BBC Technology",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Technology)",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "Fox News Tech",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "New York Times (AI)",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "The Verge (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Wired (AI)",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "MIT Technology Review (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "The Decoder",
+        "items": 8,
+        "ok": true
+      },
+      {
+        "name": "STAT Health Tech",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Politico Technology",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "The Hill Technology",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Technology)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Nextgov (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "OpenAI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Google AI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Google DeepMind",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Meta",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Mistral AI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "BBC Science & Environment",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Climate)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Inside Climate News",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Mongabay",
+        "items": 14,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Energy & Environment)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "NOAA",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Philadelphia YIMBY",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "WHYY (Urban Planning)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Hidden City Philadelphia",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "WESA (Development & Transportation)",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "NEXTpittsburgh",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "PublicSource (Pittsburgh)",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "Lehigh Valley Business",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "Central Penn Business Journal (Real Estate)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "WITF",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "StateCollege.com",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "PennLive",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Spotlight PA",
+        "items": 7,
+        "ok": true
+      },
+      {
+        "name": "Pennsylvania Capital-Star",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "PA Environment Digest",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "REBusinessOnline (Northeast)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "PSATS (PA township association)",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "AIA Pennsylvania",
+        "items": 0,
+        "ok": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "pass": "triage",
+      "model": "claude-haiku-5-5",
+      "inputTokens": 65446,
+      "outputTokens": 6108,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0096
+    },
+    {
+      "pass": "writer",
+      "model": "claude-sonnet-5-5",
+      "inputTokens": 35385,
+      "outputTokens": 3522,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.106
+    }
+  ],
+  "totalCostUsd": 0.1156
+}

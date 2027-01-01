@@ -1,0 +1,860 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T08:11:58.364Z",
+  "categories": [
+    {
+      "id": "world",
+      "name": "World",
+      "paragraphs": [
+        {
+          "text": "Cuba remained tense days after U.S. strikes on Havana. Cuban President Miguel Díaz-Canel activated Havana's territorial defense system after strikes hit the Port of Havana, Fox News reported, and the U.S. State Department issued a regional travel warning for the Caribbean. Trump said the U.S. is working to get stranded Americans out of Cuba. He also said he had been briefed on Israeli intelligence that Cuba could target his Florida estate; Israel's former prime minister denied knowledge of this, BBC reported.",
+          "sources": [
+            {
+              "name": "Fox News World",
+              "url": "https://www.foxnews.com/world/cuba-activates-defense-network-regime-vows-die-here-if-necessary-after-us-strike"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/US/us-state-department-issues-rare-regional-warning-caribbean/story?id=139281803"
+            },
+            {
+              "name": "BBC US & Canada",
+              "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/between-ukraine-iran-cuba-trump-ends-2026-multiple-foreign-policy-challenges/"
+            }
+          ]
+        },
+        {
+          "text": "North Korean leader Kim Jong Un urged Cuba to safeguard its sovereignty following the strikes. Nigeria recalled its UN ambassador after remarks attributed to him condemning the U.S. attacks. Fox News reported that Cuban dissident Manuel Cuesta Morúa was taken by state security hours after the strike and released under house arrest, and his family said they did not know where he was. DW described Havana as calm on the surface, with markets and cafes open.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss"
+            },
+            {
+              "name": "Fox News Politics",
+              "url": "https://www.foxnews.com/politics/cuban-dissident-disappearance-raises-red-flags-repression-surges-us-strikes"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-all-1573-rdf"
+            }
+          ]
+        },
+        {
+          "text": "On Iran, Trump said Thursday night there was \"nothing imminent\" planned for renewed strikes but that Iran was \"misbehaving.\" This followed reports that he had discussed resuming major combat operations at a meeting Wednesday, and oil prices rose more than 6%, BBC reported. Iranian Foreign Minister Abbas Araghchi said Iran was \"ready for war\" and \"locked and loaded.\" Washington Post, citing Pentagon data, reported 11 U.S. service members were killed in hostile action tied to the Iran war in 2026.",
+          "sources": [
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/world/2026/12/31/more-us-troops-died-hostile-action-this-year-than-double-last-four-combined/"
+            }
+          ]
+        },
+        {
+          "text": "An avalanche buried Gund Gul Sheikh village in the Gurez valley of Indian-administered Kashmir. An Indian minister said at least 65 people were killed, while other outlets reported lower confirmed tolls of 31 to 34 dead with dozens missing. Heavy snowfall and poor visibility hampered rescue work, and helicopter operations were temporarily suspended over fears of triggering more avalanches. Indian Army teams and residents of neighboring villages were searching.",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html"
+            },
+            {
+              "name": "Washington Post (World)",
+              "url": "https://www.washingtonpost.com/world/2026/12/31/dozens-dead-after-avalanche-sweeps-into-village-india-administered-kashmir/"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/india-news-race-to-find-34-people-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/asia/south-asia/article/3380034/rescuers-search-avalanche-survivors-kashmir-where-dozens-are-feared-dead"
+            }
+          ]
+        },
+        {
+          "text": "Russia and Ukraine began a 48-hour New Year ceasefire and exchanged 700 prisoners of war, with 350 each in the latest stage, bringing the week's total to 1,400. Both sides claimed violations, and Ukraine said three people were killed on the first day. Taiwan's President Lai Ching-te called for peace and preservation of the status quo a day after China's Xi Jinping called for reunification. The UK law barring tobacco sales to anyone born on or after Jan. 1, 2009 took effect.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4apDdHp"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/world/xi-calls-on-more-people-in-taiwan-to-join-reunification-cause-in-new-year-message"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/europe/article/3380019/beginning-end-smoking-uks-new-cigarette-ban-takes-effect"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "US",
+      "paragraphs": [
+        {
+          "text": "President Trump issued a memorandum Thursday directing Attorney General Todd Blanche to determine how to use the Communist Control Act of 1954 against persons and organizations involved with the Cuban government. It followed this week's U.S. strikes on Cuba. The memo was addressed to the Justice and State Departments, intelligence heads and the CIA. Free speech experts cited by PBS said the law violates the First Amendment.",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/politics/trump-invokes-1950s-anti-communist-law-after-u-s-strikes-on-cuba-draw-criticism"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6311182-trump-invokes-communist-control-act-cuba/"
+            },
+            {
+              "name": "White House",
+              "url": "https://www.whitehouse.gov/presidential-actions/2026/12/investigation-and-enforcement-of-the-communist-control-act-against-persons-and-organizations-involved-with-the-communist-cuban-regime/"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3380011/trump-urges-us-probes-under-cold-war-era-anti-communist-law"
+            }
+          ]
+        },
+        {
+          "text": "The National Capital Planning Commission voted 7-4 on New Year's Eve to approve Trump's plan to convert East Potomac Park's golf courses into a championship-level course. Public comment was largely opposed. NPR reported a federal judge still blocks the project, and D.C. Attorney General Brian Schwalb has sued. The commission also advanced the Lincoln Memorial plan by waiving its authority over it.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/3YYitnF"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6311193-ncpc-approves-trump-golf-course-plans/"
+            },
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/white-house/4849504/federal-planning-commission-approves-trump-dc-golf-course/"
+            }
+          ]
+        },
+        {
+          "text": "The California Supreme Court rejected Gov. Gavin Newsom's request to commute death sentences of hundreds of inmates. Under state law he needed four justices to approve commutations for inmates with two or more felony convictions, covering 382 inmates.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4BT4hKQ"
+            },
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
+            },
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/justice/4849548/california-supreme-court-rejects-newsom-commute-death-row/"
+            }
+          ]
+        },
+        {
+          "text": "Trump signed the ROTOR Act, aviation safety legislation based on the investigation of the 2025 Potomac midair collision that killed 67 people. Trump also named EPA Administrator Lee Zeldin acting U.S. ambassador to the UN, replacing Mike Waltz, who is to become White House press secretary. A major winter storm brought flooding, heavy rain and a tornado in Los Angeles across California.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4BdkASV"
+            },
+            {
+              "name": "Fox News Politics",
+              "url": "https://www.foxnews.com/politics/trump-signs-sweeping-aviation-safety-reforms-dc-midair-crash-killed-67-exposed-failures"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business-markets",
+      "name": "Business & Markets",
+      "paragraphs": [
+        {
+          "text": "President Trump raised tariffs on Canadian passenger vehicles and core auto parts to 35% from 25%, the White House said Thursday. The rate is below the 50% he had threatened. The White House said the increase responds to Canadian actions affecting the U.S. auto industry, and that it takes effect within one week of Federal Register publication.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4lELQVG"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6311000-us-reduces-canada-auto-tariffs/"
+            },
+            {
+              "name": "White House",
+              "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-takes-action-to-bolster-the-american-automobile-sector-by-increasing-tariffs-on-canadian-passenger-vehicles-and-core-automobile-parts/"
+            },
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/white-house/4849433/trump-raises-tariffs-canadian-vehicles-auto-parts/"
+            }
+          ]
+        },
+        {
+          "text": "Trump signed the Connected Vehicle Security Act, banning Chinese vehicles from the U.S. market until at least 2042. China vowed countermeasures on Friday. The White House also set a 15% tariff on refined copper from Jan. 1, which Al Jazeera reported is to double to 30% in January 2028.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4k6bl0V"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4lFhMcm"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/Business/wireStory/trump-hits-copper-15-tariff-potentially-adding-inflationary-139284211"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss"
+            }
+          ]
+        },
+        {
+          "text": "US stocks fell for a fourth straight day Thursday, with the S&P 500 down 0.9%, as oil rose on a report of possible Iran strikes. The S&P 500 closed 2026 up 6.1%, and the three major indexes each rose for a fourth consecutive year. The average 30-year mortgage rate rose to 7.25%, a six-week high.",
+          "sources": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3380006/us-stocks-close-out-year-worst-final-trading-day-2015"
+            },
+            {
+              "name": "New York Times (AI)",
+              "url": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4lEHNZs"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4C31qzb"
+            }
+          ]
+        },
+        {
+          "text": "A Chinese court declared Evergrande's main property unit bankrupt. South Korea's December exports more than doubled from a year earlier on AI-driven chip sales, ending 2026 with its best year in 53 years.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/3Yfrpos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "paragraphs": [
+        {
+          "text": "China released a draft comprehensive AI law that sets legal and financial penalties for AI providers, requires them to control their models, and promotes AI development and integration into government and society.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/49Ovi6o"
+            }
+          ]
+        },
+        {
+          "text": "Anthropic said it will audit its data collection and vendor relationships after disclosing two privacy incidents in a week, its CTO Rahul Patil said. The second involved fraud-detection vendor Sift receiving page URLs and chat, project and artifact titles dating to summer 2024. CEO Dario Amodei said security will be the company's top priority next year.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4kaRSvV"
+            },
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+            }
+          ]
+        },
+        {
+          "text": "The FAA announced a deal with Air Space Intelligence, maker of its AI-powered air traffic management tool, that could give the government up to a 10% stake. Meta's AI chief Alexandr Wang apologized to colleagues for comments about AI and human labor. Microsoft AI chief Mustafa Suleyman predicted a major loss-of-control incident with AI agents in 2027.",
+          "sources": [
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/policy/transportation/6311124-faa-signs-ai-startup-deal/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/"
+            },
+            {
+              "name": "New York Times (Technology)",
+              "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html"
+            },
+            {
+              "name": "The Hill Technology",
+              "url": "https://thehill.com/policy/technology/6309710-microsoft-ai-chief-predicts-rogue-agents/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "paragraphs": [
+        {
+          "text": "Virginia became the fifth state to declare an emergency over cyberattacks, after Maryland, Kansas, Wyoming and Missouri. Gov. Abigail Spanberger activated the National Guard and authorized $12 million in emergency funding after Christmas attacks on agencies.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/"
+            },
+            {
+              "name": "Fox News Politics",
+              "url": "https://www.foxnews.com/politics/virginia-governor-declares-state-of-emergency-cyberattacks-plague-government-agencies"
+            },
+            {
+              "name": "Washington Examiner (Technology)",
+              "url": "https://www.washingtonexaminer.com/policy/technology/4848966/spanberger-state-of-emergency-cyberattack-virginia/"
+            }
+          ]
+        },
+        {
+          "text": "The FTC sued Roblox and its CEO, alleging it misled parents about chat settings; Roblox disputes this. The FCC approved up to 88,000 satellites for Starcloud's space-based data centers. A federal judge rejected Google, Meta and TikTok's attempt to block a California law taking effect Friday.",
+          "sources": [
+            {
+              "name": "Fox News Tech",
+              "url": "https://www.foxnews.com/tech/ftc-sues-roblox-ceo-child-safety-concerns"
+            },
+            {
+              "name": "The Hill Technology",
+              "url": "https://thehill.com/policy/technology/6310443-fcc-space-x-data-centers-plan-approval/"
+            },
+            {
+              "name": "New York Times (Technology)",
+              "url": "https://www.nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html"
+            }
+          ]
+        },
+        {
+          "text": "Five US agencies including the NSA, CISA and NIST named cryptographic algorithms to replace first, including DSA, P-256 and Ed25519. Centcom said it seized nearly $475 million in Iran-linked digital assets in 2026. Sen. Richard Blumenthal wrote to Polymarket about bets on the Cuba strikes.",
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/"
+            },
+            {
+              "name": "The Hill Technology",
+              "url": "https://thehill.com/policy/technology/6309727-nsa-warns-ai-encryption-risks/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "Environment",
+      "paragraphs": [
+        {
+          "text": "A series of El Niño-driven storms brought heavy rain and flooding to California, with NWS forecasting extreme rainfall in coastal Southern California. The storms led to postponement of the Rose Parade.",
+          "sources": [
+            {
+              "name": "New York Times (Climate)",
+              "url": "https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html"
+            }
+          ]
+        },
+        {
+          "text": "Great Britain's electricity use rose in 2026 for a third year, up 1.5%, driven by electric vehicles, AI and air conditioning, Carbon Brief said. Wildcats released in Somerset in 2025 have bred in England for the first time in a century. The Interior Department restored two Twin Metals mining leases in Minnesota covering nearly 5,000 acres.",
+          "sources": [
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "BBC Science & Environment",
+              "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "Washington Examiner (Energy & Environment)",
+              "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4848960/trump-administration-restores-twin-metals-mining-leases-canceled-under-biden/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pennsylvania-development-engineering-architecture",
+      "name": "Pennsylvania Development, Engineering & Architecture",
+      "paragraphs": [
+        {
+          "text": "Work at the PAX-1 data center site in Cumberland County will stay paused through winter after a judge's order on the developer's reconsideration request. DEP's notice in the Jan. 2 PA Bulletin approved an Act 537 sewage plan revision for the 694.14-acre, 16-building project in Middlesex Township.",
+          "sources": [
+            {
+              "name": "PennLive",
+              "url": "https://www.pennlive.com/news/2026/12/work-at-cumberland-county-data-center-to-remain-paused-court-says.html"
+            },
+            {
+              "name": "PA Environment Digest",
+              "url": "https://paenvironmentdaily.blogspot.com/2026/12/dep-approves-sewage-facility-plan.html"
+            }
+          ]
+        },
+        {
+          "text": "In Philadelphia, a seven-story, 161-unit mixed-use, 147,258-square-foot development is proposed at 460-74 North 2nd Street in Northern Liberties and was presented to Civic Design Review.",
+          "sources": [
+            {
+              "name": "Philadelphia YIMBY",
+              "url": "https://phillyyimby.com/2026/12/yimby-looks-at-floor-plans-and-programming-for-161-unit-development-proposed-at-460-74-north-2nd-street-in-northern-liberties.html"
+            }
+          ]
+        },
+        {
+          "text": "On Dec. 31, DEP renewed the Keystone Sanitary Landfill waste permit in Lackawanna County through April 6, 2035, with added conditions on odor and leachate. Act 101 of 2026 extended prevailing wage requirements to off-site custom work.",
+          "sources": [
+            {
+              "name": "PA Environment Digest",
+              "url": "https://paenvironmentdaily.blogspot.com/2026/12/dep-announces-renewal-of-keystone.html"
+            },
+            {
+              "name": "PSATS (PA township association)",
+              "url": "https://www.psats.org/prevailing-wage-guidance-document-available/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "itemsCollected": 553,
+    "storiesFound": 174,
+    "sources": [
+      {
+        "name": "Associated Press (Bluesky)",
+        "items": 28,
+        "ok": true
+      },
+      {
+        "name": "Reuters (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Guardian (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "NPR",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "NPR Politics",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "PBS NewsHour",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "CBS News",
+        "items": 28,
+        "ok": true
+      },
+      {
+        "name": "ABC News",
+        "items": 22,
+        "ok": true
+      },
+      {
+        "name": "New York Times (US)",
+        "items": 19,
+        "ok": true
+      },
+      {
+        "name": "Politico",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "The Hill",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "BBC US & Canada",
+        "items": 8,
+        "ok": true
+      },
+      {
+        "name": "Fox News Politics",
+        "items": 18,
+        "ok": true
+      },
+      {
+        "name": "National Review",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "White House",
+        "items": 7,
+        "ok": true
+      },
+      {
+        "name": "White House Presidential Actions",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Department of Defense",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "BBC World",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "New York Times (World)",
+        "items": 16,
+        "ok": true
+      },
+      {
+        "name": "Washington Post (World)",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "Fox News World",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "Al Jazeera",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "DW (Germany)",
+        "items": 21,
+        "ok": true
+      },
+      {
+        "name": "South China Morning Post",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Economist",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "UN News",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "Ars Technica",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "The Verge",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "BBC Technology",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Technology)",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "Fox News Tech",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "New York Times (AI)",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "The Verge (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Wired (AI)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "MIT Technology Review (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "The Decoder",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "STAT Health Tech",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Politico Technology",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "The Hill Technology",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Technology)",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Nextgov (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "OpenAI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Google AI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Google DeepMind",
+        "items": 0,
+        "ok": false,
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      },
+      {
+        "name": "Meta",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Mistral AI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "BBC Science & Environment",
+        "items": 11,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Climate)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Inside Climate News",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Mongabay",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Energy & Environment)",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "NOAA",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Philadelphia YIMBY",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "WHYY (Urban Planning)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Hidden City Philadelphia",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "WESA (Development & Transportation)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "NEXTpittsburgh",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "PublicSource (Pittsburgh)",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "Lehigh Valley Business",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "Central Penn Business Journal (Real Estate)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "WITF",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "StateCollege.com",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "PennLive",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Spotlight PA",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "Pennsylvania Capital-Star",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "PA Environment Digest",
+        "items": 12,
+        "ok": true
+      },
+      {
+        "name": "REBusinessOnline (Northeast)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "PSATS (PA township association)",
+        "items": 8,
+        "ok": true
+      },
+      {
+        "name": "AIA Pennsylvania",
+        "items": 0,
+        "ok": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "pass": "triage",
+      "model": "claude-haiku-5-5",
+      "inputTokens": 64289,
+      "outputTokens": 14140,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.0135
+    },
+    {
+      "pass": "writer",
+      "model": "claude-sonnet-5-5",
+      "inputTokens": 33065,
+      "outputTokens": 3646,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.1026
+    }
+  ],
+  "totalCostUsd": 0.1161
+}

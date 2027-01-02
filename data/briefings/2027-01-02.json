@@ -1,0 +1,838 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T08:11:30.083Z",
+  "categories": [
+    {
+      "id": "world",
+      "name": "World",
+      "paragraphs": [
+        {
+          "text": "The United States and Israel launched new joint strikes on Iran on Friday, which President Trump said was a missile, aerial and drone attack. AP described it as a return to major operations after a months-long lull in the 10-month-old conflict. Iranian state media reported explosions in Tehran, Mashhad and other cities, and CBS cited Iranian state media as saying at least 10 cities were targeted. AP sources said the U.S. was prepared to carry out days of strikes, and Israeli Prime Minister Gadi Eisenkot said the operation would take time.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4kHc9IL"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4un894m"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/us-and-israel-launch-new-strikes-on-iran-as-explosions-heard-across-country/"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/policy/defense/6312170-us-resumes-attacks-iran-trump/"
+            }
+          ]
+        },
+        {
+          "text": "U.S. Central Command said it dropped the GBU-43 \"mother of all bombs\" on an Iranian island used by the IRGC, the first use of the weapon. Iran's Atomic Energy Organization said the Fordo nuclear facility was struck. AP sources said Israel targeted Supreme Leader Mojtaba Khamenei and other senior leaders, and his status was not immediately clear; Trump said he did not yet know whether Khamenei had been killed. Iranian state media confirmed that Saeed Jalili, a former chief nuclear negotiator, was killed with his wife and son.",
+          "sources": [
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/policy/defense/6312471-us-mother-all-bombs-iran-irgc/"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4AP6syb"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html"
+            },
+            {
+              "name": "Fox News World",
+              "url": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/3W37KaK"
+            }
+          ]
+        },
+        {
+          "text": "Trump partly justified the strikes by saying Iran was rapidly developing chemical weapons and planned to use aerosolized fentanyl over population centers. U.S. intelligence chiefs said Iran had been accelerating development of chemical-weapon-filled warheads. The White House released four pages of declassified intelligence; CBS reported the analysis alleges Iran is expanding efforts to target U.S. officials but does not allege a specific future plot.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4umEHLK"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4C3OuJt"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/administration/6312502-white-house-releases-iran-documents/"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/"
+            }
+          ]
+        },
+        {
+          "text": "Iran fired missiles and drones at Israel and at U.S. sites in Gulf countries. Kuwait said it was intercepting missiles, Jordan said it faced a missile attack, and explosions were reported in Tel Aviv and Jerusalem. Abu Dhabi reported one person injured by falling debris, and Dubai airport reported delays and cancellations after a partial closure of UAE airspace. Iraq's Popular Mobilisation Forces said four of its locations were attacked, with casualties. Saudi Arabia urged de-escalation and India's Modi urged restraint.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4BhcusD"
+            }
+          ]
+        },
+        {
+          "text": "On Cuba, U.S. intelligence agencies told Congress that Cuba has been increasing drone development but did not assess an imminent threat before Trump's strike. Cuba's military said the bombed Havana complex housed up to 30 aerial and 50 naval drones, all defensive. Separately, Indian police said avalanches in Indian-administered Kashmir have killed 72 people, with at least 10 missing. In Bangladesh, at least six people were killed when security forces opened fire on supporters of former Prime Minister Sheikh Hasina, local media reported.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4BgoRFi"
+            },
+            {
+              "name": "BBC World",
+              "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+            },
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/news/world/united-states-canada/article/3380104/cuba-rejects-us-threat-claims-over-bombed-havana-shipyard-drones"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4g2ynmR"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us",
+      "name": "US",
+      "paragraphs": [
+        {
+          "text": "Congressional Democrats said they would act against the renewed Iran strikes. House Democratic leader Hakeem Jeffries said the House would vote on a war powers resolution early next week. Rep. Ro Khanna said he and Rep.-elect Angela Gonzales-Torres would introduce articles of impeachment against Trump on Sunday. Sen. Chuck Schumer said Democrats would use every constitutional tool to rein him in, and reports said Democrats threatened to withhold war funding.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/3XWaBTs"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/the-120/6312330-khanna-gonzales-torres-impeach-trump/"
+            },
+            {
+              "name": "New York Times (World)",
+              "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html"
+            }
+          ]
+        },
+        {
+          "text": "Republican leaders including Sen. Tom Cotton and Majority Leader John Thune defended the strikes. Sen. John Fetterman (D-Pa.) said he supported them. Former Rep. Marjorie Taylor Greene criticized them, and Vice President Vance thanked troops without expressing support for the action.",
+          "sources": [
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/homenews/senate/6312515-senator-john-fetterman-supports-iran-strikes/"
+            }
+          ]
+        },
+        {
+          "text": "A powerful storm brought flooding, mudslides and tornado watches to Southern California on New Year's Day. A tornado in Altadena flipped a trailer with its owner inside. The Rose Bowl Game was postponed for the first time, from Friday to Saturday.",
+          "sources": [
+            {
+              "name": "NPR",
+              "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/storms-continue-to-hammer-california-on-new-years-day-amid-life-threatening-rainfall/"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html"
+            },
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4g0v6V9"
+            }
+          ]
+        },
+        {
+          "text": "A JetBlue plane with 141 people aboard landed at Fort Lauderdale-Hollywood airport with its nose gear up on Friday; five passengers were taken to a hospital and the airport was closed. In New York, eight people were hurt when a propane tank on a makeshift stove exploded in a truck in the East Village; police said there was no evidence of nefarious intent.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/49PmRI0"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/video/jetblue-flight-makes-emergency-landing-in-florida-after-nose-gear-gets-stuck/"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            }
+          ]
+        },
+        {
+          "text": "Wisconsin Gov. Tony Evers commuted the life sentence of Brendan Dassey. President Trump signed a bill directing billions of dollars toward repairs at national parks, forests and public lands. Mike Waltz formally became White House press secretary.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/4uqaVWp"
+            },
+            {
+              "name": "New York Times (US)",
+              "url": "https://www.nytimes.com/2027/01/01/us/brendan-dassey-commutation-wisconsin-making-a-murderer-netflix.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "business-markets",
+      "name": "Business & Markets",
+      "paragraphs": [
+        {
+          "text": "Oil prices rose after the renewed strikes on Iran. Reuters said the strikes put fresh upward pressure on prices, and West Texas Intermediate futures rose nearly 8 percent in weekend trading on IG's platform, per Reuters as cited by SCMP. Bitcoin fell. The Washington Examiner reported the IRGC announced a ban on docking of all oil tankers in the Persian Gulf and Sea of Oman.",
+          "sources": [
+            {
+              "name": "South China Morning Post",
+              "url": "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran"
+            },
+            {
+              "name": "Washington Examiner",
+              "url": "https://www.washingtonexaminer.com/news/world/4850022/irgc-announces-prohibition-on-the-docking-of-all-oil-tankers-in-persian-gulf-and-sea-of-oman/"
+            }
+          ]
+        },
+        {
+          "text": "South Korea's industry ministry said it expects limited immediate impact on energy and feedstock supplies but is preparing for a prolonged crisis. Dubai airport reported some delayed or cancelled flights after a temporary partial closure of UAE airspace.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/4upwTsN"
+            }
+          ]
+        },
+        {
+          "text": "President Trump raised U.S. tariffs on Canadian cars and auto parts to 35 percent, saying it counters Canadian levies on the U.S. car industry. Canadian Prime Minister Mark Carney said the increase violates a trade agreement. Thailand's Tourism Ministry said foreign arrivals fell 3.9 percent in 2026 to 31.67 million.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "Reuters",
+              "url": "https://reut.rs/3Y9Ozwz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "paragraphs": [
+        {
+          "text": "SpaceXSI launched Grok 5 in beta as the flagship model for coding, engineering and knowledge work on SpaceX's platform; The Decoder said independent tests show large gains over its predecessor while OpenAI and Anthropic remain ahead. River AI, whose CEO Igor Babuschkin co-founded xAI, said its 2.66-trillion-parameter River-1 beat every open model it tested, trained by four people on under $8 million in hardware.",
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/"
+            }
+          ]
+        },
+        {
+          "text": "China released a draft AI law on Friday that sets legal and financial penalties for AI providers and requires them to control their models to curb \"extreme risks\". It applies to all AI provided or used in China and is under consideration by the National People's Congress Standing Committee. In the U.S., five Democratic governors including Pennsylvania's Josh Shapiro called in an op-ed for stronger AI guardrails, and incoming House Speaker Hakeem Jeffries called for a slowdown in AI development.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "url": "https://thehill.com/policy/international/6311419-china-ai-strict-controls-draft-law/"
+            },
+            {
+              "name": "Washington Examiner (Technology)",
+              "url": "https://www.washingtonexaminer.com/policy/technology/4849694/china-ai-draft-law-extreme-risks/"
+            },
+            {
+              "name": "The Hill",
+              "url": "https://thehill.com/policy/technology/6312131-democratic-governors-demand-ai-guardrails/"
+            },
+            {
+              "name": "Politico Technology",
+              "url": "https://www.politico.com/news/2027/01/01/hakeem-jeffries-ai-slowdown-01232368"
+            }
+          ]
+        },
+        {
+          "text": "Anthropic said it unintentionally sent Claude chat titles and location data to fraud-prevention vendor Sift for more than two years. Plaud announced a breach in which a hacker accessed recordings, transcripts or AI summaries from its voice recorders. The Decoder reported OpenAI's desktop app sent local code to an analytics server even when analytics was turned off, and that OpenAI has disabled the feature.",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+            },
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+            }
+          ]
+        },
+        {
+          "text": "Residents of a small Maine city opposed a proposal for an undersea AI data center.",
+          "sources": [
+            {
+              "name": "Associated Press",
+              "url": "https://bit.ly/3Ydd3F8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology",
+      "paragraphs": [
+        {
+          "text": "Cybersecurity experts told CBS that AI attacks are surging and lowering the cost and expertise needed for hacking. The Decoder reported dozens of attacks on businesses and agencies over the holidays, which led French authorities to shut public services and several U.S. states to declare emergencies. Microsoft research showed an attacker can run AI agents for days for as little as $30.",
+          "sources": [
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/"
+            },
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/"
+            }
+          ]
+        },
+        {
+          "text": "China's Commerce Ministry threatened countermeasures after Trump signed a law banning the import, manufacture and sale of Chinese cars for 15 years, saying it violates WTO principles.",
+          "sources": [
+            {
+              "name": "The Hill Technology",
+              "url": "https://thehill.com/policy/international/6311971-china-threatens-us-car-ban/"
+            },
+            {
+              "name": "CBS News",
+              "url": "https://www.cbsnews.com/news/connected-vehicle-security-act-china-car-ban/"
+            }
+          ]
+        },
+        {
+          "text": "Google raised Pixel 11 prices by up to $350; the 1TB Pixel 11 Pro now costs $1,799, up from $1,449. The NSA urged faster moves to post-quantum encryption after AI firms disclosed discoveries.",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike"
+            },
+            {
+              "name": "Fox News Tech",
+              "url": "https://www.foxnews.com/tech/could-ai-crack-encryption-protects-your-money"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "Environment",
+      "paragraphs": [
+        {
+          "text": "Storm Eric left about 550,000 households in France without power, injured three people and severely disrupted train services. In the UK, the Met Office said temperatures fell to -5 or -6C in rural northern England and Scotland, with snow, ice and strong winds forecast.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss"
+            },
+            {
+              "name": "DW (Germany)",
+              "url": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf"
+            },
+            {
+              "name": "BBC Science & Environment",
+              "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "text": "Georgia's Rioni Managed Reserve, 554 hectares in Samtredia municipality, came into force Jan. 1 to protect sturgeon spawning grounds. The Guardian reported that a global tax treaty on oil and gas profits is being held up by disputes over existing tax arrangements among leading countries, per Greenpeace. Congress made changes to make disaster aid applications easier in 2027.",
+          "sources": [
+            {
+              "name": "Mongabay",
+              "url": "https://news.mongabay.com/short-article/2027/01/black-sea-sturgeon-win-protection-for-spawning-grounds-in-georgia-river/"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says?utm_source=dlvr.it&utm_medium=bluesky&CMP=bsky_gu"
+            },
+            {
+              "name": "New York Times (Climate)",
+              "url": "https://www.nytimes.com/2027/01/01/climate/disaster-aid-applications-fema.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pennsylvania-development-engineering-architecture",
+      "name": "Pennsylvania Development, Engineering & Architecture",
+      "paragraphs": [
+        {
+          "text": "On Dec. 31, Attorney General Dave Sunday announced a settlement with Norfolk Southern over the 2023 East Palestine derailment. It includes $5.5 million for water and emergency costs and a MetLife insurance policy covering 1,500 western Pennsylvania residents and 150 emergency workers.",
+          "sources": [
+            {
+              "name": "PA Environment Digest",
+              "url": "https://paenvironmentdaily.blogspot.com/2026/12/attorney-general-sunday-announces.html"
+            },
+            {
+              "name": "WESA (Development & Transportation)",
+              "url": "https://www.wesanews.org/environment-energy/2027-01-01/norfolk-southern-settles-pa-ohio-2023-east-palestine-derailment"
+            },
+            {
+              "name": "PennLive",
+              "url": "https://www.pennlive.com/news/2026/12/railroad-to-pay-for-additional-insurance-in-pa-cancer-cases-tied-to-2023-train-derailment.html"
+            }
+          ]
+        },
+        {
+          "text": "Several Pittsburgh-area communities could soon host hyperscale data centers, WESA reported. NEXTpittsburgh listed developments to watch in 2027, including Wegmans' debut, the Esplanade Ferris wheel and the Station Square revamp. A new law lets smaller communities use land banks to return vacant or delinquent properties to tax rolls.",
+          "sources": [
+            {
+              "name": "WESA (Development & Transportation)",
+              "url": "https://www.wesanews.org/development-transportation/2026-12-31/data-centers-what-were-watching-in-2027"
+            },
+            {
+              "name": "NEXTpittsburgh",
+              "url": "https://nextpittsburgh.com/city-design/10-pittsburgh-area-developments-were-watching-in-2027/"
+            }
+          ]
+        },
+        {
+          "text": "In South Philadelphia, a 195-unit townhouse development is planned at 1401 South Christopher Columbus Boulevard in Dickinson Narrows, designed by ISA with David Rubin Land Collective as landscape architect. Lehigh Valley International Airport logged a November record of 98,034 passengers, and CBRE said Lehigh Valley industrial leasing reached 5.9 million square feet in Q3 with vacancy near 9 percent.",
+          "sources": [
+            {
+              "name": "Philadelphia YIMBY",
+              "url": "https://phillyyimby.com/2027/01/yimby-looks-at-architecture-and-floor-plans-for-195-unit-townhouse-development-planned-at-1401-south-christopher-columbus-boulevard-in-dickinson-narrows-south-philadelphia.html"
+            },
+            {
+              "name": "Lehigh Valley Business",
+              "url": "https://lvb.com/lehigh-valley-international-airport-posts-record-november-traffic/"
+            }
+          ]
+        },
+        {
+          "text": "In Derry Township, Dauphin County, crews were digging 25 feet deep to repair a large sinkhole near a resident's driveway.",
+          "sources": [
+            {
+              "name": "PennLive",
+              "url": "https://www.pennlive.com/news/2027/01/sinkhole-in-dauphin-county-neighborhood-raises-concerns-scared-the-house-is-going-to-go.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "itemsCollected": 501,
+    "storiesFound": 54,
+    "sources": [
+      {
+        "name": "Associated Press (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Reuters (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Guardian (Bluesky)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "NPR",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "NPR Politics",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "PBS NewsHour",
+        "items": 20,
+        "ok": true
+      },
+      {
+        "name": "CBS News",
+        "items": 26,
+        "ok": true
+      },
+      {
+        "name": "ABC News",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "New York Times (US)",
+        "items": 18,
+        "ok": true
+      },
+      {
+        "name": "Politico",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "The Hill",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "BBC US & Canada",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "Fox News Politics",
+        "items": 11,
+        "ok": true
+      },
+      {
+        "name": "National Review",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "White House",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "White House Presidential Actions",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Department of Defense",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "BBC World",
+        "items": 12,
+        "ok": true
+      },
+      {
+        "name": "New York Times (World)",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Washington Post (World)",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "Fox News World",
+        "items": 11,
+        "ok": true
+      },
+      {
+        "name": "Al Jazeera",
+        "items": 25,
+        "ok": true
+      },
+      {
+        "name": "DW (Germany)",
+        "items": 15,
+        "ok": true
+      },
+      {
+        "name": "South China Morning Post",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "The Economist",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "UN News",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Ars Technica",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "The Verge",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "BBC Technology",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Technology)",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "Fox News Tech",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "New York Times (AI)",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "TechCrunch (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "The Verge (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Wired (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "MIT Technology Review (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "The Decoder",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "STAT Health Tech",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Politico Technology",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "The Hill Technology",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Technology)",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Nextgov (AI)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "OpenAI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Google AI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Google DeepMind",
+        "items": 0,
+        "ok": false,
+        "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+      },
+      {
+        "name": "Meta",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Mistral AI",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "BBC Science & Environment",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "New York Times (Climate)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Inside Climate News",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "Mongabay",
+        "items": 5,
+        "ok": true
+      },
+      {
+        "name": "Washington Examiner (Energy & Environment)",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "NOAA",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "Philadelphia YIMBY",
+        "items": 1,
+        "ok": true
+      },
+      {
+        "name": "WHYY (Urban Planning)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Hidden City Philadelphia",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "WESA (Development & Transportation)",
+        "items": 3,
+        "ok": true
+      },
+      {
+        "name": "NEXTpittsburgh",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "PublicSource (Pittsburgh)",
+        "items": 2,
+        "ok": true
+      },
+      {
+        "name": "Lehigh Valley Business",
+        "items": 9,
+        "ok": true
+      },
+      {
+        "name": "Central Penn Business Journal (Real Estate)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "WITF",
+        "items": 6,
+        "ok": true
+      },
+      {
+        "name": "StateCollege.com",
+        "items": 10,
+        "ok": true
+      },
+      {
+        "name": "PennLive",
+        "items": 30,
+        "ok": true
+      },
+      {
+        "name": "Spotlight PA",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "Pennsylvania Capital-Star",
+        "items": 4,
+        "ok": true
+      },
+      {
+        "name": "PA Environment Digest",
+        "items": 13,
+        "ok": true
+      },
+      {
+        "name": "REBusinessOnline (Northeast)",
+        "items": 0,
+        "ok": true
+      },
+      {
+        "name": "PSATS (PA township association)",
+        "items": 7,
+        "ok": true
+      },
+      {
+        "name": "AIA Pennsylvania",
+        "items": 0,
+        "ok": true
+      }
+    ]
+  },
+  "usage": [
+    {
+      "pass": "triage",
+      "model": "claude-haiku-5-5",
+      "inputTokens": 57983,
+      "outputTokens": 4439,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.008
+    },
+    {
+      "pass": "writer",
+      "model": "claude-sonnet-5-5",
+      "inputTokens": 33165,
+      "outputTokens": 4097,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "costUsd": 0.1073
+    }
+  ],
+  "totalCostUsd": 0.1153
+}
